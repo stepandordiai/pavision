@@ -1,0 +1,1728 @@
+{
+	"nav": {
+		"home": "Domov",
+		"aboutUs": "O nás",
+		"forDevs": "Pre developerov",
+		"forArchitects": "Pre architektov",
+		"products": "Produkty",
+		"contacts": "Kontakty",
+		"partners": "Partneri",
+		"crestron": "Integrácia Crestron",
+		"loxone": "Loxone Smart Home",
+		"bookAConsultation": "Bezplatná konzultácia",
+		"lighting": "Osvetlenie",
+		"climate": "Klíma"
+	},
+
+	"homeTitle": "Domov",
+	"aboutUsTitle": "O nás",
+	"productsTitle": "Produkty",
+	"contactsTitle": "Kontakty",
+	"contactUs": "Kontaktujte nás",
+	"navigation": "Navigácia",
+
+	"hero": {
+		"title": "Inteligentná domácnosť a AV systémy na kľúč",
+		"subtitle": "Navrhujeme, inštalujeme a programujeme systémy Crestron, Loxone a Lutron pre vily, rezidencie a firmy na Slovensku, v Česku a v celej EÚ. Viac ako 15 rokov medzinárodných skúseností a jeden tím od návrhu po servis.",
+		"ourSolutions": "Naše riešenia",
+		"livingRoom": "Obývačka",
+		"lightingScenes": "Svetelné scény",
+		"relax": "Relax",
+		"bright": "Jasno",
+		"cinema": "Kino",
+		"roomControls": "Ovládanie miestnosti",
+		"cellingLight": "Stropné svetlo",
+		"shelfLight": "Svetlo v polici",
+		"shades": "Tienenie",
+		"on": "Zap.",
+		"off": "Vyp.",
+		"opened": "Otvorené",
+		"closed": "Zatvorené"
+	},
+
+	"programmingServices": {
+		"title": "Programovanie na zákazku",
+		"bookTheProgrammer": "Objednať programátora"
+	},
+
+	"home": {
+		"meta": {
+			"title": "Inteligentná domácnosť a AV | Crestron, Loxone | P&A Vision",
+			"desc": "Inteligentná domácnosť, osvetlenie, audio/video a siete na Slovensku, v Česku a v EÚ. Integrátor Crestron, Loxone a Lutron. Rezervujte si konzultáciu."
+		},
+
+		"whatWeDo": {
+			"heading": "Čo robíme",
+
+			"automation": {
+				"title": "Automatizácia",
+				"paragraphs": [
+					"Inteligentná domácnosť má dom zjednodušiť, nie pridať ďalšie aplikácie. Preto prepájame osvetlenie, tienenie, kúrenie a klimatizáciu, audio a video, zabezpečenie a prístup do domu do jedného systému, ktorý ovládate z panelu na stene, z tlačidla pri dverách alebo z telefónu.",
+					"Pracujeme so systémami Crestron, Loxone a Lutron. Crestron volíme pre veľké vily a projekty, ktoré prepájajú desiatky zón a technológie rôznych výrobcov. Loxone je cenovo dostupnejšia voľba pre rodinné domy a byty. Lutron ponúka prémiové riadenie osvetlenia a tienenia. Systém odporúčame podľa veľkosti domu, vašich potrieb a rozpočtu.",
+					"Všetko programujeme sami, takže scény a automatizácie zodpovedajú tomu, ako naozaj žijete: ráno sa pomaly rozsvieti a otvoria sa žalúzie, pri odchode sa všetko vypne a zapne sa alarm a večer jedným tlačidlom pripravíte obývačku na film. Postaráme sa o návrh, inštaláciu, programovanie aj dlhodobý servis na Slovensku, v Česku aj v zahraničí."
+				]
+			},
+			"lightingScenes": "Svetelné scény",
+
+			"av": {
+				"title": "Audio/Video",
+				"paragraphs": [
+					"Hudba v každej miestnosti, domáce kino alebo televízor, ktorý zmizne zo steny, keď ho nepotrebujete. Navrhujeme a inštalujeme audio a video systémy, ktoré skvele znejú aj vyzerajú a nekazia interiér: reproduktory zabudované v stropoch a stenách, televízory zapustené do steny a káble skryté v stenách.",
+					"Pre multiroom audio používame reproduktory Sonos a Bowers & Wilkins, pre domáce kino AV prijímače Denon a Marantz a televízory LG. V každej miestnosti môžete počúvať niečo iné alebo pustiť rovnakú hudbu do celého domu až na terasu. Zvuk domáceho kina nastavujeme a kalibrujeme pre konkrétnu miestnosť, nie podľa tabuliek.",
+					"Celý systém prepojíme s inteligentnou domácnosťou Crestron alebo Loxone. Jedno stlačenie scény „Kino“ zatiahne žalúzie, stlmí svetlá, zapne projektor a spustí film. Namiesto kopy ovládačov vám stačí jeden panel alebo telefón."
+				]
+			},
+
+			"network": {
+				"title": "Sieťová infraštruktúra",
+				"paragraphs": [
+					"Inteligentná domácnosť, kamery aj streamovanie v 4K stoja na jednom základe: spoľahlivej sieti. Navrhujeme a staviame dátové rozvody pre rodinné domy, vily aj firmy, od štruktúrovanej kabeláže a optiky cez rozvádzač s rackom až po Wi-Fi, ktoré pokryje celý dom vrátane záhrady a garáže.",
+					"Pracujeme najmä s UniFi od Ubiquiti, pretože sieť, Wi-Fi, kamery UniFi Protect aj prístupový systém UniFi Access spravujete z jednej aplikácie. Pre špecifické projekty nasadzujeme aj MikroTik a Cisco. Rozmiestnenie prístupových bodov plánujeme podľa pôdorysu a materiálov stavby, aby signál nebol len „niekde“, ale všade, kde ho potrebujete.",
+					"Na bezpečnosť myslíme od začiatku: inteligentná domácnosť, kamery a hostia majú v sieti oddelené segmenty (VLAN), za firewallom a so zabezpečeným vzdialeným prístupom cez VPN. Sieť monitorujeme a vďaka vzdialenej správe vyriešime väčšinu problémov skôr, než si ich všimnete."
+				]
+			},
+
+			"scenes": {
+				"relax": "Relax",
+				"cooking": "Varenie",
+				"dinner": "Večera",
+				"party": "Párty",
+				"night": "Noc"
+			}
+		},
+		"technologies": "Technológie"
+	},
+
+	"testimonials": {
+		"heading": "Čo hovoria naši klienti",
+		"addTestimonial": "Pridať recenziu",
+		"leaveTestimonial": "Napíšte recenziu",
+		"name": "Meno",
+		"nameP": "Ján Novák",
+		"rating": "Hodnotenie",
+		"yourMessage": "Vaša správa",
+		"yourMessageP": "Podeľte sa o svoju skúsenosť…",
+		"submit": "Odoslať recenziu",
+		"submitting": "Odosiela sa…",
+		"author": "Autor",
+		"signIn": "Radšej sa prihlásiť"
+	},
+
+	"brands": {
+		"heading": "Systémy a značky, s ktorými pracujeme"
+	},
+
+	"products": {
+		"meta": {
+			"title": "Dotykové panely a programové moduly Crestron",
+			"description": "Dotykové panely Crestron, riadiaci hardvér a hotové programové moduly pre projekty inteligentnej domácnosti. Dodá a naprogramuje integrátor Crestron."
+		},
+		"relatedProducts": "Mohlo by vás zaujímať",
+		"askForPricing": "Zistiť cenu",
+		"findOutMore": "Zistiť viac"
+	},
+
+	"lighting": {
+		"meta": {
+			"title": "Inteligentné osvetlenie | Scény a DALI",
+			"description": "Inteligentné osvetlenie pre vily a domy: svetelné scény, stmievanie, automatika podľa prítomnosti a denného svetla. Crestron, Lutron, Loxone a DALI."
+		},
+
+		"hero": {
+			"heading": "Inteligentné osvetlenie pre vily a rodinné domy",
+			"subheading": "Navrhujeme a inštalujeme riadenie osvetlenia Crestron, Lutron a Loxone. Svetelné scény, plynulé stmievanie a automatika podľa prítomnosti a denného svetla, bez radu vypínačov na každej stene.",
+			"exploreBtn": "Ako funguje inteligentné osvetlenie",
+			"imgAlt": "Inteligentné osvetlenie obývačky so skrytými LED pásikmi a svetelnými scénami"
+		},
+
+		"intro": {
+			"heading": "Svetlo, ktoré sa prispôsobí vám",
+			"paragraphs": [
+				"Dobré osvetlenie nie je len o tom, či svieti. Ide o to, koľko svetla má miestnosť, akú má farbu a kedy sa mení. Inteligentné riadenie osvetlenia prepojí všetky svetlá v dome do jedného systému, takže namiesto desiatich vypínačov stlačíte jedno tlačidlo a celá miestnosť sa nastaví sama.",
+				"Pracujeme s tromi z najspoľahlivejších systémov na trhu: Crestron, Lutron a Loxone. Každý má iné prednosti, preto vyberáme podľa veľkosti domu, vašich potrieb a rozpočtu, nie podľa jednej značky."
+			]
+		},
+
+		"section1": {
+			"heading": "Svetelné scény jedným stlačením",
+			"paragraphs": [
+				"Scéna je uložené nastavenie všetkých svetiel v miestnosti. „Večera“ stlmí stropné svetlá a nechá svietiť lustr nad stolom, „Kino“ vypne všetko okrem jemného podsvietenia a zatiahne žalúzie, „Upratovanie“ rozsvieti všetko naplno. Scény spúšťate z dizajnového tlačidla na stene, z dotykového panelu alebo z telefónu.",
+				"Scény nastavujeme podľa toho, ako dom naozaj používate, a neskôr ich môžeme kedykoľvek upraviť bez zásahu do elektroinštalácie."
+			],
+			"imgAlt": "Nástenné tlačidlo na ovládanie svetelných scén"
+		},
+
+		"section2": {
+			"heading": "Automatika podľa prítomnosti a denného svetla",
+			"paragraphs": [
+				"Senzory prítomnosti rozsvietia chodbu, šatník alebo garáž, keď vojdete, a zhasnú, keď odídete. Senzory denného svetla prispôsobia jas svetlu, ktoré prichádza oknami, takže v miestnosti je vždy príjemne a zbytočne sa neplytvá energiou.",
+				"V noci sa cesta do kúpeľne rozsvieti len slabo, aby vás neoslnila, a tlačidlo „Dobrú noc“ pri posteli vypne celý dom a postará sa, aby nič nezostalo zapnuté."
+			],
+			"imgAlt": "Senzor prítomnosti a automatické osvetlenie chodby"
+		},
+
+		"section3": {
+			"heading": "Cirkadiánne osvetlenie, ktoré kopíruje deň",
+			"paragraphs": [
+				"Svietidlá s laditeľnou bielou menia farbu svetla počas dňa: ráno chladnejšie, svieže svetlo, večer prechod do teplých tónov, ktoré vás pred spaním nerozbijú. Všetko prebieha automaticky podľa dennej doby.",
+				"Cirkadiánne osvetlenie sa hodí najmä do spální, pracovní a detských izieb. Vyberieme vhodné svietidlá a krivku farby nastavíme podľa vášho denného rytmu."
+			],
+			"imgAlt": "Teplé večerné svetlo a chladné denné svetlo v interiéri"
+		},
+
+		"section4": {
+			"heading": "Skryté LED a architektonické osvetlenie",
+			"paragraphs": [
+				"V luxusných interiéroch nevidíte svietidlo, vidíte svetlo. LED pásiky skryté v stropných rímsach, tieňových škárach, nikách alebo pod schodmi vytvárajú jemné nepriame svetlo, ktoré zvýrazní architektúru a materiály.",
+				"S architektmi a interiérovými dizajnérmi spolupracujeme už vo fáze návrhu, aby sme správne naplánovali profily, zdroje a kabeláž. Výsledok potom vyzerá tak, ako bol zamýšľaný, nie ako dodatočné riešenie."
+			],
+			"imgAlt": "Skryté LED osvetlenie v stropnej rímse a tieňovej škáre"
+		},
+
+		"section5": {
+			"heading": "Menej energie, dlhšia životnosť",
+			"paragraphs": [
+				"Inteligentné riadenie šetrí energiu prirodzene: svetlá nezostávajú svietiť v prázdnych miestnostiach, jas sa prispôsobuje dennému svetlu a jedno tlačidlo pri odchode z domu vypne všetko. Stmievané LED svietidlá navyše bežia s nižším zaťažením a vydržia dlhšie."
+			]
+		},
+
+		"section6": {
+			"heading": "Crestron, Lutron, Loxone a DALI: ktorý systém zvoliť",
+			"intro": "Všetky tri systémy zvládnu svetelné scény, stmievanie aj automatiku. Líšia sa rozsahom, možnosťami prepojenia a cenou.",
+			"items": [
+				{
+					"name": "Crestron",
+					"text": "Najlepšia voľba pre veľké vily, kde je osvetlenie prepojené s audiom, videom, tienením, klímou a zabezpečením v jednom systéme. Zvládne desiatky zón a spolupracuje so svietidlami DALI aj s technológiami rôznych výrobcov. Ovládanie navrhujeme na mieru vrátane vlastnej grafiky dotykových panelov."
+				},
+				{
+					"name": "Lutron",
+					"text": "Špecialista na osvetlenie a tienenie, známy mimoriadne plynulým stmievaním bez blikania a elegantnými tlačidlami. Bezdrôtové varianty sa hodia aj do hotových domov, kde nechcete kvôli novej kabeláži otvárať steny."
+				},
+				{
+					"name": "Loxone",
+					"text": "Cenovo dostupnejšia voľba pre rodinné domy a byty. Ovláda osvetlenie spolu s kúrením, tienením a zabezpečením z jednej aplikácie. Bezdrôtová rada Loxone Air umožňuje pridať svetlá a tlačidlá bez nových káblov."
+				},
+				{
+					"name": "DALI",
+					"text": "Otvorený štandard pre digitálne riadenie osvetlenia. Každé svietidlo má vlastnú adresu, takže jeho jas a farbu možno ovládať samostatne. DALI prepájame s Crestronom, Loxone aj ďalšími systémami, preto je ideálne pre náročné projekty a komerčné priestory."
+				}
+			]
+		},
+
+		"section7": {
+			"heading": "Ako prebieha realizácia",
+			"item1": {
+				"title": "Konzultácia",
+				"description": "Pozrieme sa na váš dom alebo projekt a na to, ako chcete svetlo používať."
+			},
+			"item2": {
+				"title": "Návrh",
+				"description": "Rozmiestnenie svietidiel, zón, tlačidiel a senzorov, voľba systému a rozpočet."
+			},
+			"item3": {
+				"title": "Inštalácia",
+				"description": "Kabeláž, rozvádzač a montáž v koordinácii s ostatnými profesiami."
+			},
+			"item4": {
+				"title": "Programovanie",
+				"description": "Scény, automatiky a ovládanie z panelov aj z telefónu."
+			},
+			"item5": {
+				"title": "Testovanie",
+				"description": "Všetko dôkladne otestujeme, aby systém fungoval bezchybne."
+			},
+			"item6": {
+				"title": "Odovzdanie a servis",
+				"description": "Zaškolenie, dokumentácia a dlhodobá podpora."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Čo je inteligentné osvetlenie a čím sa líši od bežného?",
+				"a": "Bežné osvetlenie sa len zapína a vypína. Inteligentné osvetlenie riadi centrálny systém, ktorý vie stmievať, ukladať svetelné scény, reagovať na prítomnosť a denné svetlo a dá sa ovládať z tlačidla, panelu alebo telefónu."
+			},
+			{
+				"q": "Dá sa inteligentné osvetlenie doplniť do hotového domu?",
+				"a": "Áno. V hotových domoch často používame bezdrôtové systémy, napríklad Lutron alebo Loxone Air, ktoré nepotrebujú novú kabeláž. Pri rekonštrukcii je najlepšie hneď natiahnuť káble, pretože drôtový systém je najspoľahlivejší."
+			},
+			{
+				"q": "Čo je DALI a potrebujem ho?",
+				"a": "DALI je štandard pre digitálne riadenie osvetlenia, v ktorom má každé svietidlo vlastnú adresu. Oplatí sa, keď chcete ovládať jas a farbu jednotlivých svietidiel alebo plánujete väčšiu svetelnú inštaláciu. Menším domom často stačia bežné stmievače. Vhodné riešenie odporučíme pri návrhu."
+			},
+			{
+				"q": "Crestron, Lutron alebo Loxone: čo je najlepšie pre môj dom?",
+				"a": "Crestron sa hodí do väčších víl, kde je osvetlenie prepojené s ďalšími technológiami. Lutron je špička v riadení osvetlenia a tienenia. Loxone je cenovo dostupnejšia voľba pre rodinné domy. Systém odporúčame podľa veľkosti domu, vašich potrieb a rozpočtu."
+			},
+			{
+				"q": "Funguje riadenie osvetlenia aj bez internetu?",
+				"a": "Áno. Crestron, Lutron aj Loxone riadia osvetlenie lokálne priamo v dome, takže tlačidlá, scény aj automatiky fungujú aj pri výpadku internetu. Internet potrebujete len na ovládanie na diaľku."
+			},
+			{
+				"q": "Koľko stojí inteligentné osvetlenie?",
+				"a": "Závisí od veľkosti domu, počtu zón, systému a svietidiel. Niekoľko miestností s Loxone je úplne iný rozpočet ako celá vila s Crestronom a DALI. Po úvodnej bezplatnej konzultácii pripravíme návrh a orientačný rozpočet."
+			}
+		],
+		"faqTitle": "Časté otázky"
+	},
+
+	"homeAccess": {
+		"meta": {
+			"title": "Inteligentné zámky a kontrola prístupu",
+			"description": "Inteligentné zámky, vstup bez kľúča, videovrátniky a ovládanie brán prepojené s inteligentnou domácnosťou. Ovládanie na diaľku z telefónu."
+		},
+		"title": "Inteligentné zámky a kontrola prístupu do domu",
+		"subtitle": "Navrhujeme a inštalujeme vstup bez kľúča, videovrátniky a ovládanie brán prepojené s inteligentnou domácnosťou Crestron a Loxone. Vidíte, kto prichádza, a otvoríte odkiaľkoľvek.",
+		"heading": "Kontrola prístupu",
+		"exploreBtn": "Ako funguje inteligentný prístup",
+		"imgAlt": "Vstup do moderného domu s inteligentným zámkom a prístupovým systémom",
+
+		"intro": {
+			"heading": "Vstup do domu bez kľúča",
+			"paragraphs": [
+				"Kľúče sa strácajú, kopírujú a požičiavajú. Inteligentný prístupový systém ich nahradí kódom, čipom alebo telefónom a vy presne viete, kto a kedy vošiel.",
+				"Vchodové dvere, bránku, vjazdovú bránu aj garáž prepojíme do jedného systému, ktorý je súčasťou vašej inteligentnej domácnosti. Odomknutie môže zároveň rozsvietiť cestu k dverám alebo vypnúť alarm."
+			]
+		},
+
+		"section1": {
+			"heading": "Inteligentné zámky a vstup bez kľúča",
+			"paragraphs": [
+				"Dvere odomknete kódom, čipom, kartou alebo telefónom. Členovia rodiny majú trvalý prístup, hostia, upratovačka či remeselníci dostanú dočasný kód, ktorý platí len vo zvolený deň a čas a potom sám prestane fungovať.",
+				"Keď niekto stratí čip, jednoducho ho zablokujeme. Žiadna výmena zámkov ani kopírovanie kľúčov."
+			],
+			"imgAlt": "Inteligentný zámok a čítačka čipov pri vchodových dverách"
+		},
+
+		"section2": {
+			"heading": "Videovrátnik",
+			"paragraphs": [
+				"Keď niekto zazvoní, uvidíte ho na dotykovom paneli v dome aj v telefóne, nech ste kdekoľvek. Môžete sa s ním porozprávať a jedným tlačidlom otvoriť dvere alebo bránu, napríklad kuriérovi, keď nie ste doma.",
+				"Videovrátnik prepojíme s kamerovým systémom, takže každá návšteva sa nahrá a neskôr ju ľahko nájdete."
+			],
+			"imgAlt": "Dotykový panel s obrazom z videovrátnika pri vchode"
+		},
+
+		"section3": {
+			"heading": "Brány, garážové vráta a vjazdy",
+			"paragraphs": [
+				"Vjazdovú bránu, bránku aj garážové vráta ovládate z telefónu, diaľkového ovládača alebo panelu v dome. Na paneli vidíte, či je brána otvorená, a zatvoríte ju aj z druhého konca sveta.",
+				"Prístup k bránam sa nastavuje rovnako ako k dverám: každý člen rodiny alebo zamestnanec má vlastné oprávnenia a systém zaznamenáva každý vstup."
+			],
+			"imgAlt": "Automatická vjazdová brána ovládaná z telefónu"
+		},
+
+		"section4": {
+			"heading": "Prepojené s inteligentnou domácnosťou",
+			"paragraphs": [
+				"Prístup je najpohodlnejší, keď spolupracuje so zvyškom domu. Keď prídete a odomknete, vypne sa alarm, rozsvieti sa chodba a zapne sa kúrenie. Keď odchádzate, stačí zamknúť a dom sa sám prepne do režimu „Preč“.",
+				"Prístupové systémy prepájame s Crestronom a Loxone, takže vstup, osvetlenie, zabezpečenie aj klímu ovládate z jedného miesta."
+			]
+		},
+
+		"section5": {
+			"heading": "Prehľad a bezpečnosť",
+			"paragraphs": [
+				"V aplikácii vidíte históriu všetkých vstupov a dostanete upozornenie, keď sa dvere otvoria v nezvyčajnom čase. Oprávnenia môžete kedykoľvek zmeniť alebo zrušiť, aj na diaľku.",
+				"Systém navrhujeme tak, aby fungoval aj pri výpadku internetu a mal zálohu pre výpadok prúdu. Dnu sa dostanete vždy."
+			]
+		},
+
+		"section6": {
+			"heading": "Systémy, s ktorými pracujeme",
+			"intro": "Vyberáme podľa typu nehnuteľnosti, počtu vstupov a toho, ako chcete prístupy spravovať.",
+			"items": [
+				{
+					"name": "UniFi Access",
+					"text": "Čítačky, videovrátniky a správa prístupov v jednej aplikácii, prepojené s kamerami UniFi Protect a sieťou UniFi. Ideálne pre domy a menšie firmy, ktoré chcú mať sieť, kamery aj prístup v jednom ekosystéme."
+				},
+				{
+					"name": "Tedee",
+					"text": "Inteligentný zámok, ktorý sa nasadí na existujúcu vložku z vnútornej strany dverí, bez výmeny dverí a bez kabeláže. Odomykanie telefónom, PIN klávesnicou alebo automaticky pri príchode, s dočasným prístupom pre hostí. Ideálny do hotových domov a bytov."
+				},
+				{
+					"name": "Crestron",
+					"text": "Prístup ako súčasť celej inteligentnej domácnosti. Videovrátnik na dotykových paneloch, scény pri príchode a odchode a zámky, brány aj alarm prepojené s osvetlením a klímou."
+				},
+				{
+					"name": "Loxone",
+					"text": "Cenovo dostupnejšia voľba pre rodinné domy. Videovrátnik s kamerou a klávesnica s NFC čítačkou, ovládané z rovnakej aplikácie ako osvetlenie, tienenie a kúrenie."
+				}
+			]
+		},
+
+		"section7": {
+			"heading": "Ako prebieha realizácia",
+			"item1": {
+				"title": "Konzultácia",
+				"description": "Prejdeme vstupy a zistíme, kto a ako potrebuje prístup."
+			},
+			"item2": {
+				"title": "Návrh",
+				"description": "Výber zámkov, čítačiek, videovrátnika a systému, rozmiestnenie a rozpočet."
+			},
+			"item3": {
+				"title": "Inštalácia",
+				"description": "Montáž v koordinácii so stavbou, elektrikármi a dodávateľmi dverí a brán."
+			},
+			"item4": {
+				"title": "Programovanie",
+				"description": "Oprávnenia, časované kódy, scény pri príchode a odchode a ovládanie z panelov aj z telefónu."
+			},
+			"item5": {
+				"title": "Testovanie",
+				"description": "Všetko dôkladne otestujeme vrátane správania pri výpadku internetu a prúdu."
+			},
+			"item6": {
+				"title": "Odovzdanie a servis",
+				"description": "Zaškolenie, dokumentácia a dlhodobá podpora."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Dá sa inteligentný zámok namontovať na moje existujúce dvere?",
+				"a": "Vo väčšine prípadov áno. Existujú zámky a kovania, ktoré sa hodia na existujúce dvere bez výmeny celých dverí a bez zložitej kabeláže. Vhodné riešenie odporučíme podľa typu vašich dverí a zámku."
+			},
+			{
+				"q": "Čo sa stane pri výpadku prúdu alebo internetu?",
+				"a": "Zámky a čítačky fungujú lokálne, takže výpadok internetu vstup neovplyvní, len ovládanie na diaľku je dočasne nedostupné. Pre výpadok prúdu navrhujeme záložné napájanie alebo mechanické odomknutie, aby ste sa dnu dostali vždy."
+			},
+			{
+				"q": "Môžem dať hosťom alebo upratovačke dočasný prístup?",
+				"a": "Áno. Vytvoríte kód alebo mobilný kľúč, ktorý platí len vo vybrané dni a hodiny. Po uplynutí platnosti sám prestane fungovať a v histórii vidíte, kedy bol použitý."
+			},
+			{
+				"q": "Dá sa videovrátnik prepojiť s telefónom?",
+				"a": "Áno. Zvonenie prijmete v telefóne, vidíte, kto je pri dverách, môžete sa s ním porozprávať a otvoriť dvere alebo bránu odkiaľkoľvek."
+			},
+			{
+				"q": "Je inteligentný zámok bezpečnejší ako bežný kľúč?",
+				"a": "Kvalitný elektronický zámok sa nedá otvoriť skopírovaným kľúčom, stratený čip sa dá okamžite zablokovať a máte záznam o každom vstupe. Dôležitá je správna inštalácia a zabezpečená sieť a o oboje sa staráme už od návrhu."
+			},
+			{
+				"q": "Koľko stojí prístupový systém do domu?",
+				"a": "Závisí od počtu vstupov, typu zámkov, videovrátnika a od toho, či systém prepájame s inteligentnou domácnosťou. Po úvodnej bezplatnej konzultácii pripravíme návrh a orientačný rozpočet."
+			}
+		]
+	},
+
+	"video": {
+		"meta": {
+			"title": "Domáce kino a multiroom video | Crestron",
+			"description": "Návrh a inštalácia domácich kín, projekcie a smart TV s rozvodom videa do viacerých miestností. Jedno ovládanie pre celý dom s Crestronom."
+		},
+		"heading": "Video a kino",
+		"title": "Domáce kino a video systémy na mieru",
+		"subtitle": "Navrhujeme a inštalujeme domáce kiná, projekciu a rozvod videa po celom dome. Skvelý obraz a priestorový zvuk, ovládanie jedným tlačidlom a žiadne viditeľné káble ani krabičky.",
+		"exploreBtn": "Ako u nás vyzerá domáce kino",
+		"imgAlt": "Domáce kino s projekciou, priestorovým zvukom a stlmeným osvetlením",
+
+		"intro": {
+			"heading": "Skutočný kinozážitok doma, bez kopy ovládačov",
+			"paragraphs": [
+				"Dobré domáce kino je viac než veľký televízor. Obraz, zvuk, osvetlenie a tienenie musia spolupracovať a vy ich máte ovládať jedným tlačidlom, nie piatimi ovládačmi.",
+				"Navrhujeme samostatné kinosály, domáce kino v obývačke, mediálne miestnosti aj rozvod videa po celom dome. Technika ide do racku alebo technickej miestnosti, takže v interiéri vidíte len obraz."
+			]
+		},
+
+		"section1": {
+			"heading": "Domáce kino na mieru",
+			"paragraphs": [
+				"Podľa miestnosti navrhneme projektor a plátno alebo veľkoformátový televízor, priestorový zvuk s reproduktormi v strope a stenách a AV prijímač, ktorý všetko prepojí. Pri samostatnej kinosále riešime aj akustiku, rozmiestnenie sedenia a úplné zatemnenie.",
+				"Pracujeme s AV prijímačmi Denon a Marantz, televízormi LG a reproduktormi Bowers & Wilkins. Konkrétnu zostavu vyberáme podľa veľkosti miestnosti a toho, či chcete hlavne filmy, šport alebo hry."
+			],
+			"imgAlt": "Domáca kinosála s projekčným plátnom a sedením"
+		},
+
+		"section2": {
+			"heading": "Scéna „Kino“ jedným dotykom",
+			"paragraphs": [
+				"Stlačíte „Kino“ a dom sa pripraví sám: zatiahnu sa žalúzie, stlmia sa svetlá, zapne sa projektor a prijímač a spustí sa film. Keď skončí, jedno stlačenie všetko vypne a svetlá sa pomaly rozsvietia.",
+				"Všetko ovládate z dotykového panelu, jedného ovládača alebo telefónu. Hostia ani deti sa nemusia učiť, ktorý ovládač patrí ku ktorej krabičke."
+			],
+			"imgAlt": "Dotykový panel so scénou Kino"
+		},
+
+		"section3": {
+			"heading": "Rozvod videa po celom dome",
+			"paragraphs": [
+				"Jedna Apple TV, satelitný prijímač alebo herná konzola môže hrať na ktoromkoľvek televízore v dome. Video v 4K rozvádzame pomocou Crestron DigitalMedia a DM NVX, takže zdroje sú v racku a v miestnostiach zostávajú len obrazovky.",
+				"Film, ktorý ste začali v obývačke, dopozeráte v spálni presne tam, kde ste skončili, alebo sledujete správy v kuchyni, kým sa deti hrajú vo svojej izbe, každý zo svojho zdroja."
+			],
+			"imgAlt": "Rozvod 4K videa do viacerých miestností rodinného domu"
+		},
+
+		"section4": {
+			"heading": "Skryté televízory a čistý interiér",
+			"paragraphs": [
+				"Televízor nemusí byť čierny obdĺžnik na stene. Zapustíme ho do steny, skryjeme do nábytku s motorickým výťahom alebo vložíme do rámu, ktorý po vypnutí vyzerá ako obraz.",
+				"Káble vedú v stenách a prehrávače, prijímače a rozbočovače idú do technickej miestnosti. V obývačke nezostanú žiadne krabičky ani viditeľné káble."
+			],
+			"imgAlt": "Televízor zapustený do steny modernej obývačky"
+		},
+
+		"section5": {
+			"heading": "Zvuk vyladený pre vašu miestnosť",
+			"paragraphs": [
+				"Každá miestnosť znie inak. Reproduktory rozmiestnime podľa tvaru miestnosti a sedenia a zvuk potom na mieste zmeriame a nakalibrujeme, nie podľa tabuliek. Výsledkom sú zrozumiteľné dialógy, plné basy a priestorový efekt, ktorý naozaj obklopí celú sedačku."
+			]
+		},
+
+		"section6": {
+			"heading": "Technológie, s ktorými pracujeme",
+			"intro": "Zostavu vyberáme podľa miestnosti, rozpočtu a toho, ako budete kino používať.",
+			"items": [
+				{
+					"name": "Crestron",
+					"text": "Riadenie celého kina a rozvodu videa po dome. Scény, dotykové panely a jeden ovládač pre projektor, prijímač, svetlá aj tienenie."
+				},
+				{
+					"name": "Denon a Marantz",
+					"text": "AV prijímače, ktoré sú srdcom domáceho kina. Spracujú priestorový zvuk, prepínajú zdroje a poháňajú reproduktory."
+				},
+				{
+					"name": "LG",
+					"text": "OLED televízory s hlbokou čiernou a vynikajúcim kontrastom, ideálne do obývačiek a mediálnych miestností."
+				},
+				{
+					"name": "Bowers & Wilkins",
+					"text": "Reproduktory pre náročných poslucháčov vrátane modelov do stropu a steny pre čistý interiér."
+				}
+			]
+		},
+
+		"section7": {
+			"heading": "Ako prebieha realizácia",
+			"item1": {
+				"title": "Konzultácia",
+				"description": "Pozrieme sa na miestnosť a zistíme, čo a ako chcete sledovať."
+			},
+			"item2": {
+				"title": "Návrh",
+				"description": "Obraz, zvuk, rozmiestnenie reproduktorov, rozvod videa a rozpočet."
+			},
+			"item3": {
+				"title": "Inštalácia",
+				"description": "Kabeláž, montáž techniky a koordinácia so stavbou a interiérovým dizajnérom."
+			},
+			"item4": {
+				"title": "Programovanie",
+				"description": "Scény, ovládanie z panelov aj z telefónu a prepojenie s osvetlením a tienením."
+			},
+			"item5": {
+				"title": "Kalibrácia a testovanie",
+				"description": "Meranie a nastavenie zvuku a obrazu pre vašu konkrétnu miestnosť."
+			},
+			"item6": {
+				"title": "Odovzdanie a servis",
+				"description": "Zaškolenie, dokumentácia a dlhodobá podpora."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Projektor, alebo veľký televízor: čo je lepšie pre domáce kino?",
+				"a": "Projektor s plátnom dá najväčší obraz a skutočný kinozážitok, ale miestnosť musí byť zatemnená. Veľký televízor je jasnejší a hodí sa do obývačiek s denným svetlom. Odporučíme podľa miestnosti a spôsobu používania."
+			},
+			{
+				"q": "Potrebujem na domáce kino samostatnú miestnosť?",
+				"a": "Nie. Kvalitné domáce kino postavíme aj v obývačke so zapustenými reproduktormi a skrytou technikou. Samostatná kinosála pridá úplné zatemnenie a akustické úpravy, ale nie je nutná."
+			},
+			{
+				"q": "Dá sa domáce kino doplniť do hotového domu?",
+				"a": "Áno. V hotových domoch volíme riešenia s minimom stavebných zásahov, napríklad reproduktory v strope, káble v lištách alebo bezdrôtové zadné reproduktory. Najviac možností máte, keď kino naplánujete pri stavbe alebo rekonštrukcii."
+			},
+			{
+				"q": "Bude fungovať Netflix, YouTube a ďalšie streamovacie služby?",
+				"a": "Áno. Streamovacie prehrávače ako Apple TV, satelitné prijímače aj herné konzoly pripojíme do systému a ovládate ich rovnako ako zvyšok kina."
+			},
+			{
+				"q": "Môžem sledovať jeden zdroj vo viacerých miestnostiach?",
+				"a": "Áno, presne na to slúži rozvod videa. Jeden prehrávač alebo prijímač môže hrať na ktoromkoľvek televízore v dome a každá miestnosť môže zároveň sledovať niečo iné."
+			},
+			{
+				"q": "Koľko stojí domáce kino?",
+				"a": "Závisí od veľkosti miestnosti, projektora alebo televízora, počtu reproduktorov a od toho, či chcete rozvod videa po celom dome. Po úvodnej bezplatnej konzultácii pripravíme návrh a orientačný rozpočet."
+			}
+		]
+	},
+
+	"audio": {
+		"meta": {
+			"title": "Multiroom audio a ozvučenie domu",
+			"description": "Multiroom audio, Hi-Fi a reproduktory do stropu pre vily a domy. Sonos, Denon, Marantz, Bowers & Wilkins. Návrh a inštalácia na Slovensku aj v Česku."
+		},
+		"heading": "Audio",
+		"title": "Multiroom audio a ozvučenie celého domu",
+		"subtitle": "Navrhujeme a inštalujeme multiroom audio, Hi-Fi a reproduktory skryté v stropoch a stenách. Hudba v každej miestnosti aj na terase, ovládaná z telefónu, tlačidla alebo dotykového panelu.",
+		"exploreBtn": "Ako funguje ozvučenie domu",
+		"imgAlt": "Obývačka so skrytými stropnými reproduktormi a multiroom audiom",
+
+		"intro": {
+			"heading": "Hudba v každej miestnosti",
+			"paragraphs": [
+				"Multiroom audio prinesie hudbu do celého domu: rádio v kuchyni, playlist v obývačke a podcast v kúpeľni, alebo rovnakú hudbu všade naraz, keď máte hostí.",
+				"Reproduktory skryjeme do stropov a stien, zosilňovače do technickej miestnosti a všetko ovládate z jednej aplikácie. Techniku nevidíte, len počujete hudbu."
+			]
+		},
+
+		"section1": {
+			"heading": "Multiroom audio pre celý dom",
+			"paragraphs": [
+				"Každá miestnosť je samostatná zóna s vlastnou hlasitosťou a zdrojom. Pustíte hudbu v kuchyni a jedným ťuknutím pridáte obývačku a terasu, alebo nech si každý počúva to svoje.",
+				"Fungujú všetky bežné služby ako Spotify, Apple Music, internetové rádio a AirPlay. Menším domom často stačí Sonos, pre veľké vily navrhujeme centrálne zosilňovače v racku."
+			],
+			"imgAlt": "Multiroom audio ovládané z telefónu vo viacerých miestnostiach"
+		},
+
+		"section2": {
+			"heading": "Neviditeľné reproduktory",
+			"paragraphs": [
+				"Reproduktory do stropu a steny zmiznú v interiéri. Mriežky sa dajú natrieť farbou steny a niektoré modely sa dajú úplne zaomietať, takže ich vôbec nevidno.",
+				"Pracujeme s Bowers & Wilkins a ďalšími prémiovými značkami. Rozmiestnenie reproduktorov plánujeme podľa tvaru miestnosti a nábytku, aby bol zvuk rovnomerný v celom priestore, nie len pod reproduktorom."
+			],
+			"imgAlt": "Stropný reproduktor v modernom interiéri"
+		},
+
+		"section3": {
+			"heading": "Hi-Fi pre náročné počúvanie",
+			"paragraphs": [
+				"Do posluchovne alebo obývačky navrhneme stereo zostavu so zosilňovačom Denon alebo Marantz a stĺpovými reproduktormi. Okrem streamovania pripojíme aj gramofón alebo CD prehrávač.",
+				"Hi-Fi zostavu prepojíme so zvyškom audia, takže rovnaká hudba môže hrať aj v ďalších miestnostiach."
+			],
+			"imgAlt": "Hi-Fi zostava so stĺpovými reproduktormi v obývačke"
+		},
+
+		"section4": {
+			"heading": "Ovládanie a prepojenie s inteligentnou domácnosťou",
+			"paragraphs": [
+				"Hudbu ovládate z aplikácie, dizajnového tlačidla na stene alebo dotykového panelu. Po prepojení s Crestronom alebo Loxone sa audio stane súčasťou scén: ráno vás zobudí jemná hudba, pri zazvonení sa hudba stíši a scéna „Preč“ vypne zvuk v celom dome.",
+				"Sonos sa dá ovládať priamo z dotykových panelov Crestron, takže nepotrebujete ďalšiu aplikáciu."
+			],
+			"imgAlt": "Dotykový panel s ovládaním hudby v jednotlivých miestnostiach"
+		},
+
+		"section5": {
+			"heading": "Ozvučenie terasy a záhrady",
+			"paragraphs": [
+				"Odolné vonkajšie reproduktory rozšíria hudbu na terasu, k bazénu alebo do záhrady. Nastavíme ich tak, aby zneli skvele tam, kde ste vy, a nerušili susedov, a ovládate ich rovnako ako audio vnútri."
+			]
+		},
+
+		"section6": {
+			"heading": "Značky, s ktorými pracujeme",
+			"intro": "Zostavu vyberáme podľa veľkosti domu, vašich nárokov na zvuk a rozpočtu.",
+			"items": [
+				{
+					"name": "Sonos",
+					"text": "Jednoduché a spoľahlivé multiroom audio s podporou všetkých streamovacích služieb. Ideálne pre rodinné domy a byty, ovládateľné aj z panelov Crestron."
+				},
+				{
+					"name": "Bowers & Wilkins",
+					"text": "Prémiové reproduktory vrátane modelov do stropu, steny a exteriéru. Pre tých, ktorí chcú špičkový zvuk bez viditeľnej techniky."
+				},
+				{
+					"name": "Denon a Marantz",
+					"text": "Zosilňovače a AV prijímače pre Hi-Fi počúvanie aj domáce kino s podporou streamovania a multiroomu."
+				},
+				{
+					"name": "Crestron",
+					"text": "Centrálne multiroom zosilňovače pre veľké vily a ovládanie hudby ako súčasť celej inteligentnej domácnosti vrátane scén a dotykových panelov."
+				}
+			]
+		},
+
+		"section7": {
+			"heading": "Ako prebieha realizácia",
+			"item1": {
+				"title": "Konzultácia",
+				"description": "Zistíme, v ktorých miestnostiach chcete hudbu a ako počúvate."
+			},
+			"item2": {
+				"title": "Návrh",
+				"description": "Zóny, rozmiestnenie reproduktorov, zosilňovače a rozpočet."
+			},
+			"item3": {
+				"title": "Inštalácia",
+				"description": "Kabeláž, montáž reproduktorov a koordinácia so stavbou."
+			},
+			"item4": {
+				"title": "Programovanie",
+				"description": "Zóny, ovládanie z aplikácie a panelov a prepojenie so scénami."
+			},
+			"item5": {
+				"title": "Ladenie zvuku",
+				"description": "Nastavenie hlasitosti a zvuku v každej zóne podľa miestnosti."
+			},
+			"item6": {
+				"title": "Odovzdanie a servis",
+				"description": "Zaškolenie, dokumentácia a dlhodobá podpora."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Môžem v každej miestnosti počúvať niečo iné?",
+				"a": "Áno. Každá miestnosť je samostatná zóna s vlastnou hlasitosťou a zdrojom. Zóny môžete kedykoľvek spojiť a pustiť rovnakú hudbu do celého domu."
+			},
+			{
+				"q": "Bude fungovať Spotify, Apple Music a ďalšie služby?",
+				"a": "Áno. Multiroom systémy podporujú bežné streamovacie služby, internetové rádio aj AirPlay. Hudbu púšťate priamo z aplikácie, ktorú už poznáte."
+			},
+			{
+				"q": "Dajú sa reproduktory úplne skryť?",
+				"a": "Áno. Reproduktory do stropu a steny majú mriežky, ktoré sa dajú natrieť farbou steny, a niektoré modely sa dajú úplne zaomietať. V interiéri sú potom neviditeľné."
+			},
+			{
+				"q": "Dá sa audio doplniť do hotového domu?",
+				"a": "Áno. V hotových domoch často používame bezdrôtové reproduktory, napríklad Sonos, alebo stropné reproduktory do sadrokartónových podhľadov. Najviac možností máte, keď audio naplánujete pri stavbe alebo rekonštrukcii."
+			},
+			{
+				"q": "Je lepší Sonos, alebo centrálny systém?",
+				"a": "Sonos je jednoduchý a cenovo dostupný, ideálny pre rodinné domy. Centrálne zosilňovače v racku sa hodia do veľkých víl s mnohými zónami a reproduktormi skrytými po celom dome. Odporučíme podľa veľkosti domu a vašich nárokov."
+			},
+			{
+				"q": "Koľko stojí ozvučenie celého domu?",
+				"a": "Závisí od počtu zón, typu reproduktorov a zosilňovačov a od toho, či chcete aj vonkajšie ozvučenie alebo Hi-Fi miestnosť. Po úvodnej bezplatnej konzultácii pripravíme návrh a orientačný rozpočet."
+			}
+		]
+	},
+
+	"shades": {
+		"meta": {
+			"title": "Elektrické žalúzie a inteligentné tienenie",
+			"description": "Inteligentné tienenie pre vily a domy: elektrické žalúzie, rolety a markízy v jednom systéme s osvetlením a klímou. Návrh a inštalácia."
+		},
+		"heading": "Tienenie",
+		"title": "Inteligentné tienenie a elektrické žalúzie pre vily a domy",
+		"subtitle": "Navrhujeme a inštalujeme motorické žalúzie, rolety, markízy a závesy, ktoré automaticky reagujú na slnko, vietor a dennú dobu a sú prepojené s osvetlením a kúrením v jednom systéme.",
+		"exploreBtn": "Ako funguje inteligentné tienenie",
+		"imgAlt": "Moderná obývačka s motorickými žalúziami a denným svetlom",
+
+		"intro": {
+			"heading": "Svetlo, teplo a súkromie pod kontrolou",
+			"paragraphs": [
+				"Tienenie robí viac než len chráni súkromie. Rozhoduje o tom, koľko svetla a tepla ide do domu, ako veľmi sa v lete prehrievajú miestnosti a či na televízor alebo monitor nesvieti slnko.",
+				"Inteligentné tienenie to stráži za vás. Žalúzie a rolety reagujú na slnko, vietor a dennú dobu, spolupracujú s osvetlením a kúrením a ovládate ich jedným tlačidlom, z panelu alebo z telefónu."
+			]
+		},
+
+		"section1": {
+			"heading": "Všetky typy tienenia v jednom systéme",
+			"paragraphs": [
+				"Prepojíme vonkajšie žalúzie, rolety, screenové rolety, markízy, pergoly, vnútorné plisé aj motorické závesy. Každé okno môže mať iný typ tienenia, a predsa ich ovládate rovnako.",
+				"Pre každú stavbu navrhujeme riešenie na mieru: inak sa tieni presklená stena obývačky, inak spálňa, kde je potrebné úplné zatemnenie, a inak terasa s markízou."
+			],
+			"imgAlt": "Vonkajšie žalúzie a markíza na modernej vile"
+		},
+
+		"section2": {
+			"heading": "Automatika podľa slnka, vetra a teploty",
+			"paragraphs": [
+				"Meteostanica na streche sleduje slnko, vietor a teplotu. V lete sa žalúzie na osvetlenej strane domu natočia alebo stiahnu skôr, než sa miestnosti prehrejú, a v zime naopak pustia slnko dnu, aby pomohlo s kúrením.",
+				"Pri silnom vetre sa vonkajšie žalúzie a markízy samy vytiahnu, aby sa nepoškodili, aj keď nie ste doma."
+			],
+			"imgAlt": "Meteostanica a automatické vonkajšie žalúzie"
+		},
+
+		"section3": {
+			"heading": "Scény a ovládanie jedným stlačením",
+			"paragraphs": [
+				"Ráno sa žalúzie v spálni pomaly otvoria spolu so svetlom, scéna „Kino“ zatemní obývačku a „Dobrú noc“ zatvorí tienenie v celom dome. Ovládate jednotlivé okná, miestnosti aj celé poschodia z tlačidla na stene, dotykového panelu alebo telefónu.",
+				"Tienenie môžete ovládať aj na diaľku, takže keď odchádzate na dovolenku, nemusíte obchádzať všetky okná."
+			],
+			"imgAlt": "Dotykový panel s ovládaním žalúzií po miestnostiach"
+		},
+
+		"section4": {
+			"heading": "Tienenie ako súčasť architektúry",
+			"paragraphs": [
+				"Najlepšie tienenie nie je vidieť. Boxy, vodiace lišty a koľajnice závesov skryjeme do fasády, podhľadov alebo ník, takže v interiéri zostávajú čisté línie.",
+				"S architektmi spolupracujeme už vo fáze návrhu, aby sme správne naplánovali miesto pre tienenie, napájanie aj kabeláž. Tiché motory potom tienenie ovládajú tak, že o ňom ani neviete."
+			],
+			"imgAlt": "Skrytá koľajnica motorických závesov v podhľade"
+		},
+
+		"section5": {
+			"heading": "Súkromie a bezpečnosť",
+			"paragraphs": [
+				"Večer sa tienenie zatvorí samo, aby nebolo vidieť dnu. Keď ste preč, systém môže tienenie počas dňa otvárať a zatvárať, akoby ste boli doma, a dom tak nevyzerá opustene."
+			]
+		},
+
+		"section6": {
+			"heading": "Systémy, s ktorými pracujeme",
+			"intro": "Vyberáme podľa typu tienenia, veľkosti domu a toho, čo ďalšie chcete prepojiť.",
+			"items": [
+				{
+					"name": "Lutron",
+					"text": "Špecialista na tienenie a osvetlenie. Mimoriadne tiché motory a presné, synchronizované pohyby, ideálne do luxusných interiérov a na veľké presklené plochy."
+				},
+				{
+					"name": "Crestron",
+					"text": "Tienenie ako súčasť celej inteligentnej domácnosti. Scény so svetlom, audiom a videom, automatika podľa meteostanice a ovládanie z dotykových panelov."
+				},
+				{
+					"name": "Loxone",
+					"text": "Cenovo dostupnejšie riešenie pre rodinné domy. Automatické tienenie podľa slnka a teploty, prepojené s kúrením a ovládané z rovnakej aplikácie ako zvyšok domu."
+				},
+				{
+					"name": "Motory pre tienenie",
+					"text": "Do systému zapojíme motory a pohony bežných výrobcov vonkajších žalúzií, roliet a markíz, takže si tienenie môžete vybrať podľa dizajnu."
+				}
+			]
+		},
+
+		"section7": {
+			"heading": "Ako prebieha realizácia",
+			"item1": {
+				"title": "Konzultácia",
+				"description": "Prejdeme okná, svetové strany a to, čo od tienenia očakávate."
+			},
+			"item2": {
+				"title": "Návrh",
+				"description": "Typy tienenia, motory, senzory, ovládanie a rozpočet."
+			},
+			"item3": {
+				"title": "Inštalácia",
+				"description": "Kabeláž a montáž v spolupráci so stavbou a dodávateľom tienenia."
+			},
+			"item4": {
+				"title": "Programovanie",
+				"description": "Automatika podľa slnka a vetra, scény a ovládanie z panelov aj z telefónu."
+			},
+			"item5": {
+				"title": "Testovanie",
+				"description": "Kontrola koncových polôh, synchronizácie a ochrany proti vetru."
+			},
+			"item6": {
+				"title": "Odovzdanie a servis",
+				"description": "Zaškolenie, dokumentácia a dlhodobá podpora."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Dajú sa motorizovať existujúce žalúzie alebo rolety?",
+				"a": "Často áno. Mnohé vonkajšie žalúzie, rolety a koľajnice závesov sa dajú dovybaviť motorom. Či to pri vašom tienení ide, overíme na mieste podľa typu a stavu."
+			},
+			{
+				"q": "Čo sa stane pri silnom vetre?",
+				"a": "Meteostanica meria rýchlosť vetra a pri prekročení nastavenej hodnoty sa vonkajšie žalúzie a markízy automaticky vytiahnu. Kým vietor nezoslabne, nedajú sa spustiť, aby sa nepoškodili."
+			},
+			{
+				"q": "Môžem tienenie ovládať aj ručne?",
+				"a": "Áno. Popri automatike máte vždy tlačidlo na stene, dotykový panel alebo telefón. Automatiku môžete kedykoľvek prerušiť a pre jednotlivé miestnosti ju aj vypnúť."
+			},
+			{
+				"q": "Pomôže inteligentné tienenie proti prehrievaniu?",
+				"a": "Áno. Vonkajšie tienenie, ktoré zastaví slnko ešte pred sklom, je proti prehrievaniu najúčinnejšie. Automatika ho spúšťa podľa slnka a teploty, takže funguje aj vtedy, keď nie ste doma."
+			},
+			{
+				"q": "Sú motory hlučné?",
+				"a": "Moderné motory, najmä pri vnútorných závesoch a roletách, sú veľmi tiché. Do spální a obývačiek volíme modely, ktoré nerušia."
+			},
+			{
+				"q": "Koľko stojí inteligentné tienenie?",
+				"a": "Závisí od počtu a veľkosti okien, typu tienenia, motorov a od toho, či tienenie prepájame s ďalšími systémami v dome. Po úvodnej bezplatnej konzultácii pripravíme návrh a orientačný rozpočet."
+			}
+		]
+	},
+
+	"climate": {
+		"meta": {
+			"title": "Inteligentné kúrenie a klíma | Termostaty",
+			"description": "Inteligentné riadenie kúrenia, chladenia a vetrania po miestnostiach. Termostaty, rozvrhy a ovládanie z telefónu v jednom systéme Crestron alebo Loxone."
+		},
+		"heading": "Klíma",
+		"title": "Inteligentné kúrenie, chladenie a vetranie pre vily a domy",
+		"subtitle": "Navrhujeme a inštalujeme riadenie teploty po miestnostiach: podlahové kúrenie, tepelné čerpadlá, klimatizácie aj rekuperáciu v jednom systéme s termostatmi, rozvrhmi a ovládaním z telefónu.",
+		"exploreBtn": "Ako funguje inteligentná klíma",
+		"imgAlt": "Nástenný termostat v modernom interiéri vily",
+		"intro": {
+			"heading": "Správna teplota v každej miestnosti",
+			"paragraphs": [
+				"Každá miestnosť potrebuje inú teplotu. V spálni sa lepšie spí v chladnejšom, kúpeľňa má byť ráno teplá a obývačka s veľkými oknami sa v lete prehrieva skôr ako zvyšok domu.",
+				"Inteligentné riadenie klímy stráži teplotu v každej zóne zvlášť, spojí kúrenie, chladenie a vetranie do jedného systému a prispôsobí sa tomu, kedy ste doma a čo práve robíte."
+			],
+			"imgAlt": "Termostat a riadenie teploty v obývačke"
+		},
+		"section1": {
+			"heading": "Kúrenie a chladenie po miestnostiach",
+			"paragraphs": [
+				"Každá miestnosť má vlastný snímač a vlastné nastavenie. Systém riadi podlahové kúrenie, radiátory, fancoily aj klimatizačné jednotky, takže v každej zóne je presne toľko tepla alebo chladu, koľko potrebujete.",
+				"Namiesto jedného termostatu pre celý dom tak máte komfort v každej miestnosti a nekúri sa tam, kde to nie je potrebné."
+			],
+			"imgAlt": "Riadenie teploty po zónach v rodinnom dome"
+		},
+		"section2": {
+			"heading": "Tepelné čerpadlo, klimatizácia a rekuperácia v jednom systéme",
+			"paragraphs": [
+				"Prepojíme tepelné čerpadlo, kotol, klimatizácie aj rekuperačnú jednotku, aby spolu spolupracovali. Systém stráži, aby sa v jednej miestnosti nekúrilo a nechladilo zároveň, a prepína medzi kúrením a chladením podľa ročného obdobia.",
+				"Rekuperácia vetrá podľa kvality vzduchu a vlhkosti, takže v dome je čerstvý vzduch bez otvárania okien."
+			],
+			"imgAlt": "Tepelné čerpadlo a rekuperačná jednotka prepojené so systémom inteligentnej domácnosti"
+		},
+		"section3": {
+			"heading": "Rozvrhy, prítomnosť a spolupráca s tienením",
+			"paragraphs": [
+				"Nastavíte si rozvrhy na ráno, deň, večer aj noc. Keď odídete, dom prejde do útlmu, a keď otvoríte okno, kúrenie v miestnosti sa samo vypne.",
+				"Klíma spolupracuje s tienením: v lete sa žalúzie na osvetlenej strane zatvoria skôr, než sa miestnosť prehreje, a v zime pustia slnko dnu, aby pomohlo s kúrením."
+			],
+			"imgAlt": "Rozvrh teplôt na dotykovom paneli inteligentnej domácnosti"
+		},
+		"section4": {
+			"heading": "Termostaty, ktoré ladia s interiérom",
+			"paragraphs": [
+				"Používame dizajnové termostaty ako Crestron Horizon alebo Loxone Touch, ktoré ladia s vypínačmi a tlačidlami v dome. Ak nechcete na stene žiadne ovládanie, skryjeme snímače teploty a vlhkosti a teplotu ovládate z panelu alebo telefónu.",
+				"Hodí sa do novostavieb aj rekonštrukcií. S architektmi plánujeme umiestnenie termostatov a snímačov už vo fáze návrhu."
+			],
+			"imgAlt": "Dizajnový termostat Crestron Horizon na stene"
+		},
+		"section5": {
+			"heading": "Ovládanie odkiaľkoľvek a prehľad o spotrebe",
+			"paragraphs": [
+				"Teplotu meníte z telefónu, dotykového panelu alebo tlačidla. Pred návratom z dovolenky dom vykúrite na diaľku a chatu alebo apartmán zohrejete ešte pred príchodom hostí.",
+				"V aplikácii vidíte teploty vo všetkých miestnostiach a spotrebu energie. Ak máte fotovoltiku, systém môže prebytky využiť na ohrev vody alebo predkúrenie domu."
+			],
+			"imgAlt": "Ovládanie teploty v dome z telefónu"
+		},
+		"section6": {
+			"heading": "Systémy, s ktorými pracujeme",
+			"intro": "Vyberáme podľa typu kúrenia, veľkosti domu a toho, čo ďalšie chcete prepojiť.",
+			"items": [
+				{
+					"name": "Crestron",
+					"text": "Termostaty Horizon a riadenie klímy ako súčasť celej inteligentnej domácnosti. Scény so svetlom a tienením a ovládanie z dotykových panelov."
+				},
+				{
+					"name": "Loxone",
+					"text": "Riadenie kúrenia a chladenia po miestnostiach pre rodinné domy. Rozvrhy, detekcia otvoreného okna a spolupráca s tienením v jednej aplikácii."
+				},
+				{
+					"name": "Tepelné čerpadlá a klimatizácie",
+					"text": "Tepelné čerpadlá, kotly a klimatizačné jednotky pripájame cez Modbus, KNX alebo rozhranie výrobcu, takže ich ovládate z rovnakého systému."
+				},
+				{
+					"name": "Rekuperácia a vetranie",
+					"text": "Rekuperačné jednotky riadime podľa CO₂, vlhkosti a prítomnosti, aby bol vzduch v dome čerstvý bez zbytočných strát tepla."
+				}
+			]
+		},
+		"section7": {
+			"heading": "Ako prebieha realizácia",
+			"item1": {
+				"title": "Konzultácia",
+				"description": "Prejdeme zdroje tepla, miestnosti a to, ako dom používate."
+			},
+			"item2": {
+				"title": "Návrh",
+				"description": "Zóny, termostaty, snímače, napojenie technológií a rozpočet."
+			},
+			"item3": {
+				"title": "Inštalácia",
+				"description": "Kabeláž a montáž v spolupráci s kúrenármi a dodávateľmi technológií."
+			},
+			"item4": {
+				"title": "Programovanie",
+				"description": "Rozvrhy, režimy domu, spolupráca s tienením a ovládanie z telefónu."
+			},
+			"item5": {
+				"title": "Ladenie",
+				"description": "Kontrola teplôt v zónach a doladenie regulácie v prevádzke."
+			},
+			"item6": {
+				"title": "Odovzdanie a servis",
+				"description": "Zaškolenie, dokumentácia a dlhodobá podpora."
+			}
+		},
+		"faqs": [
+			{
+				"q": "Dá sa napojiť existujúce kúrenie?",
+				"a": "Väčšinou áno. Podlahové kúrenie, radiátory, kotly aj tepelné čerpadlá sa dajú do systému pripojiť cez termoelektrické hlavice, reléové výstupy alebo komunikačné rozhranie. Možnosti overíme na mieste."
+			},
+			{
+				"q": "Ktoré klimatizácie a tepelné čerpadlá viete pripojiť?",
+				"a": "Pripájame jednotky s rozhraním Modbus, KNX alebo s vlastnou bránou výrobcu. Konkrétny model overíme ešte pred návrhom, aby bolo jasné, ktoré funkcie sa budú dať ovládať."
+			},
+			{
+				"q": "Ušetrí inteligentné riadenie energiu?",
+				"a": "Pomáha tým, že nekúri v prázdnych miestnostiach, vypína kúrenie pri otvorenom okne, znižuje teplotu, keď nie ste doma, a spolupracuje s tienením. Výsledok závisí od domu, zdroja tepla a od toho, ako dom používate."
+			},
+			{
+				"q": "Čo ak vypadne internet?",
+				"a": "Regulácia beží na riadiacej jednotke priamo v dome, takže kúrenie aj rozvrhy fungujú ďalej. Bez internetu nefunguje len ovládanie na diaľku mimo domova."
+			},
+			{
+				"q": "Musí byť v každej miestnosti termostat na stene?",
+				"a": "Nemusí. Snímač teploty môže byť skrytý a teplotu potom ovládate z panelu alebo telefónu. Termostat na stenu dávame tam, kde chcete mať ovládanie po ruke."
+			},
+			{
+				"q": "Koľko stojí inteligentné riadenie klímy?",
+				"a": "Závisí od počtu zón, typu kúrenia a chladenia, zvolených termostatov a od toho, čo ďalšie v dome prepájame. Po úvodnej bezplatnej konzultácii pripravíme návrh a orientačný rozpočet."
+			}
+		]
+	},
+
+	"security": {
+		"meta": {
+			"title": "Zabezpečenie domu | Alarm, kamery, Jablotron",
+			"description": "Zabezpečenie domu a vily: zabezpečovacie systémy Jablotron, Paradox a Risco, kamery Ubiquiti a prístupy v jednom systéme. Návrh a inštalácia."
+		},
+		"heading": "Zabezpečenie",
+		"title": "Zabezpečenie domu a vily: alarm, kamery a snímače v jednom systéme",
+		"subtitle": "Navrhujeme a inštalujeme zabezpečovacie systémy, kamery a bezpečnostné snímače prepojené s osvetlením, tienením a prístupmi, aby ste mali dom pod kontrolou odkiaľkoľvek.",
+		"exploreBtn": "Ako funguje inteligentné zabezpečenie",
+		"imgAlt": "Moderná vila s kamerovým systémom a vonkajším osvetlením",
+
+		"intro": {
+			"heading": "Zabezpečenie ako súčasť domu, nie doplnok",
+			"paragraphs": [
+				"Alarm, kamery a snímače fungujú najlepšie, keď nie sú každý sám za seba. Prepojené s osvetlením, tienením a prístupmi reagujú na to, čo sa deje, a vy vidíte stav domu na jednom mieste.",
+				"Keď odchádzate, jedným tlačidlom zapnete alarm, zhasnete a zatvoríte tienenie. Keď sa niečo stane, dostanete upozornenie do telefónu a hneď vidíte záber z kamery."
+			],
+			"imgAlt": "Klávesnica zabezpečovacieho systému pri vstupe do domu"
+		},
+
+		"section1": {
+			"heading": "Zabezpečovacie systémy Jablotron, Paradox a Risco",
+			"paragraphs": [
+				"Navrhneme rozmiestnenie pohybových, magnetických a trieštivých snímačov tak, aby bol strážený celý dom bez slepých miest. Rozdelíme ho do sekcií, takže môžete večer zastrážiť prízemie a na poschodí sa voľne pohybovať.",
+				"Systém sa ovláda z klávesnice, prívesku, aplikácie alebo priamo z panelu inteligentnej domácnosti a dá sa pripojiť na pult centralizovanej ochrany bezpečnostnej agentúry."
+			],
+			"imgAlt": "Pohybový snímač zabezpečovacieho systému v interiéri"
+		},
+
+		"section2": {
+			"heading": "Kamerový systém so živým obrazom kdekoľvek",
+			"paragraphs": [
+				"Inštalujeme kamerové systémy Ubiquiti UniFi Protect s nahrávaním priamo v dome. Záznam zostáva vo vašom rekordéri, nie v cudzom cloude.",
+				"Živý obraz z kamier vidíte v telefóne, na dotykových paneloch aj na televízore. Otočné PTZ kamery ovládate z panelu a inteligentná detekcia rozlíši človeka alebo auto od konára vo vetre."
+			],
+			"imgAlt": "Vonkajšia kamera Ubiquiti na fasáde domu"
+		},
+
+		"section3": {
+			"heading": "Dom, ktorý reaguje na poplach",
+			"paragraphs": [
+				"Pri narušení sa rozsvietia svetlá v dome aj na záhrade, otvorí sa tienenie, aby bolo vidieť dnu, a vám príde upozornenie so záberom z kamery. Keď niekto zazvoní, obraz z kamery sa sám zobrazí na paneli.",
+				"Keď ste preč, systém simuluje prítomnosť: rozsvecuje a zhasína svetlá a pohybuje tienením, takže dom nevyzerá prázdny."
+			],
+			"imgAlt": "Dotykový panel so stavom zabezpečenia a obrazom z kamier"
+		},
+
+		"section4": {
+			"heading": "Ochrana proti vode, ohňu a úniku plynu",
+			"paragraphs": [
+				"Zabezpečenie nie je len o zlodejoch. Detektory dymu, zaplavenia a plynu strážia dom nonstop. Pri úniku vody systém sám zatvorí hlavný ventil, pri požiari rozsvieti únikové cesty a otvorí tienenie.",
+				"Upozornenie dostanete okamžite, nech ste kdekoľvek, a viete, čo sa stalo a kde."
+			],
+			"imgAlt": "Detektor zaplavenia pri práčke v technickej miestnosti"
+		},
+
+		"section5": {
+			"heading": "Plánujeme spolu s architektmi",
+			"paragraphs": [
+				"Snímače, kamery a kabeláž plánujeme už vo fáze projektu, aby boli nenápadné a pokryli všetky dôležité miesta. Pri rekonštrukciách volíme bezdrôtové snímače, ktoré nevyžadujú sekanie stien."
+			]
+		},
+
+		"section6": {
+			"heading": "Systémy, s ktorými pracujeme",
+			"intro": "Vyberáme podľa veľkosti domu, požiadaviek na zabezpečenie a toho, čo ďalšie chcete prepojiť.",
+			"items": [
+				{
+					"name": "Jablotron",
+					"text": "Český zabezpečovací systém s aplikáciou MyJABLOTRON, drôtovými aj bezdrôtovými snímačmi a možnosťou pripojenia na pult centralizovanej ochrany."
+				},
+				{
+					"name": "Paradox a Risco",
+					"text": "Profesionálne zabezpečovacie ústredne pre väčšie domy a vily, ktoré prepájame s osvetlením a ovládaním inteligentnej domácnosti."
+				},
+				{
+					"name": "Ubiquiti UniFi",
+					"text": "Kamery UniFi Protect s lokálnym nahrávaním a inteligentnou detekciou spolu so sieťou UniFi a prístupmi UniFi Access v jednom ekosystéme."
+				},
+				{
+					"name": "Crestron a Loxone",
+					"text": "Riadiaci systém, ktorý spojí alarm, kamery, osvetlenie a tienenie do scén a ukáže všetko na jednom paneli alebo v jednej aplikácii."
+				}
+			]
+		},
+
+		"section7": {
+			"heading": "Ako prebieha realizácia",
+			"item1": {
+				"title": "Konzultácia",
+				"description": "Prejdeme dom, pozemok a riziká, na ktoré sa chcete pripraviť."
+			},
+			"item2": {
+				"title": "Návrh",
+				"description": "Rozmiestnenie snímačov a kamier, sekcie, napojenie na ďalšie systémy a rozpočet."
+			},
+			"item3": {
+				"title": "Inštalácia",
+				"description": "Kabeláž a montáž v spolupráci so stavbou."
+			},
+			"item4": {
+				"title": "Programovanie",
+				"description": "Sekcie, scény, upozornenia a ovládanie z panelov aj z telefónu."
+			},
+			"item5": {
+				"title": "Testovanie",
+				"description": "Kontrola všetkých snímačov, kamier, sirén a prenosu poplachov."
+			},
+			"item6": {
+				"title": "Odovzdanie a servis",
+				"description": "Zaškolenie, dokumentácia a dlhodobá podpora."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Dá sa alarm pripojiť na pult centralizovanej ochrany?",
+				"a": "Áno. Zabezpečovací systém pripojíme na pult bezpečnostnej agentúry, ktorá pri poplachu overí situáciu a vyšle zásahovú jednotku. Zmluvu uzatvárate priamo s agentúrou."
+			},
+			{
+				"q": "Čo sa stane pri výpadku prúdu alebo internetu?",
+				"a": "Ústredňa má záložný akumulátor a stráži dom aj bez elektriny. Poplach môže odoslať cez GSM komunikátor, takže funguje aj bez internetu."
+			},
+			{
+				"q": "Kde sa ukladajú záznamy z kamier?",
+				"a": "Pri systémoch UniFi Protect sa záznam ukladá do rekordéra priamo u vás doma. Prístup k nemu máte len vy a tí, ktorým ho povolíte."
+			},
+			{
+				"q": "Nebude alarm spúšťať náš pes alebo mačka?",
+				"a": "Používame pohybové snímače odolné voči domácim zvieratám a rozmiestnime ich tak, aby zvieratá nespôsobovali falošné poplachy."
+			},
+			{
+				"q": "Dá sa zabezpečenie doplniť do hotového domu?",
+				"a": "Áno. Do hotových domov používame bezdrôtové snímače a kamery napájané cez sieťový kábel, takže inštalácia je rýchla a bez veľkých zásahov."
+			},
+			{
+				"q": "Koľko stojí zabezpečenie domu?",
+				"a": "Závisí od veľkosti domu, počtu snímačov a kamier, zvoleného systému a od toho, čo ďalšie prepájame. Po úvodnej bezplatnej konzultácii pripravíme návrh a orientačný rozpočet."
+			}
+		]
+	},
+
+	"aboutUs": {
+		"meta": {
+			"title": "O nás | Experti na Crestron a Loxone",
+			"desc": "Spoznajte P&A Vision: programátori inteligentných domácností s 15+ rokmi medzinárodných skúseností s Crestron, Loxone a Lutron. Slovensko, Česko, EÚ."
+		},
+
+		"title": "O nás",
+
+		"whoWeAre": {
+			"title": "Kto sme",
+			"desc": [
+				"Prinášame viac ako 15 rokov medzinárodných skúseností (Spojené kráľovstvo) s inteligentnými domácnosťami, prémiovými AV inštaláciami a pokročilou automatizáciou budov.",
+				"Navrhujeme a dodávame exkluzívne riešenia, ktoré technológie spájajú do jedného dokonale zladeného systému, s dôrazom na komfort, dizajn a absolútnu spoľahlivosť. Pracujeme s prémiovými platformami ako Crestron, Crestron Home, Loxone a Lutron, ktoré umožňujú intuitívne ovládanie osvetlenia, audia, videa, tienenia a celého prostredia nehnuteľnosti.",
+				"Všetky technológie, od multimédií a osvetlenia až po riadenie energie, integrujeme do jednej elegantnej a jednoducho ovládateľnej platformy. Výsledkom je priestor, ktorý reaguje na potreby používateľov a prináša skutočne výnimočný zážitok.",
+				"Naše projekty zahŕňajú aj pokročilé zabezpečenie nehnuteľností. Realizujeme profesionálne systémy značiek Jablotron, Paradox a Risco, prístupové systémy UniFi Access a Tedee a moderné kamerové a sieťové technológie Ubiquiti.",
+				"Každý projekt je pre nás jedinečný. Vytvárame riešenia na mieru, ktoré spĺňajú najvyššie nároky na bezpečnosť, estetiku a technologickú dokonalosť."
+			]
+		},
+
+		"ourTeam": {
+			"title": "Náš tím",
+			"programmer": "Programátor"
+		}
+	},
+
+	"forDevs": {
+		"meta": {
+			"title": "Inteligentná domácnosť pre developerov",
+			"description": "Automatizácia pre developerov a bytové domy. Nižšie náklady na výstavbu, vyššia hodnota bytov. Loxone, Crestron, Lutron od návrhu po odovzdanie."
+		},
+		"heading": "Inteligentná automatizácia pre developerov",
+		"subheading": "vyššia predajná cena bytov · nižšie náklady na realizáciu · rýchlejší predaj.",
+
+		"faqs": [
+			{
+				"q": "Kedy plánovať inteligentnú kabeláž v developerskom projekte?",
+				"a": "Ideálne vo fáze projektu. Keď kabeláž a topológiu systému určíte pred výstavbou, vyhnete sa drahým dodatočným úpravám a cena na jednotku zostane predvídateľná."
+			},
+			{
+				"q": "Ako automatizácia znižuje náklady na stavbu?",
+				"a": "Loxone Tree používa jednu voľne vedenú zbernicu namiesto hviezdicovej kabeláže, čo podľa výrobcu znižuje prácu s kabelážou až o 80 % oproti klasickej novostavbe. Jeden integrovaný systém navyše nahradí niekoľko samostatných, čím sa znižuje množstvo materiálu aj počet profesií na stavbe."
+			},
+			{
+				"q": "Dodávate projektovú dokumentáciu a revízie?",
+				"a": "Áno. Dodáme projektové výkresy, štandardy, výkazy materiálu, revízne správy a kompletnú odovzdávaciu dokumentáciu a koordinujeme sa s TZB, stavbou a IT."
+			},
+			{
+				"q": "Koľko stojí inteligentná automatizácia na jednu jednotku?",
+				"a": "Závisí od rozsahu a úrovne výbavy. Pre každý typ jednotky definujeme opakovateľný štandard, takže dostanete pevnú cenu na jednotku, ktorá sa predvídateľne škáluje v celej budove."
+			},
+			{
+				"q": "Dá sa jeden systém použiť pre rôzne typy jednotiek?",
+				"a": "Áno. Rovnaká platforma funguje od garsónky po penthouse. Platíte len za rozsah, ktorý každá jednotka potrebuje, s jednotným štandardom v celom projekte."
+			},
+			{
+				"q": "Môžu si kupujúci byt po nasťahovaní rozšíriť alebo upraviť?",
+				"a": "Áno. Loxone Air pridáva bezdrôtové zariadenia bez stavebných prác, takže obyvatelia môžu neskôr rozšíriť osvetlenie, snímače alebo ovládanie bez novej kabeláže."
+			},
+			{
+				"q": "Podporuje systém meranie energie a diaľkové odpočty?",
+				"a": "Áno. Integrujeme monitoring energie a diaľkové odpočty tepla, teplej a studenej vody, čo je čoraz dôležitejšie, keďže európska legislatíva smeruje k povinným diaľkovým odpočtom v nových budovách."
+			},
+			{
+				"q": "Koordinujete sa s harmonogramom stavby a ďalšími profesiami?",
+				"a": "Áno. Pracujeme v etapách spolu so stavbou: návrh, hrubé rozvody, kompletizácia, konfigurácia, revízia a odovzdanie, a koordinujeme sa priamo s ďalšími profesiami na stavbe."
+			},
+			{
+				"q": "Pomáha automatizácia predať byty?",
+				"a": "Inteligentné funkcie sa v novostavbách čoraz viac očakávajú. Pomáhajú jednotky odlíšiť, podporujú vyššiu cenu a oslovia kupujúcich, ktorým záleží na úsporách energie."
+			},
+			{
+				"q": "Kde pôsobíte?",
+				"a": "Na Slovensku, v Česku a v celej EÚ, na rezidenčných projektoch, bytových domoch aj komerčných stavbách."
+			}
+		],
+
+		"exploreBtn": "Riešenia pre developerov",
+
+		"section1": {
+			"heading": "Prečo technológie Crestron zvyšujú hodnotu nehnuteľnosti",
+			"list": [
+				"Dnešní kupujúci a nájomníci očakávajú inteligentnú automatizáciu ako štandard prémiových rezidenčných a komerčných projektov.",
+				"Nehnuteľnosti s automatizáciou Crestron dosahujú vyššiu trhovú hodnotu a vynikajú na konkurenčnom realitnom trhu.",
+				"Škálovateľná infraštruktúra pripravená na budúce technológie, aktualizácie a meniace sa požiadavky používateľov.",
+				"Vyššia energetická efektivita a podpora plnenia európskych noriem udržateľnosti a energetickej hospodárnosti budov."
+			]
+		},
+
+		"section2": {
+			"heading": "Čo dodávame developerom",
+			"list": [
+				"Kompletný návrh systému, technická dokumentácia, výkresy, špecifikácie, výkaz materiálu a koordinácia so stavbou, TZB a IT.",
+				"Slaboprúdové a elektroinštalácie pre luxusné domy, bytové projekty, administratívne budovy, hotely a komerčné nehnuteľnosti.",
+				"Profesionálna integrácia Crestron pre osvetlenie, klímu, tienenie, kontrolu prístupu, zabezpečenie a AV technológie.",
+				"Sieťová infraštruktúra na profesionálnej úrovni s riešeniami Ubiquiti, MikroTik a Cisco.",
+				"Inteligentný monitoring a meranie energie pripravené na súčasnú aj budúcu európsku legislatívu.",
+				"Testovanie, uvedenie do prevádzky, dokumentácia skutočného vyhotovenia a odovzdanie projektu.",
+				"Záruka, údržba, vzdialený monitoring a dlhodobá technická podpora."
+			]
+		},
+
+		"section3": {
+			"heading": "Ako znižujeme náklady projektu",
+			"list": [
+				"Jedna integrovaná platforma Crestron nahradí niekoľko samostatných systémov pre osvetlenie, klímu, tienenie, zabezpečenie a ovládanie AV.",
+				"Štandardizovaná automatizácia vo viacerých bytových jednotkách znižuje náklady na inštaláciu a zjednodušuje budúcu údržbu.",
+				"Modulárna architektúra umožňuje škálovať projekty od luxusných bytov po veľké rezidenčné komplexy bez prepracovania celého systému.",
+				"Centralizovaná správa budovy znižuje prevádzkové náklady a zvyšuje dlhodobú spoľahlivosť.",
+				"Jeden partner pre návrh, programovanie, uvedenie do prevádzky a podporu minimalizuje zdržania pri koordinácii a riziká projektu."
+			]
+		},
+
+		"section4": {
+			"heading": "Riadenie energie a integrácia fotovoltiky",
+			"subheading": "Crestron prepojí fotovoltiku, batériové úložisko, TZB, osvetlenie a riadenie energie do jednej inteligentnej platformy, ktorá pomáha znižovať prevádzkové náklady a maximalizovať energetickú efektivitu.",
+			"list": [
+				"Automatická optimalizácia spotreby energie na mieste podľa aktuálnej výroby fotovoltiky.",
+				"Inteligentná správa batériového úložiska pre efektívne nabíjanie, vybíjanie a optimalizáciu energie.",
+				"Koordinácia kúrenia, chladenia, tienenia, osvetlenia a nabíjania elektromobilov pre maximálne využitie obnoviteľnej energie.",
+				"Monitoring a reporting energie v reálnom čase pre vlastníkov budov, správcov a obyvateľov.",
+				"Nižšie prevádzkové náklady a zároveň vyššia udržateľnosť a trhová hodnota rezidenčných a komerčných projektov."
+			]
+		},
+
+		"section5": {
+			"heading": "Etapy realizácie projektu",
+			"list": [
+				"Návrh systému a projektovanie",
+				"Elektroinštalácia a kabeláž",
+				"Montáž zariadení",
+				"Programovanie Crestron a uvedenie do prevádzky",
+				"Testovanie, odovzdanie a priebežná podpora"
+			]
+		},
+
+		"section6": {
+			"heading": "Náš postup",
+			"list": [
+				"Pošlite nám projektovú dokumentáciu (PDF, DWG alebo BIM).",
+				"Pripravíme kompletný návrh systému Crestron a cenovú ponuku projektu.",
+				"Náš tím zabezpečí inštaláciu, integráciu a koordináciu počas celej výstavby.",
+				"Systém uvedieme do prevádzky, zaškolíme používateľov a poskytneme dlhodobú technickú podporu."
+			]
+		}
+	},
+
+	"forArchitects": {
+		"meta": {
+			"title": "Partner pre architektov | Inteligentné vily",
+			"description": "Architekti víl a luxusných domov: spolupracujte s P&A Vision, integrátorom Crestron, Loxone a Lutron. Podpora od konceptu po odovzdanie v celej EÚ."
+		},
+		"heading": "Váš návrh, plne integrovaný. Technický partner pre architektov víl a luxusných rezidencií.",
+		"subheading": "S architektmi spolupracujeme už od úvodného konceptu, aby osvetlenie, tienenie, audio/video a riadenie klímy boli súčasťou návrhu, nie dodatočným doplnkom.",
+
+		"faqs": [
+			{
+				"q": "Kedy by mal architekt prizvať integrátora inteligentnej domácnosti?",
+				"a": "Ideálne vo fáze konceptu alebo štúdie. Niky pre tienenie, trasy káblov, technická miestnosť a hĺbky podhľadov sa potom dajú zapracovať do návrhu, čím sa vyhnete drahým zmenám na stavbe a zachováte zámer návrhu."
+			},
+			{
+				"q": "Aké výkresy potrebujete na prvý návrh?",
+				"a": "Na začiatok stačia pôdorysy, rezy, koncept interiéru a predstava klienta o ovládaní domu. Prijímame PDF, DWG alebo BIM a môžeme začať aj z rannej fázy konceptu."
+			},
+			{
+				"q": "Pracujete s BIM a DWG súbormi?",
+				"a": "Áno. Do vašich výkresov doplníme návrh systému, trasy káblov, umiestnenie ovládacích prvkov a usporiadanie technickej miestnosti, takže všetko zostane v súlade s vaším projektom."
+			},
+			{
+				"q": "Viete sa koordinovať s naším interiérovým dizajnérom?",
+				"a": "Áno. Umiestnenie tlačidiel, reproduktorov, obrazoviek a svietidiel koordinujeme s vami aj s interiérovým dizajnérom, aby technika zapadla do celkového návrhu."
+			},
+			{
+				"q": "Dá sa technika skryť, aby neovplyvnila interiér?",
+				"a": "Áno. Používame skryté stropné reproduktory, ukryté obrazovky a projekciu, integrované tienenie a osvetlenie bez viditeľného hardvéru. Kľúčové je naplánovať ich včas, ideálne vo fáze návrhu."
+			},
+			{
+				"q": "Crestron, Loxone alebo Lutron: čo odporučiť klientovi?",
+				"a": "Crestron sa hodí pre veľké, náročné vily, ktoré potrebujú maximálne prispôsobenie. Lutron vyniká v prémiovom riadení osvetlenia a tienenia. Loxone je cenovo efektívna voľba pre malé a stredne veľké domy. Pomôžeme vybrať podľa rozsahu projektu, rozpočtu a požiadaviek klienta."
+			},
+			{
+				"q": "Dodávate dokumentáciu, testovanie a odovzdanie?",
+				"a": "Áno. Dodávame technickú dokumentáciu, výkazy materiálu, revízne správy a kompletnú odovzdávaciu dokumentáciu. Systém otestujeme, uvedieme do prevádzky a pred odovzdaním zaškolíme klienta."
+			},
+			{
+				"q": "Kto sa o systém stará po odovzdaní?",
+				"a": "My. Ponúkame záručný aj pozáručný servis, vzdialenú správu a technickú podporu, takže váš klient má vždy jeden kontakt."
+			},
+			{
+				"q": "Pracujete aj mimo Česka?",
+				"a": "Áno. Pracujeme na Slovensku, v Česku, v celej EÚ aj mimo nej, na vilách, luxusných rezidenciách aj komerčných projektoch. Pošlite nám podrobnosti o projekte a potvrdíme, ako ho môžeme podporiť."
+			}
+		],
+
+		"exploreBtn": "Spolupráca s architektmi",
+
+		"section1": {
+			"heading": "Prečo architekti spolupracujú s integrátorom včas",
+			"list": [
+				"V stenách chýbajú niky pre žalúzie a koľajnice závesov",
+				"Trasy káblov a chráničky nie sú naplánované, takže skryté riešenia sú nemožné",
+				"Chýba vyhradený rack alebo technická miestnosť",
+				"Podhľady sú príliš plytké pre stropné reproduktory a zdroje svietidiel",
+				"Tlačidlá a panely sú rozmiestnené náhodne a narúšajú kompozíciu interiéru",
+				"Klienti chcú „inteligentné“ funkcie neskoro, keď sú zmeny drahé"
+			],
+			"txt1": "Tieto veci riešime na papieri, skôr ako sa stanú problémom na stavbe."
+		},
+
+		"section2": {
+			"heading": "Ako pracujeme s vaším ateliérom",
+			"list": [
+				"Konzultácia vo fáze konceptu: prejdeme váš koncept a poradíme, s čím v návrhu počítať.",
+				"Technické podklady: architektúra systému, plány kabeláže a zákresy do vašich výkresov DWG/PDF/BIM.",
+				"Zosúladenie s interiérom: umiestnenie tlačidiel, reproduktorov a obrazoviek koordinujeme s vami a interiérovým dizajnérom.",
+				"Koordinácia profesií: spolupracujeme s elektro, TZB, IT a dodávateľmi tienenia, aby sa zámer vášho návrhu zachoval aj na stavbe.",
+				"Vedenie zostáva vám: prispôsobíme sa vášmu dizajnovému jazyku a nevnucujeme vlastný."
+			]
+		},
+
+		"section3": {
+			"heading": "Čo prinášame do vašich projektov",
+			"list": [
+				"Viac ako 15 rokov medzinárodných skúseností s inteligentnými domácnosťami, prémiovým AV a automatizáciou budov",
+				"Prémiové platformy: Crestron, Crestron Home, Loxone, Lutron",
+				"Kompletný rozsah od jedného tímu: návrh, programovanie, uvedenie do prevádzky, odovzdanie a servis",
+				"Dokumentácia, revízne správy a odovzdávacia dokumentácia",
+				"Projekty na Slovensku, v Česku a v celej EÚ"
+			]
+		},
+
+		"section4": {
+			"heading": "Technológie, ktoré rešpektujú váš návrh",
+			"list": [
+				"Osvetlenie: architektonické scény, DALI, stmievanie bez viditeľného hardvéru",
+				"Audio: skryté a stropné reproduktory",
+				"Video: domáce kino, skryté obrazovky a projekcia",
+				"Tienenie: motorické žalúzie a závesy integrované do architektúry",
+				"Klíma: zónové kúrenie a chladenie",
+				"Zabezpečenie a prístup: kamery, zámky, brány",
+				"Sieť: infraštruktúra za tým všetkým (Ubiquiti, MikroTik, Cisco)"
+			]
+		},
+
+		"section5": {
+			"heading": "Výber správnej platformy pre klienta",
+			"bestFor": "Najlepšie pre",
+			"scale": "Rozsah",
+			"customization": "Prispôsobenie",
+			"crestronBestFor": "Veľké, náročné vily a ovládanie úplne na mieru",
+			"lutronBestFor": "Prémiové riadenie osvetlenia a tienenia",
+			"loxoneBestFor": "Cenovo efektívne inteligentné domácnosti",
+			"crestronScale": "Veľmi veľký, desiatky zón",
+			"lutronScale": "Zameraný na osvetlenie",
+			"loxoneScale": "Malé až stredné",
+			"crestronCustomization": "Najvyššie",
+			"lutronCustomization": "Vysoké pre osvetlenie",
+			"loxoneCustomization": "Stredné"
+		},
+
+		"section6": {
+			"heading": "Typické scenáre víl, ktoré podporujeme",
+			"list": [
+				"Vila s viacerými zónami a svetelnými scénami v celom dome",
+				"Domáce kino a mediálna miestnosť",
+				"Terasa s bazénom a vonkajšie priestory",
+				"Hosťovský dom alebo prístavba v rovnakom systéme",
+				"Plánovanie technickej miestnosti a racku"
+			]
+		},
+		"section7": {
+			"heading": "Priebeh spolupráce",
+			"list": [
+				"Úvodný hovor o vašom aktuálnom alebo pripravovanom projekte",
+				"Pošlete výkresy (PDF, DWG, BIM)",
+				"Pripravíme technický koncept a zákresy do výkresov",
+				"Spoločná revízia s vami a interiérovým dizajnérom",
+				"Koordinácia počas výstavby",
+				"Programovanie, uvedenie do prevádzky a odovzdanie",
+				"Priebežný servis a podpora"
+			]
+		},
+		"section8": {
+			"heading": "Čo potrebujeme od vás / čo dostanete",
+			"list": [
+				"Pošlete: pôdorysy, rezy, koncept interiéru, požiadavky klienta",
+				"Dostanete: koncept systému, zákresy do výkresov, výkaz materiálu, odhad rozpočtu, podklady pre harmonogram"
+			]
+		}
+	},
+
+	"loxoneSmartHome": {
+		"meta": {
+			"title": "Loxone Smart Home | Inštalácia a programovanie",
+			"description": "Loxone na Slovensku a v Česku: návrh, inštalácia, programovanie a podpora. Osvetlenie, kúrenie, tienenie, zabezpečenie a fotovoltika v jednom systéme."
+		},
+
+		"faqs": [
+			{
+				"q": "Je Loxone lepší ako tradičné systémy inteligentnej domácnosti?",
+				"a": "Loxone sa zameriava na skutočnú automatizáciu, nie len na jednoduché ovládanie na diaľku, takže dom potrebuje menej ručných zásahov."
+			},
+			{
+				"q": "Dá sa Loxone prepojiť s fotovoltikou?",
+				"a": "Áno. Loxone podporuje pokročilé riadenie energie a integráciu fotovoltiky."
+			},
+			{
+				"q": "Funguje Loxone s inteligentným osvetlením?",
+				"a": "Áno. Automatizácia osvetlenia patrí k hlavným silným stránkam Loxone."
+			},
+			{
+				"q": "Dokáže Loxone riadiť kúrenie a chladenie?",
+				"a": "Áno. Zabezpečuje inteligentné riadenie klímy v celej nehnuteľnosti."
+			},
+			{
+				"q": "Hodí sa Loxone do luxusných domov?",
+				"a": "Áno. Loxone sa bežne používa v prémiových rezidenčných projektoch po celej Európe."
+			}
+		]
+	},
+
+	"crestronIntegration": {
+		"meta": {
+			"title": "Crestron integrátor | Inteligentná domácnosť",
+			"description": "Integrátor Crestron pre vily a luxusné domy: návrh, inštalácia, programovanie a servis. Osvetlenie, AV, tienenie, klíma a zabezpečenie v jednom systéme."
+		},
+		"heading": "Automatizácia domácnosti Crestron a inteligentné bývanie",
+		"subheading": "Majte celý dom pod kontrolou cez jednu inteligentnú platformu. Crestron prepojí osvetlenie, klímu, zabezpečenie, zábavu, tienenie a kontrolu prístupu do jedného luxusného zážitku z inteligentnej domácnosti.",
+		"heroSecondaryBtn": "Riešenia Crestron",
+
+		"section1": {
+			"heading": "Prečo Crestron?",
+
+			"description": [
+				"Crestron patrí k najdôveryhodnejším platformám automatizácie na svete pre luxusné domy, prémiové rezidencie a inteligentné budovy.",
+				"Je navrhnutý pre spoľahlivosť, výkon a výnimočný používateľský zážitok a spája všetky systémy vo vašej nehnuteľnosti pod jedno intuitívne rozhranie.",
+				"Na rozdiel od samostatných smart zariadení ponúka Crestron plne integrovaný ekosystém, ktorý zjednodušuje každodenný život a zvyšuje komfort, bezpečnosť aj efektivitu."
+			]
+		},
+
+		"section2": {
+			"heading": "Čo dokáže Crestron ovládať?",
+
+			"item1": {
+				"title": "Riadenie osvetlenia",
+				"description": "Vytvorte si vlastné svetelné scény, ktoré sa automaticky prispôsobia vašim činnostiam a životnému štýlu."
+			},
+			"item2": {
+				"title": "Riadenie klímy",
+				"description": "Udržujte ideálny komfort vďaka inteligentnej automatizácii kúrenia, chladenia a vetrania."
+			},
+			"item3": {
+				"title": "Domáce kino",
+				"description": "Ovládajte celý zábavný zážitok jedným dotykom."
+			},
+			"item4": {
+				"title": "Multiroom audio",
+				"description": "Užívajte si synchronizovanú hudbu v celej nehnuteľnosti."
+			},
+			"item5": {
+				"title": "Zabezpečenie a kamery",
+				"description": "Prepojte alarmy, kamery, snímače a kontrolu prístupu."
+			},
+			"item6": {
+				"title": "Motorické tienenie",
+				"description": "Automaticky optimalizujte súkromie, komfort a denné svetlo."
+			},
+			"item7": {
+				"title": "Riadenie energie",
+				"description": "Zvýšte efektivitu a znížte prevádzkové náklady."
+			}
+		},
+
+		"section3": {
+			"heading": "Dizajn dotykových panelov na mieru",
+			"paragraphs": [
+				"Väčšina inštalácií Crestron používa rovnaké hotové šablóny. My navrhujeme ovládanie podľa vás: nástenné dotykové panely, tablety aj aplikácia v telefóne vyzerajú ako súčasť vášho interiéru, nie ako technický displej.",
+				"Grafiku prispôsobíme farbám, materiálom a štýlu vášho domu. Rozloženie obrazoviek vychádza z toho, ako dom naozaj používate: scény a domáce kino po ruke v obývačke, nočný režim a žalúzie v spálni, alarm a kamera pri bráne pri vstupe. Čo nepotrebujete, skryjeme, takže sa v ovládaní ľahko zorientujú aj deti či starí rodičia.",
+				"Najprv vám návrh ukážeme na obrazovke, upravíme ho podľa vašich pripomienok a až potom ho naprogramujeme. Ovládanie môže byť v slovenčine, češtine, angličtine aj ďalších jazykoch, takže ho zvládne celá rodina, hostia aj personál."
+			],
+			"list": [
+				"Dizajn zladený s vaším interiérom a štýlom",
+				"Rozloženie podľa miestností a denných zvykov",
+				"Zjednodušený režim pre deti, starých rodičov a hostí",
+				"Rovnaký vzhľad na nástenných paneloch, tabletoch aj v telefóne",
+				"Ovládanie vo viacerých jazykoch"
+			]
+		},
+
+		"section4": {
+			"heading": "Inteligentné osvetlenie a tienenie",
+			"list1": {
+				"title": "Crestron automaticky prispôsobuje osvetlenie a tienenie podľa:",
+				"list": ["prítomnosti", "denného svetla", "rozvrhov", "preferencií používateľa"]
+			},
+			"list2": {
+				"title": "Výhody:",
+				"list": [
+					"vyšší komfort",
+					"nižšia spotreba energie",
+					"lepšia atmosféra",
+					"vyššia bezpečnosť"
+				]
+			}
+		},
+
+		"section5": {
+			"heading": "Domáce kino a zábava",
+			"description": "Crestron patrí k špičke v oblasti prémiových AV systémov.",
+			"list1": {
+				"title": "Vytvorte pohlcujúce prostredie pre zábavu s centrálnym ovládaním:",
+				"list": [
+					"projektorov",
+					"televízorov",
+					"priestorového zvuku",
+					"mediálnych serverov",
+					"streamovacích platforiem"
+				]
+			},
+			"text": "Jedno tlačidlo okamžite pripraví celý kinozážitok."
+		},
+
+		"section6": {
+			"heading": "Zabezpečenie a kontrola prístupu",
+			"description": "Sledujte a ovládajte svoju nehnuteľnosť odkiaľkoľvek.",
+			"list1": {
+				"title": "Prepojte:",
+				"list": [
+					"inteligentné zámky",
+					"videovrátniky",
+					"kamery",
+					"zabezpečovacie systémy",
+					"ovládanie brán"
+				]
+			},
+			"text": "do jednej platformy."
+		},
+
+		"section7": {
+			"heading": "Integrácia zariadení tretích strán",
+			"paragraphs": [
+				"Nie každé zariadenie v dome má hotový ovládač pre Crestron. Klimatizácie, batériové úložiská, fotovoltické meniče a prístupové systémy často používajú vlastné protokoly, preto ich mnohí integrátori vynechajú a vy ich potom ovládate v samostatnej aplikácii.",
+				"Pre tieto zariadenia píšeme vlastné moduly, takže ich ovládate ako zvyšok domu: nastavíte klimatizáciu z panelu v každej miestnosti, vidíte stav batérie a výrobu fotovoltiky a vstup do domu aj hovory z videovrátnika máte priamo na dotykovom paneli.",
+				"Nie ste si istí, či zariadenie vo vašom dome môže fungovať s Crestronom? Pošlite nám značku a model a overíme to."
+			],
+			"list": [
+				"Klimatizácie a tepelné čerpadlá cez Modbus",
+				"Batériové úložiská a fotovoltické meniče",
+				"Prístupové systémy a videovrátniky UniFi Access",
+				"Zariadenia s rozhraním TCP/IP, RS-232 alebo RS-485",
+				"Moduly dostupné aj pre ďalších integrátorov"
+			]
+		},
+
+		"section8": {
+			"heading": "Prečo spolupracovať s P&A Vision?",
+			"list1": {
+				"title": "Ako váš integrátor Crestron vám P&A Vision poskytne:",
+				"list": [
+					"Konzultáciu",
+					"Návrh systému",
+					"Profesionálnu inštaláciu",
+					"Programovanie a dizajn rozhrania",
+					"Uvedenie do prevádzky",
+					"Priebežnú podporu"
+				]
+			},
+			"text": "Vytvárame inteligentné domy na mieru životnému štýlu každého klienta so zárukou spoľahlivosti, škálovateľnosti a výnimočného používateľského zážitku."
+		},
+
+		"section9": {
+			"heading": "Ako prebieha inštalácia Crestron",
+			"item1": {
+				"title": "Zoznámenie",
+				"description": "Pochopenie vášho životného štýlu a požiadaviek projektu."
+			},
+			"item2": {
+				"title": "Návrh",
+				"description": "Vytvorenie stratégie automatizácie na mieru."
+			},
+			"item3": {
+				"title": "Integrácia",
+				"description": "Profesionálna inštalácia všetkých prepojených systémov."
+			},
+			"item4": {
+				"title": "Programovanie",
+				"description": "Prispôsobenie logiky automatizácie a používateľského zážitku."
+			},
+			"item5": {
+				"title": "Testovanie",
+				"description": "Overenie bezchybnej prevádzky."
+			},
+			"item6": {
+				"title": "Podpora",
+				"description": "Dlhodobá údržba a optimalizácia."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Čo je Crestron Home?",
+				"a": "Crestron Home je prémiová platforma automatizácie, ktorá prepája osvetlenie, klímu, zábavu, zabezpečenie a tienenie do jedného inteligentného systému."
+			},
+			{
+				"q": "Hodí sa Crestron do luxusných domov?",
+				"a": "Áno. Crestron sa široko používa v luxusných rezidenčných projektoch, vilách, penthousoch a prémiových developerských projektoch po celom svete."
+			},
+			{
+				"q": "Dá sa Crestron prepojiť s existujúcimi systémami?",
+				"a": "V mnohých prípadoch áno. Crestron podporuje integráciu so širokou škálou technológií tretích strán."
+			},
+			{
+				"q": "Môžem dom ovládať na diaľku?",
+				"a": "Áno. Crestron umožňuje zabezpečený vzdialený prístup z mobilných zariadení."
+			},
+			{
+				"q": "Je Crestron lepší ako viacero aplikácií pre inteligentnú domácnosť?",
+				"a": "Výhodou Crestronu je centralizácia. Namiesto správy množstva aplikácií ovládate všetky systémy z jednej platformy."
+			}
+		]
+	},
+
+	"ourSolutions": {
+		"title": "Naše inteligentné riešenia",
+		"showroom": {
+			"badge": "Showroom",
+			"title": "Showroom inteligentnej domácnosti",
+			"description": [
+				"Zvažujeme niekoľko smerov: značkový showroom v spolupráci s výrobcami, ako je Samsung, profesionálne nahrávacie štúdio a multifunkčný zdieľaný priestor, ktorý spája inteligentnú domácnosť a komerčnú integráciu. Vyberáme koncept, ktorý prinesie najväčšiu hodnotu našim klientom v celej EÚ.",
+				"Kým showroom otvoríme, naši špecialisti navrhnú riešenie presne pre váš dom alebo projekt. Na nezáväznej konzultácii vás prevedieme integráciou systémov, rozpočtom aj inštaláciou, zrozumiteľne a bez nátlaku.",
+				"Chcete ho vidieť medzi prvými? Ozvite sa nám a budeme vás informovať o otvorení showroomu a o novinkách v oblasti inteligentného bývania v celej Európe."
+			]
+		},
+		"office": {
+			"badge": "Kancelária",
+			"title": "Inteligentná kancelária a pracovný priestor",
+			"description": [
+				"Premeňte svoje pracovisko na produktívne a profesionálne prostredie. P&A Vision spája rezerváciu zasadačiek, videokonferencie, DALI osvetlenie, tienenie, klímu a audio/video do jedného systému, ktorý sa prispôsobí tomu, ako váš tím naozaj pracuje.",
+				"Tím si jedným ťuknutím zarezervuje zasadačku a priestor sa pripraví sám: na obrazovke sa spustí Zoom alebo Microsoft Teams, zíde projekčné plátno alebo sa zapne obrazovka, aktivujú sa mikrofóny a reproduktory, DALI osvetlenie nastaví správnu scénu a žalúzie sa natočia, aby na kamere neoslňovalo slnko. Panel pri dverách na prvý pohľad ukáže, či je miestnosť voľná alebo obsadená, takže sa stretnutia nikdy neprekrývajú.",
+				"Videokonferencie prebiehajú hladko vďaka automatickému zaostrovaniu kamery a nakalibrovanému zvuku v miestnosti, bez ladenia techniky pred každým hovorom. Adresovateľné DALI osvetlenie ponúka laditeľnú bielu a scény podľa ľudského rytmu pre každé svietidlo, predvoľby na prezentácie a sústredenú prácu a stmievanie jednotlivých svietidiel, ktoré znižuje spotrebu. Spolu s efektívnym riadením klímy klesajú prevádzkové náklady a komfort zostáva vysoký, všetko monitorované a ovládané z jedného miesta.",
+				"Navrhujeme a dodávame rezerváciu zasadačiek, videokonferencie, profesionálne audio a DALI osvetlenie pre kancelárie a firemné priestory v celej EÚ. Spoľahlivo, elegantne a s dôrazom na detail."
+			]
+		},
+		"familyHome": {
+			"badge": "Rodinný dom",
+			"title": "Inteligentný rodinný dom",
+			"description": [
+				"Dom, ktorý sa prispôsobí vám a vášmu spôsobu života.",
+				"P&A Vision prepája osvetlenie, kúrenie, klimatizáciu, tienenie, zabezpečenie a domácu zábavu do jedného ľahko ovládateľného systému. Pracujeme s overenými technológiami Crestron, Loxone a Lutron, vďaka ktorým navrhneme riešenie od rodinného domu až po veľkú luxusnú rezidenciu. Pri náročnejších projektoch používame najmä Crestron, ktorý ponúka rozsiahle možnosti integrácie, vysokú spoľahlivosť a pohodlné ovládanie celého domu.",
+				"Komfort, na ktorý nemusíte myslieť.",
+				"Osvetlenie sa prispôsobuje dennej dobe, žalúzie reagujú na slnko a teplota sa automaticky nastavuje podľa potrieb každej miestnosti. Jedným tlačidlom pripravíte dom na pokojný večer, film alebo odchod do práce. Inteligentná automatizácia spríjemňuje každodenný život a pomáha znižovať spotrebu energie. Vďaka flexibilite systémov, ktoré používame, sa dajú jednoducho ovládať aj veľké nehnuteľnosti s desiatkami samostatných zón.",
+				"Bezpečnosť a kontrola, nech ste kdekoľvek.",
+				"Kamery, alarm, vjazdovú bránu aj inteligentné zámky máte pod kontrolou priamo z telefónu. Kedykoľvek si overíte, čo sa deje okolo domu, kto je pri dverách alebo či je všetko riadne zabezpečené. Či ste v práci, na dovolenke alebo na druhom konci sveta, vždy viete, čo sa doma deje.",
+				"Riešenie navrhnuté práve pre vás.",
+				"Navrhujeme, inštalujeme a programujeme inteligentné domácnosti pre rodinné domy a luxusné vily v celej Európe. Od jednoduchej automatizácie až po kompletné riešenia Crestron, ktoré prepoja všetky technológie v dome, je každý projekt prispôsobený vašim požiadavkám, charakteru nehnuteľnosti a rozpočtu."
+			]
+		},
+		"business": {
+			"badge": "Firmy",
+			"title": "Inteligentné riešenia pre firmy a komerčné priestory",
+			"description": [
+				"Od hotelov a reštaurácií po obchody a showroomy: P&A Vision dodáva profesionálnu automatizáciu a sieťovú infraštruktúru pre komerčné priestory. Štruktúrovaná kabeláž, Wi-Fi siete, kamerové a zabezpečovacie systémy a kontrola prístupu fungujú ako jeden spoľahlivý celok.",
+				"Spoľahlivá sieť je základom každej prevádzky. Navrhujeme a staviame sieťovú infraštruktúru s dôrazom na bezpečnosť, so segmentáciou siete, firewallom, monitoringom a zálohovaním, a prepájame ju s kamerami, prístupovými systémami a alarmami v jednom prehľadnom rozhraní.",
+				"Znížte spotrebu elektriny vďaka inteligentnému riadeniu energie: automatické vypínanie zariadení a riadenie osvetlenia a klímy podľa obsadenosti a rozvrhu. Náklady vidíte v reálnom čase a systém rastie spolu s vaším podnikaním.",
+				"Navrhujeme a integrujeme siete, zabezpečenie a úsporné riešenia pre firmy v celej EÚ, s dôrazom na spoľahlivosť, bezpečnosť a profesionálny vzhľad."
+			]
+		}
+	},
+
+	"crestronApp": {
+		"title": "Stiahnite si aplikáciu Crestron Home® do svojich zariadení.",
+		"hint": "Demo režim je dostupný len na iOS, na Androide je potrebný systém"
+	},
+	"contacts": {
+		"meta": {
+			"title": "Kontakt | Crestron a Loxone integrátor",
+			"description": "Plánujete inteligentnú domácnosť, AV alebo osvetlenie? Kontaktujte P&A Vision, integrátora Crestron, Loxone a Lutron. Prvá konzultácia zdarma."
+		},
+
+		"heading": "Kontaktujte nás – bezplatná konzultácia",
+		"callUs": "Zavolajte nám",
+		"callUsDescription": "Zavolajte nám v pracovnom čase a získajte bezplatnú konzultáciu.",
+		"writeToUs": "Napíšte nám",
+		"writeToUsDescription": "Odpovieme do 12 hodín.",
+		"title": "Kontaktný formulár",
+		"name": "Meno a priezvisko",
+		"tel": "Telefónne číslo",
+		"message": "Správa",
+		"submit": "Odoslať",
+		"loading": "Odosiela sa...",
+		"success": "Úspešne odoslané!",
+		"required": "povinné"
+	},
+
+	"contactUsBanner": {
+		"heading": "Máte projekt? Ozvite sa nám",
+		"description": "Nechajte nám meno a telefónne číslo. Zavoláme vám späť, prejdeme váš projekt a navrhneme riešenie na mieru, nezáväzne a bez nátlaku. Nemáte radi formuláre? Napíšte nám na"
+	},
+
+	"faqs": {
+		"heading": "Časté otázky"
+	},
+
+	"appointment": {
+		"meta": {
+			"title": "Rezervácia stretnutia | Bezplatná konzultácia",
+			"description": "Rezervujte si nezáväznú konzultáciu k inteligentnej domácnosti a AV. Vyberte si termín v kalendári, prvá konzultácia je zdarma. Crestron, Loxone, Lutron."
+		},
+
+		"selected": "vybrané",
+		"pickADateHint": "Vyberte dátum v kalendári a zobrazia sa voľné hodiny",
+		"availableHours": "Voľné hodiny"
+	},
+	"footer": {
+		"allRightsReserved": "Všetky práva vyhradené.",
+		"solutions": "Riešenia",
+		"followUs": "Sledujte nás",
+		"privacyPolicy": "Ochrana osobných údajov"
+	}
+}

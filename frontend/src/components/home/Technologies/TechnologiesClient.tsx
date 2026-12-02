@@ -163,7 +163,7 @@ export default function TechnologiesClient() {
 						<div className="technology__icon-container">
 							<ThermometerIcon size={20} />
 						</div>
-						<h3>{t("thermostat.heading")}</h3>
+						<h3>{t("nav.climate")}</h3>
 					</div>
 				</TransitionLink>
 			</SwiperSlide>

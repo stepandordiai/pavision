@@ -148,7 +148,7 @@ export default async function OurSolutions() {
 								<span>
 									<ThermometerIcon size={20} />
 								</span>
-								<span>{t("thermostat.heading")}</span>
+								<span>{t("nav.climate")}</span>
 							</TransitionLink>
 						</div>
 					</div>
@@ -211,7 +211,7 @@ export default async function OurSolutions() {
 								<span>
 									<ThermometerIcon size={20} />
 								</span>
-								<span>{t("thermostat.heading")}</span>
+								<span>{t("nav.climate")}</span>
 							</TransitionLink>
 						</div>
 					</div>

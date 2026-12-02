@@ -4,12 +4,14 @@ import { useLocale } from "next-intl";
 import { useTransition } from "react";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import classNames from "classnames";
+import Image from "next/image";
 import "./Lng.scss";
 
 const languages = [
 	{ label: "Čeština", code: "cs", icon: "/lng-icons/cs.png" },
 	{ label: "English", code: "en", icon: "/lng-icons/en.png" },
 	{ label: "Deutsch", code: "de", icon: "/lng-icons/de.png" },
+	{ label: "Slovenčina", code: "sk", icon: "/lng-icons/sk.png" },
 ] as const;
 
 const Lng = () => {
@@ -38,7 +40,7 @@ const Lng = () => {
 						"lng__btn--selected": lng.code === locale,
 					})}
 				>
-					<img src={lng.icon} width={20} height={20} alt="" />
+					<Image src={lng.icon} width={24} height={24} alt="" unoptimized />
 					<span>{lng.label}</span>
 				</button>
 			))}
