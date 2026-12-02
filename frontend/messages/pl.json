@@ -1,0 +1,1728 @@
+{
+	"nav": {
+		"home": "Strona główna",
+		"aboutUs": "O nas",
+		"forDevs": "Dla deweloperów",
+		"forArchitects": "Dla architektów",
+		"products": "Produkty",
+		"contacts": "Kontakt",
+		"partners": "Partnerzy",
+		"crestron": "Integracja Crestron",
+		"loxone": "Loxone Smart Home",
+		"bookAConsultation": "Bezpłatna konsultacja",
+		"lighting": "Oświetlenie",
+		"climate": "Klimat"
+	},
+
+	"homeTitle": "Strona główna",
+	"aboutUsTitle": "O nas",
+	"productsTitle": "Produkty",
+	"contactsTitle": "Kontakt",
+	"contactUs": "Skontaktuj się z nami",
+	"navigation": "Nawigacja",
+
+	"hero": {
+		"title": "Inteligentny dom i systemy AV pod klucz",
+		"subtitle": "Projektujemy, instalujemy i programujemy systemy Crestron, Loxone i Lutron dla willi, rezydencji i firm w Polsce, Czechach i całej UE. Ponad 15 lat międzynarodowego doświadczenia i jeden zespół od projektu po serwis.",
+		"ourSolutions": "Nasze rozwiązania",
+		"livingRoom": "Salon",
+		"lightingScenes": "Sceny świetlne",
+		"relax": "Relaks",
+		"bright": "Jasno",
+		"cinema": "Kino",
+		"roomControls": "Sterowanie pomieszczeniem",
+		"cellingLight": "Światło sufitowe",
+		"shelfLight": "Światło półki",
+		"shades": "Rolety",
+		"on": "Wł.",
+		"off": "Wył.",
+		"opened": "Otwarte",
+		"closed": "Zamknięte"
+	},
+
+	"programmingServices": {
+		"title": "Usługi programistyczne",
+		"bookTheProgrammer": "Zamów programistę"
+	},
+
+	"home": {
+		"meta": {
+			"title": "Inteligentny dom i AV | Crestron, Loxone | P&A Vision",
+			"desc": "Inteligentny dom, oświetlenie, audio/wideo i sieci w Polsce, Czechach i UE. Integrator Crestron, Loxone i Lutron. Umów się na bezpłatną konsultację."
+		},
+
+		"whatWeDo": {
+			"heading": "Czym się zajmujemy",
+
+			"automation": {
+				"title": "Automatyka",
+				"paragraphs": [
+					"Inteligentny dom ma upraszczać życie, a nie dokładać kolejnych aplikacji. Dlatego łączymy oświetlenie, rolety, ogrzewanie i klimatyzację, audio i wideo, alarm oraz dostęp do domu w jeden system, którym sterujesz z panelu na ścianie, przycisku przy drzwiach albo z telefonu.",
+					"Pracujemy z systemami Crestron, Loxone i Lutron. Crestron wybieramy do dużych willi i projektów, które łączą dziesiątki stref i urządzenia różnych producentów. Loxone to tańsza opcja dla domów jednorodzinnych i mieszkań. Lutron oferuje sterowanie oświetleniem i roletami klasy premium. System dobieramy do wielkości domu, Twoich potrzeb i budżetu.",
+					"Całe programowanie wykonujemy sami, więc sceny i automatyka pasują do tego, jak naprawdę żyjesz: rano światło powoli się rozjaśnia i podnoszą się żaluzje, przy wyjściu wszystko się wyłącza i uzbraja się alarm, a wieczorem jeden przycisk przygotowuje salon do filmu. Zajmujemy się projektem, instalacją, programowaniem i długoterminowym serwisem w Polsce, Czechach i za granicą."
+				]
+			},
+			"lightingScenes": "Sceny świetlne",
+
+			"av": {
+				"title": "Audio/Wideo",
+				"paragraphs": [
+					"Muzyka w każdym pomieszczeniu, kino domowe albo telewizor, który znika ze ściany, gdy go nie potrzebujesz. Projektujemy i instalujemy systemy audio i wideo, które świetnie brzmią i wyglądają, nie psując wnętrza: głośniki wbudowane w sufity i ściany, telewizory zlicowane ze ścianą i kable ukryte w ścianach.",
+					"Do multiroomu używamy głośników Sonos i Bowers & Wilkins, do kina domowego amplitunerów Denon i Marantz oraz telewizorów LG. W każdym pokoju możesz słuchać czegoś innego albo puścić tę samą muzykę w całym domu, aż po taras. Dźwięk kina domowego ustawiamy i kalibrujemy pod konkretne pomieszczenie, a nie według tabelek.",
+					"Cały system łączymy z inteligentnym domem Crestron lub Loxone. Jedno naciśnięcie sceny „Kino” zasłania rolety, przyciemnia światło, włącza projektor i uruchamia film. Zamiast stosu pilotów wystarczy jeden panel albo telefon."
+				]
+			},
+
+			"network": {
+				"title": "Infrastruktura sieciowa",
+				"paragraphs": [
+					"Inteligentny dom, kamery i streaming w 4K opierają się na jednym fundamencie: niezawodnej sieci. Projektujemy i budujemy okablowanie strukturalne dla domów, willi i firm, od kabli i światłowodu, przez szafę rack, aż po Wi-Fi, które pokrywa cały dom razem z ogrodem i garażem.",
+					"Pracujemy głównie z UniFi od Ubiquiti, bo sieć, Wi-Fi, kamery UniFi Protect i system dostępu UniFi Access obsługujesz z jednej aplikacji. W specyficznych projektach stosujemy też MikroTik i Cisco. Rozmieszczenie punktów dostępowych planujemy na podstawie rzutu i materiałów budynku, żeby sygnał był nie „gdzieś”, tylko wszędzie, gdzie go potrzebujesz.",
+					"O bezpieczeństwie myślimy od początku: inteligentny dom, kamery i goście mają w sieci oddzielne segmenty (VLAN), za firewallem i z bezpiecznym zdalnym dostępem przez VPN. Monitorujemy sieć i dzięki zdalnemu zarządzaniu rozwiązujemy większość problemów, zanim je zauważysz."
+				]
+			},
+
+			"scenes": {
+				"relax": "Relaks",
+				"cooking": "Gotowanie",
+				"dinner": "Kolacja",
+				"party": "Impreza",
+				"night": "Noc"
+			}
+		},
+		"technologies": "Technologie"
+	},
+
+	"testimonials": {
+		"heading": "Co mówią nasi klienci",
+		"addTestimonial": "Dodaj opinię",
+		"leaveTestimonial": "Zostaw opinię",
+		"name": "Imię",
+		"nameP": "Jan Kowalski",
+		"rating": "Ocena",
+		"yourMessage": "Twoja wiadomość",
+		"yourMessageP": "Podziel się swoim doświadczeniem…",
+		"submit": "Wyślij opinię",
+		"submitting": "Wysyłanie…",
+		"author": "Autor",
+		"signIn": "Zaloguj się zamiast tego"
+	},
+
+	"brands": {
+		"heading": "Systemy i marki, z którymi pracujemy"
+	},
+
+	"products": {
+		"meta": {
+			"title": "Panele dotykowe i moduły Crestron",
+			"description": "Panele dotykowe Crestron, sprzęt sterujący i gotowe moduły programowe do projektów inteligentnego domu. Dostawa i programowanie od integratora Crestron."
+		},
+		"relatedProducts": "Może Cię zainteresować",
+		"askForPricing": "Zapytaj o cenę",
+		"findOutMore": "Dowiedz się więcej"
+	},
+
+	"lighting": {
+		"meta": {
+			"title": "Inteligentne oświetlenie | Sceny i DALI",
+			"description": "Inteligentne oświetlenie dla willi i domów: sceny świetlne, ściemnianie, automatyka według obecności i światła dziennego. Crestron, Lutron, Loxone i DALI."
+		},
+
+		"hero": {
+			"heading": "Inteligentne oświetlenie dla willi i domów jednorodzinnych",
+			"subheading": "Projektujemy i instalujemy sterowanie oświetleniem Crestron, Lutron i Loxone. Sceny świetlne, płynne ściemnianie i automatyka według obecności i światła dziennego, bez rzędu włączników na każdej ścianie.",
+			"exploreBtn": "Jak działa inteligentne oświetlenie",
+			"imgAlt": "Inteligentne oświetlenie salonu z ukrytymi taśmami LED i scenami świetlnymi"
+		},
+
+		"intro": {
+			"heading": "Światło, które dopasowuje się do Ciebie",
+			"paragraphs": [
+				"Dobre oświetlenie to nie tylko to, czy świeci. Liczy się, ile światła ma pomieszczenie, jaką ma barwę i kiedy się zmienia. Inteligentne sterowanie oświetleniem łączy wszystkie lampy w domu w jeden system, więc zamiast dziesięciu włączników naciskasz jeden przycisk, a całe pomieszczenie ustawia się samo.",
+				"Pracujemy z trzema z najbardziej niezawodnych systemów na rynku: Crestron, Lutron i Loxone. Każdy ma inne mocne strony, dlatego wybieramy według wielkości domu, Twoich potrzeb i budżetu, a nie według jednej marki."
+			]
+		},
+
+		"section1": {
+			"heading": "Sceny świetlne jednym przyciskiem",
+			"paragraphs": [
+				"Scena to zapisane ustawienie wszystkich świateł w pomieszczeniu. „Kolacja” przyciemnia światło sufitowe i zostawia lampę nad stołem, „Kino” wyłącza wszystko poza delikatnym podświetleniem i zasłania rolety, „Sprzątanie” rozjaśnia wszystko na maksimum. Sceny uruchamiasz z designerskiego przycisku na ścianie, panelu dotykowego albo telefonu.",
+				"Sceny ustawiamy według tego, jak naprawdę korzystasz z domu, a później możemy je w każdej chwili zmienić bez ingerencji w instalację."
+			],
+			"imgAlt": "Przycisk ścienny do sterowania scenami świetlnymi"
+		},
+
+		"section2": {
+			"heading": "Automatyka według obecności i światła dziennego",
+			"paragraphs": [
+				"Czujniki obecności zapalają światło w korytarzu, garderobie czy garażu, gdy wchodzisz, i gaszą je, gdy wychodzisz. Czujniki światła dziennego dopasowują jasność do światła wpadającego przez okna, więc w pomieszczeniu zawsze jest komfortowo, a energia nie idzie na marne.",
+				"W nocy droga do łazienki rozjaśnia się tylko delikatnie, żeby nie oślepiać, a przycisk „Dobranoc” przy łóżku wyłącza cały dom i pilnuje, żeby nic nie zostało włączone."
+			],
+			"imgAlt": "Czujnik obecności i automatyczne oświetlenie korytarza"
+		},
+
+		"section3": {
+			"heading": "Oświetlenie cyrkadianne, które podąża za dniem",
+			"paragraphs": [
+				"Oprawy z regulowaną bielą zmieniają barwę światła w ciągu dnia: rano chłodniejsze, rześkie światło, wieczorem ciepłe tony, które nie rozbudzają przed snem. Wszystko dzieje się automatycznie, zależnie od pory dnia.",
+				"Oświetlenie cyrkadianne sprawdza się szczególnie w sypialniach, gabinetach i pokojach dziecięcych. Dobieramy odpowiednie oprawy i ustawiamy krzywą barwy pod Twój rytm dnia."
+			],
+			"imgAlt": "Ciepłe wieczorne i chłodne dzienne światło we wnętrzu"
+		},
+
+		"section4": {
+			"heading": "Ukryte LED i oświetlenie architektoniczne",
+			"paragraphs": [
+				"W luksusowych wnętrzach nie widzisz oprawy, widzisz światło. Taśmy LED ukryte w gzymsach sufitowych, cieniach, niszach czy pod schodami tworzą miękkie światło pośrednie, które podkreśla architekturę i materiały.",
+				"Z architektami i projektantami wnętrz współpracujemy już na etapie projektu, żeby dobrze zaplanować profile, zasilacze i okablowanie. Dzięki temu efekt wygląda tak, jak został zaprojektowany, a nie jak dodatek na końcu."
+			],
+			"imgAlt": "Ukryte oświetlenie LED w gzymsie sufitowym i cieniu"
+		},
+
+		"section5": {
+			"heading": "Mniej energii, dłuższa żywotność",
+			"paragraphs": [
+				"Inteligentne sterowanie oszczędza energię w naturalny sposób: światło nie zostaje włączone w pustych pomieszczeniach, jasność dopasowuje się do światła dziennego, a jeden przycisk przy wyjściu z domu wyłącza wszystko. Ściemniane oprawy LED pracują też z mniejszym obciążeniem i dłużej wytrzymują."
+			]
+		},
+
+		"section6": {
+			"heading": "Crestron, Lutron, Loxone i DALI: który system wybrać",
+			"intro": "Wszystkie trzy systemy obsługują sceny świetlne, ściemnianie i automatykę. Różnią się skalą, możliwościami integracji i ceną.",
+			"items": [
+				{
+					"name": "Crestron",
+					"text": "Najlepszy wybór do dużych willi, w których oświetlenie łączy się z audio, wideo, roletami, klimatem i alarmem w jednym systemie. Obsługuje dziesiątki stref i współpracuje z oprawami DALI oraz urządzeniami różnych producentów. Sterowanie projektujemy pod Ciebie, łącznie z własną grafiką paneli dotykowych."
+				},
+				{
+					"name": "Lutron",
+					"text": "Specjalista od oświetlenia i rolet, znany z wyjątkowo płynnego ściemniania bez migotania i eleganckich przycisków. Wersje bezprzewodowe sprawdzają się też w wykończonych domach, gdzie nie chcesz kuć ścian pod nowe kable."
+				},
+				{
+					"name": "Loxone",
+					"text": "Tańsza opcja dla domów jednorodzinnych i mieszkań. Steruje oświetleniem razem z ogrzewaniem, roletami i alarmem z jednej aplikacji. Bezprzewodowa seria Loxone Air pozwala dodać światła i przyciski bez nowych kabli."
+				},
+				{
+					"name": "DALI",
+					"text": "Otwarty standard cyfrowego sterowania oświetleniem. Każda oprawa ma własny adres, więc jej jasnością i barwą można sterować osobno. DALI łączymy z Crestronem, Loxone i innymi systemami, dlatego świetnie sprawdza się w wymagających projektach i przestrzeniach komercyjnych."
+				}
+			]
+		},
+
+		"section7": {
+			"heading": "Jak przebiega realizacja",
+			"item1": {
+				"title": "Konsultacja",
+				"description": "Oglądamy dom lub projekt i ustalamy, jak chcesz korzystać ze światła."
+			},
+			"item2": {
+				"title": "Projekt",
+				"description": "Rozmieszczenie opraw, stref, przycisków i czujników, wybór systemu i budżet."
+			},
+			"item3": {
+				"title": "Instalacja",
+				"description": "Okablowanie, rozdzielnica i montaż w koordynacji z innymi branżami."
+			},
+			"item4": {
+				"title": "Programowanie",
+				"description": "Sceny, automatyka i sterowanie z paneli oraz telefonu."
+			},
+			"item5": {
+				"title": "Testy",
+				"description": "Wszystko dokładnie testujemy, żeby system działał bez zarzutu."
+			},
+			"item6": {
+				"title": "Przekazanie i serwis",
+				"description": "Szkolenie, dokumentacja i długoterminowe wsparcie."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Czym jest inteligentne oświetlenie i czym różni się od zwykłego?",
+				"a": "Zwykłe oświetlenie tylko się włącza i wyłącza. Inteligentnym oświetleniem zarządza centralny system, który potrafi ściemniać, zapisywać sceny świetlne, reagować na obecność i światło dzienne, a sterujesz nim z przycisku, panelu albo telefonu."
+			},
+			{
+				"q": "Czy inteligentne oświetlenie można dodać w istniejącym domu?",
+				"a": "Tak. W wykończonych domach często stosujemy systemy bezprzewodowe, np. Lutron lub Loxone Air, które nie wymagają nowego okablowania. Przy remoncie najlepiej od razu położyć kable, bo system przewodowy jest najbardziej niezawodny."
+			},
+			{
+				"q": "Czym jest DALI i czy go potrzebuję?",
+				"a": "DALI to standard cyfrowego sterowania oświetleniem, w którym każda oprawa ma własny adres. Przydaje się, gdy chcesz sterować jasnością i barwą pojedynczych opraw albo planujesz większą instalację oświetleniową. W mniejszych domach często wystarczą zwykłe ściemniacze. Odpowiednie rozwiązanie doradzimy na etapie projektu."
+			},
+			{
+				"q": "Crestron, Lutron czy Loxone: co jest najlepsze dla mojego domu?",
+				"a": "Crestron pasuje do większych willi, w których oświetlenie łączy się z innymi technologiami. Lutron to lider w sterowaniu oświetleniem i roletami. Loxone to tańszy wybór dla domów jednorodzinnych. System dobieramy do wielkości domu, Twoich potrzeb i budżetu."
+			},
+			{
+				"q": "Czy sterowanie oświetleniem działa bez internetu?",
+				"a": "Tak. Crestron, Lutron i Loxone sterują oświetleniem lokalnie w domu, więc przyciski, sceny i automatyka działają także przy awarii internetu. Internet jest potrzebny tylko do sterowania zdalnego."
+			},
+			{
+				"q": "Ile kosztuje inteligentne oświetlenie?",
+				"a": "Zależy od wielkości domu, liczby stref, systemu i opraw. Kilka pomieszczeń z Loxone to zupełnie inny budżet niż cała willa z Crestronem i DALI. Po bezpłatnej konsultacji przygotujemy projekt i orientacyjny budżet."
+			}
+		],
+		"faqTitle": "Najczęstsze pytania"
+	},
+
+	"homeAccess": {
+		"meta": {
+			"title": "Inteligentne zamki i kontrola dostępu",
+			"description": "Inteligentne zamki, wejście bez klucza, wideodomofony i sterowanie bramą zintegrowane z inteligentnym domem. Zdalny dostęp z telefonu."
+		},
+		"title": "Inteligentne zamki i kontrola dostępu do domu",
+		"subtitle": "Projektujemy i instalujemy wejście bez klucza, wideodomofony i sterowanie bramami zintegrowane z inteligentnym domem Crestron i Loxone. Widzisz, kto przyjechał, i otwierasz z dowolnego miejsca.",
+		"heading": "Kontrola dostępu",
+		"exploreBtn": "Jak działa inteligentny dostęp",
+		"imgAlt": "Wejście do nowoczesnego domu z inteligentnym zamkiem i systemem kontroli dostępu",
+
+		"intro": {
+			"heading": "Wejście do domu bez klucza",
+			"paragraphs": [
+				"Klucze się gubi, dorabia i pożycza. Inteligentny system dostępu zastępuje je kodem, brelokiem albo telefonem, a Ty dokładnie wiesz, kto i kiedy wszedł.",
+				"Drzwi wejściowe, furtkę, bramę wjazdową i garaż łączymy w jeden system, który jest częścią Twojego inteligentnego domu. Otwarcie drzwi może przy okazji oświetlić drogę do wejścia albo rozbroić alarm."
+			]
+		},
+
+		"section1": {
+			"heading": "Inteligentne zamki i wejście bez klucza",
+			"paragraphs": [
+				"Drzwi otwierasz kodem, brelokiem, kartą albo telefonem. Domownicy mają stały dostęp, a goście, osoba sprzątająca czy fachowcy dostają kod tymczasowy, który działa tylko w wybranym dniu i godzinach, a potem sam wygasa.",
+				"Gdy ktoś zgubi brelok, po prostu go blokujemy. Bez wymiany zamków i dorabiania kluczy."
+			],
+			"imgAlt": "Inteligentny zamek i czytnik breloków przy drzwiach wejściowych"
+		},
+
+		"section2": {
+			"heading": "Wideodomofon",
+			"paragraphs": [
+				"Gdy ktoś dzwoni, widzisz go na panelu dotykowym w domu i w telefonie, gdziekolwiek jesteś. Możesz z nim porozmawiać i jednym przyciskiem otworzyć drzwi lub bramę, na przykład kurierowi, gdy nie ma Cię w domu.",
+				"Wideodomofon łączymy z monitoringiem, więc każda wizyta jest nagrana i łatwo ją potem odnaleźć."
+			],
+			"imgAlt": "Panel dotykowy z obrazem z wideodomofonu przy wejściu"
+		},
+
+		"section3": {
+			"heading": "Bramy, drzwi garażowe i wjazdy",
+			"paragraphs": [
+				"Bramą wjazdową, furtką i drzwiami garażowymi sterujesz z telefonu, pilota albo panelu w domu. Panel pokazuje, czy brama jest otwarta, a zamkniesz ją nawet z drugiego końca świata.",
+				"Dostęp do bram ustawia się tak samo jak do drzwi: każdy domownik czy pracownik ma własne uprawnienia, a system zapisuje każde wejście."
+			],
+			"imgAlt": "Automatyczna brama wjazdowa sterowana z telefonu"
+		},
+
+		"section4": {
+			"heading": "Połączone z inteligentnym domem",
+			"paragraphs": [
+				"Dostęp jest najwygodniejszy, gdy współpracuje z resztą domu. Gdy przyjeżdżasz i otwierasz drzwi, alarm się rozbraja, korytarz się rozjaśnia, a ogrzewanie włącza. Gdy wychodzisz, wystarczy zamknąć drzwi, a dom sam przełączy się w tryb „Poza domem”.",
+				"Systemy dostępu łączymy z Crestronem i Loxone, więc wejściem, oświetleniem, alarmem i klimatem sterujesz z jednego miejsca."
+			]
+		},
+
+		"section5": {
+			"heading": "Kontrola i bezpieczeństwo",
+			"paragraphs": [
+				"Aplikacja pokazuje historię wszystkich wejść i ostrzega, gdy drzwi otworzą się o nietypowej porze. Uprawnienia możesz w każdej chwili zmienić lub odebrać, także zdalnie.",
+				"System projektujemy tak, żeby działał przy awarii internetu i miał zabezpieczenie na wypadek braku prądu. Do domu wejdziesz zawsze."
+			]
+		},
+
+		"section6": {
+			"heading": "Systemy, z którymi pracujemy",
+			"intro": "Wybieramy według rodzaju nieruchomości, liczby wejść i tego, jak chcesz zarządzać dostępem.",
+			"items": [
+				{
+					"name": "UniFi Access",
+					"text": "Czytniki, wideodomofony i zarządzanie dostępem w jednej aplikacji, połączone z kamerami UniFi Protect i siecią UniFi. Idealne dla domów i małych firm, które chcą mieć sieć, kamery i dostęp w jednym ekosystemie."
+				},
+				{
+					"name": "Tedee",
+					"text": "Inteligentny zamek montowany na istniejącą wkładkę od wewnętrznej strony drzwi, bez wymiany drzwi i bez kabli. Otwieranie telefonem, klawiaturą PIN albo automatycznie po przyjeździe, z tymczasowym dostępem dla gości. Idealny do wykończonych domów i mieszkań."
+				},
+				{
+					"name": "Crestron",
+					"text": "Dostęp jako część całego inteligentnego domu. Wideodomofon na panelach dotykowych, sceny przyjazdu i wyjazdu oraz zamki, bramy i alarm połączone z oświetleniem i klimatem."
+				},
+				{
+					"name": "Loxone",
+					"text": "Tańsza opcja dla domów jednorodzinnych. Wideodomofon z kamerą i klawiatura z czytnikiem NFC, obsługiwane z tej samej aplikacji co oświetlenie, rolety i ogrzewanie."
+				}
+			]
+		},
+
+		"section7": {
+			"heading": "Jak przebiega realizacja",
+			"item1": {
+				"title": "Konsultacja",
+				"description": "Przechodzimy przez wszystkie wejścia i ustalamy, kto i jak potrzebuje dostępu."
+			},
+			"item2": {
+				"title": "Projekt",
+				"description": "Wybór zamków, czytników, wideodomofonu i systemu, rozmieszczenie i budżet."
+			},
+			"item3": {
+				"title": "Instalacja",
+				"description": "Montaż w koordynacji z budową, elektrykami i dostawcami drzwi i bram."
+			},
+			"item4": {
+				"title": "Programowanie",
+				"description": "Uprawnienia, kody czasowe, sceny przyjazdu i wyjazdu oraz sterowanie z paneli i telefonu."
+			},
+			"item5": {
+				"title": "Testy",
+				"description": "Dokładnie testujemy wszystko, także działanie przy awarii internetu i prądu."
+			},
+			"item6": {
+				"title": "Przekazanie i serwis",
+				"description": "Szkolenie, dokumentacja i długoterminowe wsparcie."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Czy inteligentny zamek można zamontować w moich obecnych drzwiach?",
+				"a": "W większości przypadków tak. Istnieją zamki i okucia, które pasują do istniejących drzwi bez wymiany całych drzwi i skomplikowanego okablowania. Odpowiednie rozwiązanie doradzimy według rodzaju drzwi i zamka."
+			},
+			{
+				"q": "Co się dzieje przy awarii prądu lub internetu?",
+				"a": "Zamki i czytniki działają lokalnie, więc awaria internetu nie wpływa na wejście, tylko sterowanie zdalne jest chwilowo niedostępne. Na wypadek braku prądu projektujemy zasilanie awaryjne albo mechaniczne otwarcie, żebyś zawsze mógł wejść do domu."
+			},
+			{
+				"q": "Czy mogę dać gościom lub osobie sprzątającej dostęp tymczasowy?",
+				"a": "Tak. Tworzysz kod albo klucz mobilny, który działa tylko w wybrane dni i godziny. Po wygaśnięciu sam przestaje działać, a w historii widzisz, kiedy był użyty."
+			},
+			{
+				"q": "Czy wideodomofon można połączyć z telefonem?",
+				"a": "Tak. Odbierasz dzwonek w telefonie, widzisz, kto stoi przy drzwiach, rozmawiasz z nim i otwierasz drzwi lub bramę z dowolnego miejsca."
+			},
+			{
+				"q": "Czy inteligentny zamek jest bezpieczniejszy niż zwykły klucz?",
+				"a": "Dobrego zamka elektronicznego nie otworzy dorobiony klucz, zgubiony brelok można od razu zablokować, a każde wejście jest zapisane. Ważna jest prawidłowa instalacja i bezpieczna sieć, o które dbamy już od etapu projektu."
+			},
+			{
+				"q": "Ile kosztuje system kontroli dostępu do domu?",
+				"a": "Zależy od liczby wejść, rodzaju zamków, wideodomofonu i tego, czy łączymy system z inteligentnym domem. Po bezpłatnej konsultacji przygotujemy projekt i orientacyjny budżet."
+			}
+		]
+	},
+
+	"video": {
+		"meta": {
+			"title": "Kino domowe i multiroom wideo | Crestron",
+			"description": "Projekt i instalacja kina domowego, projekcji i smart TV z dystrybucją obrazu do wielu pomieszczeń. Jedno sterowanie dla całego domu z Crestronem."
+		},
+		"heading": "Wideo i kino",
+		"title": "Kino domowe i systemy wideo na wymiar",
+		"subtitle": "Projektujemy i instalujemy kina domowe, projekcję i dystrybucję obrazu w całym domu. Świetny obraz i dźwięk przestrzenny, sterowanie jednym przyciskiem i żadnych widocznych kabli ani pudełek.",
+		"exploreBtn": "Jak wygląda kino domowe u nas",
+		"imgAlt": "Kino domowe z projekcją, dźwiękiem przestrzennym i przyciemnionym światłem",
+
+		"intro": {
+			"heading": "Prawdziwe kino w domu, bez stosu pilotów",
+			"paragraphs": [
+				"Dobre kino domowe to coś więcej niż duży telewizor. Obraz, dźwięk, oświetlenie i rolety muszą ze sobą współpracować, a Ty powinieneś sterować nimi jednym przyciskiem, a nie pięcioma pilotami.",
+				"Projektujemy dedykowane sale kinowe, kino domowe w salonie, pokoje multimedialne i dystrybucję obrazu w całym domu. Sprzęt trafia do szafy rack albo pomieszczenia technicznego, więc we wnętrzu widzisz tylko obraz."
+			]
+		},
+
+		"section1": {
+			"heading": "Kino domowe na wymiar",
+			"paragraphs": [
+				"W zależności od pomieszczenia projektujemy projektor z ekranem albo wielkoformatowy telewizor, dźwięk przestrzenny z głośnikami w suficie i ścianach oraz amplituner AV, który wszystko łączy. W dedykowanej sali kinowej zajmujemy się też akustyką, układem siedzeń i pełnym zaciemnieniem.",
+				"Pracujemy z amplitunerami AV Denon i Marantz, telewizorami LG i głośnikami Bowers & Wilkins. Konkretny zestaw dobieramy do wielkości pomieszczenia i tego, czy chcesz głównie filmy, sport czy gry."
+			],
+			"imgAlt": "Domowa sala kinowa z ekranem projekcyjnym i fotelami"
+		},
+
+		"section2": {
+			"heading": "Scena „Kino” jednym dotknięciem",
+			"paragraphs": [
+				"Naciskasz „Kino” i dom przygotowuje się sam: rolety się zasłaniają, światło przygasa, włącza się projektor i amplituner, a film startuje. Gdy się skończy, jedno naciśnięcie wszystko wyłącza, a światło powoli się rozjaśnia.",
+				"Wszystkim sterujesz z panelu dotykowego, jednego pilota albo telefonu. Goście i dzieci nie muszą się uczyć, który pilot jest od którego urządzenia."
+			],
+			"imgAlt": "Panel dotykowy ze sceną Kino"
+		},
+
+		"section3": {
+			"heading": "Dystrybucja obrazu w całym domu",
+			"paragraphs": [
+				"Jedno Apple TV, dekoder satelitarny albo konsola może grać na dowolnym telewizorze w domu. Obraz 4K rozprowadzamy za pomocą Crestron DigitalMedia i DM NVX, więc źródła stoją w szafie rack, a w pomieszczeniach zostają tylko ekrany.",
+				"Film zaczęty w salonie dokończysz w sypialni dokładnie tam, gdzie skończyłeś, albo obejrzysz wiadomości w kuchni, gdy dzieci bawią się w swoim pokoju, każdy ze swojego źródła."
+			],
+			"imgAlt": "Dystrybucja obrazu 4K do kilku pomieszczeń w domu jednorodzinnym"
+		},
+
+		"section4": {
+			"heading": "Ukryte telewizory i czyste wnętrze",
+			"paragraphs": [
+				"Telewizor nie musi być czarnym prostokątem na ścianie. Zlicowujemy go ze ścianą, chowamy w meblach z elektrycznym podnośnikiem albo umieszczamy w ramie, która po wyłączeniu wygląda jak obraz.",
+				"Kable biegną w ścianach, a odtwarzacze, amplitunery i splittery trafiają do pomieszczenia technicznego. W salonie nie zostają żadne pudełka ani widoczne przewody."
+			],
+			"imgAlt": "Telewizor zlicowany ze ścianą w nowoczesnym salonie"
+		},
+
+		"section5": {
+			"heading": "Dźwięk dostrojony do Twojego pomieszczenia",
+			"paragraphs": [
+				"Każde pomieszczenie brzmi inaczej. Głośniki rozmieszczamy według kształtu pomieszczenia i układu siedzeń, a potem mierzymy i kalibrujemy dźwięk na miejscu, a nie według tabelek. Efekt to wyraźne dialogi, pełny bas i dźwięk przestrzenny, który naprawdę otacza całą kanapę."
+			]
+		},
+
+		"section6": {
+			"heading": "Technologie, z którymi pracujemy",
+			"intro": "Zestaw dobieramy do pomieszczenia, budżetu i sposobu korzystania z kina.",
+			"items": [
+				{
+					"name": "Crestron",
+					"text": "Sterowanie całym kinem i dystrybucją obrazu w domu. Sceny, panele dotykowe i jeden pilot do projektora, amplitunera, świateł i rolet."
+				},
+				{
+					"name": "Denon i Marantz",
+					"text": "Amplitunery AV, które są sercem kina domowego. Przetwarzają dźwięk przestrzenny, przełączają źródła i napędzają głośniki."
+				},
+				{
+					"name": "LG",
+					"text": "Telewizory OLED z głęboką czernią i doskonałym kontrastem, idealne do salonów i pokojów multimedialnych."
+				},
+				{
+					"name": "Bowers & Wilkins",
+					"text": "Głośniki dla wymagających słuchaczy, w tym modele sufitowe i ścienne do czystego wnętrza."
+				}
+			]
+		},
+
+		"section7": {
+			"heading": "Jak przebiega realizacja",
+			"item1": {
+				"title": "Konsultacja",
+				"description": "Oglądamy pomieszczenie i ustalamy, co i jak chcesz oglądać."
+			},
+			"item2": {
+				"title": "Projekt",
+				"description": "Obraz, dźwięk, rozmieszczenie głośników, dystrybucja obrazu i budżet."
+			},
+			"item3": {
+				"title": "Instalacja",
+				"description": "Okablowanie, montaż sprzętu i koordynacja z budową i projektantem wnętrz."
+			},
+			"item4": {
+				"title": "Programowanie",
+				"description": "Sceny, sterowanie z paneli i telefonu oraz połączenie z oświetleniem i roletami."
+			},
+			"item5": {
+				"title": "Kalibracja i testy",
+				"description": "Pomiar i ustawienie dźwięku i obrazu pod Twoje pomieszczenie."
+			},
+			"item6": {
+				"title": "Przekazanie i serwis",
+				"description": "Szkolenie, dokumentacja i długoterminowe wsparcie."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Projektor czy duży telewizor: co lepsze do kina domowego?",
+				"a": "Projektor z ekranem daje największy obraz i prawdziwe wrażenia kinowe, ale pomieszczenie musi być zaciemnione. Duży telewizor jest jaśniejszy i pasuje do salonów ze światłem dziennym. Doradzimy według pomieszczenia i sposobu korzystania."
+			},
+			{
+				"q": "Czy na kino domowe potrzebuję osobnego pomieszczenia?",
+				"a": "Nie. Dobre kino domowe zbudujemy też w salonie, z głośnikami w zabudowie i ukrytym sprzętem. Osobna sala kinowa daje pełne zaciemnienie i adaptację akustyczną, ale nie jest konieczna."
+			},
+			{
+				"q": "Czy kino domowe można dodać w istniejącym domu?",
+				"a": "Tak. W wykończonych domach wybieramy rozwiązania z minimum prac budowlanych, np. głośniki w suficie, kable w listwach albo bezprzewodowe głośniki tylne. Najwięcej możliwości masz, gdy kino planujesz przy budowie lub remoncie."
+			},
+			{
+				"q": "Czy będzie działać Netflix, YouTube i inne serwisy streamingowe?",
+				"a": "Tak. Odtwarzacze streamingowe, takie jak Apple TV, dekodery satelitarne i konsole, podłączamy do systemu i sterujesz nimi tak samo jak resztą kina."
+			},
+			{
+				"q": "Czy mogę oglądać jedno źródło w kilku pomieszczeniach?",
+				"a": "Tak, do tego służy dystrybucja obrazu. Jeden odtwarzacz lub dekoder może grać na dowolnym telewizorze w domu, a każde pomieszczenie może jednocześnie oglądać coś innego."
+			},
+			{
+				"q": "Ile kosztuje kino domowe?",
+				"a": "Zależy od wielkości pomieszczenia, projektora lub telewizora, liczby głośników i tego, czy chcesz dystrybucję obrazu w całym domu. Po bezpłatnej konsultacji przygotujemy projekt i orientacyjny budżet."
+			}
+		]
+	},
+
+	"audio": {
+		"meta": {
+			"title": "Multiroom audio i nagłośnienie domu",
+			"description": "Multiroom audio, Hi-Fi i głośniki sufitowe do willi i domów. Sonos, Denon, Marantz, Bowers & Wilkins. Projekt i instalacja w Polsce i Czechach."
+		},
+		"heading": "Audio",
+		"title": "Multiroom audio i nagłośnienie całego domu",
+		"subtitle": "Projektujemy i instalujemy multiroom audio, Hi-Fi i głośniki ukryte w sufitach i ścianach. Muzyka w każdym pomieszczeniu i na tarasie, sterowana z telefonu, przycisku albo panelu dotykowego.",
+		"exploreBtn": "Jak działa nagłośnienie domu",
+		"imgAlt": "Salon z ukrytymi głośnikami sufitowymi i multiroom audio",
+
+		"intro": {
+			"heading": "Muzyka w każdym pomieszczeniu",
+			"paragraphs": [
+				"Multiroom audio wprowadza muzykę do całego domu: radio w kuchni, playlista w salonie i podcast w łazience, albo ta sama muzyka wszędzie naraz, gdy masz gości.",
+				"Głośniki chowamy w sufitach i ścianach, wzmacniacze w pomieszczeniu technicznym, a wszystkim sterujesz z jednej aplikacji. Sprzętu nie widać, słychać tylko muzykę."
+			]
+		},
+
+		"section1": {
+			"heading": "Multiroom audio w całym domu",
+			"paragraphs": [
+				"Każde pomieszczenie to osobna strefa z własną głośnością i źródłem. Włączasz muzykę w kuchni i jednym dotknięciem dodajesz salon i taras, albo każdy słucha czegoś swojego.",
+				"Działają wszystkie popularne serwisy, takie jak Spotify, Apple Music, radio internetowe i AirPlay. W mniejszych domach często wystarczy Sonos, w dużych willach projektujemy centralne wzmacniacze w szafie rack."
+			],
+			"imgAlt": "Multiroom audio sterowane z telefonu w kilku pomieszczeniach"
+		},
+
+		"section2": {
+			"heading": "Niewidoczne głośniki",
+			"paragraphs": [
+				"Głośniki sufitowe i ścienne znikają we wnętrzu. Maskownice można pomalować na kolor ściany, a niektóre modele da się całkowicie zatynkować, więc w ogóle ich nie widać.",
+				"Pracujemy z Bowers & Wilkins i innymi markami premium. Rozmieszczenie głośników planujemy według kształtu pomieszczenia i mebli, żeby dźwięk był równy w całej przestrzeni, a nie tylko pod głośnikiem."
+			],
+			"imgAlt": "Głośnik sufitowy w nowoczesnym wnętrzu"
+		},
+
+		"section3": {
+			"heading": "Hi-Fi do wymagającego słuchania",
+			"paragraphs": [
+				"Do pokoju odsłuchowego lub salonu projektujemy zestaw stereo ze wzmacniaczem Denon lub Marantz i kolumnami podłogowymi. Oprócz streamingu podłączymy też gramofon albo odtwarzacz CD.",
+				"Zestaw Hi-Fi łączymy z resztą audio, więc ta sama muzyka może grać też w innych pomieszczeniach."
+			],
+			"imgAlt": "Zestaw Hi-Fi z kolumnami podłogowymi w salonie"
+		},
+
+		"section4": {
+			"heading": "Sterowanie i integracja z inteligentnym domem",
+			"paragraphs": [
+				"Muzyką sterujesz z aplikacji, designerskiego przycisku na ścianie albo panelu dotykowego. Po połączeniu z Crestronem lub Loxone audio staje się częścią scen: rano budzi Cię cicha muzyka, przy dzwonku do drzwi muzyka się ścisza, a scena „Poza domem” wyłącza dźwięk w całym domu.",
+				"Sonos można obsługiwać bezpośrednio z paneli dotykowych Crestron, więc nie potrzebujesz kolejnej aplikacji."
+			],
+			"imgAlt": "Panel dotykowy ze sterowaniem muzyką w poszczególnych pomieszczeniach"
+		},
+
+		"section5": {
+			"heading": "Nagłośnienie tarasu i ogrodu",
+			"paragraphs": [
+				"Odporne na warunki atmosferyczne głośniki zewnętrzne przeniosą muzykę na taras, nad basen albo do ogrodu. Ustawiamy je tak, żeby świetnie brzmiały tam, gdzie jesteś, i nie przeszkadzały sąsiadom, a sterujesz nimi tak samo jak audio w środku."
+			]
+		},
+
+		"section6": {
+			"heading": "Marki, z którymi pracujemy",
+			"intro": "Zestaw dobieramy do wielkości domu, Twoich oczekiwań co do dźwięku i budżetu.",
+			"items": [
+				{
+					"name": "Sonos",
+					"text": "Prosty i niezawodny multiroom z obsługą wszystkich serwisów streamingowych. Idealny do domów jednorodzinnych i mieszkań, sterowany także z paneli Crestron."
+				},
+				{
+					"name": "Bowers & Wilkins",
+					"text": "Głośniki premium, w tym modele sufitowe, ścienne i zewnętrzne. Dla tych, którzy chcą najwyższej klasy dźwięku bez widocznego sprzętu."
+				},
+				{
+					"name": "Denon i Marantz",
+					"text": "Wzmacniacze i amplitunery AV do słuchania Hi-Fi i kina domowego, z obsługą streamingu i multiroomu."
+				},
+				{
+					"name": "Crestron",
+					"text": "Centralne wzmacniacze multiroom do dużych willi i sterowanie muzyką jako część całego inteligentnego domu, łącznie ze scenami i panelami dotykowymi."
+				}
+			]
+		},
+
+		"section7": {
+			"heading": "Jak przebiega realizacja",
+			"item1": {
+				"title": "Konsultacja",
+				"description": "Ustalamy, w których pomieszczeniach chcesz muzykę i jak słuchasz."
+			},
+			"item2": {
+				"title": "Projekt",
+				"description": "Strefy, rozmieszczenie głośników, wzmacniacze i budżet."
+			},
+			"item3": {
+				"title": "Instalacja",
+				"description": "Okablowanie, montaż głośników i koordynacja z budową."
+			},
+			"item4": {
+				"title": "Programowanie",
+				"description": "Strefy, sterowanie z aplikacji i paneli oraz połączenie ze scenami."
+			},
+			"item5": {
+				"title": "Strojenie dźwięku",
+				"description": "Ustawienie głośności i brzmienia w każdej strefie pod pomieszczenie."
+			},
+			"item6": {
+				"title": "Przekazanie i serwis",
+				"description": "Szkolenie, dokumentacja i długoterminowe wsparcie."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Czy w każdym pomieszczeniu mogę słuchać czegoś innego?",
+				"a": "Tak. Każde pomieszczenie to osobna strefa z własną głośnością i źródłem. Strefy możesz w każdej chwili połączyć i puścić tę samą muzykę w całym domu."
+			},
+			{
+				"q": "Czy będzie działać Spotify, Apple Music i inne serwisy?",
+				"a": "Tak. Systemy multiroom obsługują popularne serwisy streamingowe, radio internetowe i AirPlay. Muzykę włączasz prosto z aplikacji, którą już znasz."
+			},
+			{
+				"q": "Czy głośniki można całkowicie ukryć?",
+				"a": "Tak. Głośniki sufitowe i ścienne mają maskownice, które można pomalować na kolor ściany, a niektóre modele da się całkowicie zatynkować. We wnętrzu są wtedy niewidoczne."
+			},
+			{
+				"q": "Czy audio można dodać w istniejącym domu?",
+				"a": "Tak. W wykończonych domach często stosujemy głośniki bezprzewodowe, np. Sonos, albo głośniki sufitowe w sufitach z płyt g-k. Najwięcej możliwości masz, gdy audio planujesz przy budowie lub remoncie."
+			},
+			{
+				"q": "Lepszy Sonos czy system centralny?",
+				"a": "Sonos jest prosty i przystępny cenowo, idealny do domów jednorodzinnych. Centralne wzmacniacze w szafie rack pasują do dużych willi z wieloma strefami i głośnikami ukrytymi w całym domu. Doradzimy według wielkości domu i Twoich oczekiwań."
+			},
+			{
+				"q": "Ile kosztuje nagłośnienie całego domu?",
+				"a": "Zależy od liczby stref, rodzaju głośników i wzmacniaczy oraz tego, czy chcesz też nagłośnienie zewnętrzne albo pokój Hi-Fi. Po bezpłatnej konsultacji przygotujemy projekt i orientacyjny budżet."
+			}
+		]
+	},
+
+	"shades": {
+		"meta": {
+			"title": "Rolety i żaluzje elektryczne | Smart dom",
+			"description": "Inteligentne rolety dla willi i domów: żaluzje fasadowe, rolety i markizy elektryczne w jednym systemie z oświetleniem i klimatem. Projekt i montaż."
+		},
+		"heading": "Rolety",
+		"title": "Inteligentne rolety i żaluzje elektryczne dla willi i domów",
+		"subtitle": "Projektujemy i instalujemy elektryczne żaluzje, rolety, markizy i zasłony, które automatycznie reagują na słońce, wiatr i porę dnia i są połączone z oświetleniem i ogrzewaniem w jednym systemie.",
+		"exploreBtn": "Jak działają inteligentne rolety",
+		"imgAlt": "Nowoczesny salon z elektrycznymi żaluzjami i światłem dziennym",
+
+		"intro": {
+			"heading": "Światło, ciepło i prywatność pod kontrolą",
+			"paragraphs": [
+				"Rolety to coś więcej niż prywatność. Decydują o tym, ile światła i ciepła wpada do domu, jak bardzo pomieszczenia nagrzewają się latem i czy słońce odbija się w telewizorze lub monitorze.",
+				"Inteligentne rolety pilnują tego za Ciebie. Żaluzje i rolety reagują na słońce, wiatr i porę dnia, współpracują z oświetleniem i ogrzewaniem, a sterujesz nimi jednym przyciskiem, z panelu albo telefonu."
+			]
+		},
+
+		"section1": {
+			"heading": "Wszystkie rodzaje osłon w jednym systemie",
+			"paragraphs": [
+				"Łączymy żaluzje fasadowe, rolety zewnętrzne, screeny, markizy, pergole, plisy wewnętrzne i elektryczne zasłony. Każde okno może mieć inny rodzaj osłony, a mimo to sterujesz wszystkimi tak samo.",
+				"Dla każdego budynku projektujemy rozwiązanie na wymiar: inaczej osłania się przeszkloną ścianę salonu, inaczej sypialnię, która potrzebuje pełnego zaciemnienia, a jeszcze inaczej taras z markizą."
+			],
+			"imgAlt": "Żaluzje fasadowe i markiza na nowoczesnej willi"
+		},
+
+		"section2": {
+			"heading": "Automatyka według słońca, wiatru i temperatury",
+			"paragraphs": [
+				"Stacja pogodowa na dachu mierzy słońce, wiatr i temperaturę. Latem żaluzje po nasłonecznionej stronie domu obracają się lub opuszczają, zanim pomieszczenia się nagrzeją, a zimą wpuszczają słońce, żeby pomagało w ogrzewaniu.",
+				"Przy silnym wietrze żaluzje fasadowe i markizy same się zwijają, żeby się nie uszkodziły, nawet gdy nie ma Cię w domu."
+			],
+			"imgAlt": "Stacja pogodowa i automatyczne żaluzje fasadowe"
+		},
+
+		"section3": {
+			"heading": "Sceny i sterowanie jednym dotknięciem",
+			"paragraphs": [
+				"Rano żaluzje w sypialni powoli się podnoszą razem ze światłem, scena „Kino” zaciemnia salon, a „Dobranoc” zamyka osłony w całym domu. Sterujesz pojedynczymi oknami, pomieszczeniami albo całymi piętrami z przycisku na ścianie, panelu dotykowego lub telefonu.",
+				"Roletami możesz też sterować zdalnie, więc wyjeżdżając na urlop, nie musisz obchodzić wszystkich okien."
+			],
+			"imgAlt": "Panel dotykowy ze sterowaniem żaluzjami w poszczególnych pomieszczeniach"
+		},
+
+		"section4": {
+			"heading": "Osłony jako część architektury",
+			"paragraphs": [
+				"Najlepsze osłony to te, których nie widać. Kasety, prowadnice i szyny zasłon chowamy w elewacji, suficie podwieszanym albo niszach, więc wnętrze zachowuje czyste linie.",
+				"Z architektami współpracujemy już na etapie projektu, żeby dobrze zaplanować miejsce na osłony, zasilanie i okablowanie. Ciche silniki poruszają potem osłonami tak płynnie, że prawie tego nie zauważasz."
+			],
+			"imgAlt": "Ukryta szyna elektrycznych zasłon we wnęce sufitowej"
+		},
+
+		"section5": {
+			"heading": "Prywatność i bezpieczeństwo",
+			"paragraphs": [
+				"Wieczorem osłony zamykają się same, żeby nikt nie zaglądał do środka. Gdy jesteś poza domem, system może w ciągu dnia otwierać i zamykać rolety tak, jakbyś był w domu, więc dom nie wygląda na pusty."
+			]
+		},
+
+		"section6": {
+			"heading": "Systemy, z którymi pracujemy",
+			"intro": "Wybieramy według rodzaju osłon, wielkości domu i tego, co jeszcze chcesz połączyć.",
+			"items": [
+				{
+					"name": "Lutron",
+					"text": "Specjalista od osłon i oświetlenia. Wyjątkowo ciche silniki i precyzyjny, zsynchronizowany ruch, idealne do luksusowych wnętrz i dużych przeszkleń."
+				},
+				{
+					"name": "Crestron",
+					"text": "Rolety jako część całego inteligentnego domu. Sceny ze światłem, audio i wideo, automatyka ze stacji pogodowej i sterowanie z paneli dotykowych."
+				},
+				{
+					"name": "Loxone",
+					"text": "Tańsze rozwiązanie dla domów jednorodzinnych. Automatyczne osłony według słońca i temperatury, połączone z ogrzewaniem i sterowane z tej samej aplikacji co reszta domu."
+				},
+				{
+					"name": "Napędy do osłon",
+					"text": "Do systemu podłączamy silniki i napędy popularnych producentów żaluzji fasadowych, rolet i markiz, więc osłony możesz wybrać według wyglądu."
+				}
+			]
+		},
+
+		"section7": {
+			"heading": "Jak przebiega realizacja",
+			"item1": {
+				"title": "Konsultacja",
+				"description": "Przechodzimy przez okna, strony świata i Twoje oczekiwania wobec osłon."
+			},
+			"item2": {
+				"title": "Projekt",
+				"description": "Rodzaje osłon, silniki, czujniki, sterowanie i budżet."
+			},
+			"item3": {
+				"title": "Instalacja",
+				"description": "Okablowanie i montaż we współpracy z budową i dostawcą osłon."
+			},
+			"item4": {
+				"title": "Programowanie",
+				"description": "Automatyka według słońca i wiatru, sceny i sterowanie z paneli oraz telefonu."
+			},
+			"item5": {
+				"title": "Testy",
+				"description": "Sprawdzenie pozycji krańcowych, synchronizacji i ochrony przed wiatrem."
+			},
+			"item6": {
+				"title": "Przekazanie i serwis",
+				"description": "Szkolenie, dokumentacja i długoterminowe wsparcie."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Czy istniejące żaluzje lub rolety można zautomatyzować?",
+				"a": "Często tak. Wiele żaluzji fasadowych, rolet i szyn zasłon można doposażyć w silnik. Czy jest to możliwe w Twoim przypadku, sprawdzimy na miejscu według rodzaju i stanu osłon."
+			},
+			{
+				"q": "Co się dzieje przy silnym wietrze?",
+				"a": "Stacja pogodowa mierzy prędkość wiatru i po przekroczeniu ustawionej wartości żaluzje fasadowe i markizy automatycznie się zwijają. Do czasu, aż wiatr osłabnie, nie da się ich opuścić, żeby się nie uszkodziły."
+			},
+			{
+				"q": "Czy mogę sterować roletami ręcznie?",
+				"a": "Tak. Oprócz automatyki zawsze masz przycisk na ścianie, panel dotykowy albo telefon. Automatykę możesz w każdej chwili przerwać i wyłączyć dla poszczególnych pomieszczeń."
+			},
+			{
+				"q": "Czy inteligentne rolety chronią przed przegrzewaniem?",
+				"a": "Tak. Osłony zewnętrzne, które zatrzymują słońce jeszcze przed szybą, są najskuteczniejszą ochroną przed przegrzewaniem. Automatyka opuszcza je według słońca i temperatury, więc działają także, gdy nie ma Cię w domu."
+			},
+			{
+				"q": "Czy silniki są głośne?",
+				"a": "Nowoczesne silniki, zwłaszcza do zasłon i rolet wewnętrznych, są bardzo ciche. Do sypialni i salonów dobieramy modele, które nie przeszkadzają."
+			},
+			{
+				"q": "Ile kosztują inteligentne rolety?",
+				"a": "Zależy od liczby i wielkości okien, rodzaju osłon, silników i tego, czy łączymy rolety z innymi systemami w domu. Po bezpłatnej konsultacji przygotujemy projekt i orientacyjny budżet."
+			}
+		]
+	},
+
+	"climate": {
+		"meta": {
+			"title": "Inteligentne ogrzewanie i klimatyzacja",
+			"description": "Sterowanie ogrzewaniem, chłodzeniem i wentylacją w każdym pomieszczeniu. Termostaty, harmonogramy i telefon w jednym systemie Crestron lub Loxone."
+		},
+		"heading": "Klimat",
+		"title": "Inteligentne ogrzewanie, chłodzenie i wentylacja dla willi i domów",
+		"subtitle": "Projektujemy i instalujemy sterowanie temperaturą w każdym pomieszczeniu: ogrzewanie podłogowe, pompy ciepła, klimatyzację i rekuperację w jednym systemie z termostatami, harmonogramami i sterowaniem z telefonu.",
+		"exploreBtn": "Jak działa inteligentny klimat",
+		"imgAlt": "Termostat ścienny w nowoczesnym wnętrzu willi",
+		"intro": {
+			"heading": "Właściwa temperatura w każdym pomieszczeniu",
+			"paragraphs": [
+				"Każde pomieszczenie potrzebuje innej temperatury. W sypialni lepiej śpi się w chłodniejszym, łazienka rano ma być ciepła, a salon z dużymi oknami latem nagrzewa się szybciej niż reszta domu.",
+				"Inteligentne sterowanie klimatem pilnuje temperatury w każdej strefie osobno, łączy ogrzewanie, chłodzenie i wentylację w jeden system i dopasowuje się do tego, kiedy jesteś w domu i co akurat robisz."
+			],
+			"imgAlt": "Termostat i sterowanie temperaturą w salonie"
+		},
+		"section1": {
+			"heading": "Ogrzewanie i chłodzenie w każdym pomieszczeniu",
+			"paragraphs": [
+				"Każde pomieszczenie ma własny czujnik i własne ustawienia. System steruje ogrzewaniem podłogowym, grzejnikami, klimakonwektorami i klimatyzatorami, więc w każdej strefie jest dokładnie tyle ciepła lub chłodu, ile potrzebujesz.",
+				"Zamiast jednego termostatu na cały dom masz komfort w każdym pomieszczeniu i nie ogrzewasz tam, gdzie nie trzeba."
+			],
+			"imgAlt": "Strefowe sterowanie temperaturą w domu jednorodzinnym"
+		},
+		"section2": {
+			"heading": "Pompa ciepła, klimatyzacja i rekuperacja w jednym systemie",
+			"paragraphs": [
+				"Łączymy pompę ciepła, kocioł, klimatyzację i rekuperator, żeby ze sobą współpracowały. System pilnuje, żeby w jednym pomieszczeniu nie grzać i nie chłodzić jednocześnie, i przełącza między ogrzewaniem a chłodzeniem zależnie od pory roku.",
+				"Rekuperacja wentyluje według jakości powietrza i wilgotności, więc w domu jest świeże powietrze bez otwierania okien."
+			],
+			"imgAlt": "Pompa ciepła i rekuperator połączone z systemem inteligentnego domu"
+		},
+		"section3": {
+			"heading": "Harmonogramy, obecność i współpraca z roletami",
+			"paragraphs": [
+				"Ustawiasz harmonogramy na rano, dzień, wieczór i noc. Gdy wychodzisz, dom przechodzi w tryb obniżony, a gdy otworzysz okno, ogrzewanie w pomieszczeniu samo się wyłącza.",
+				"Klimat współpracuje z roletami: latem żaluzje po nasłonecznionej stronie zamykają się, zanim pomieszczenie się nagrzeje, a zimą wpuszczają słońce, żeby pomagało w ogrzewaniu."
+			],
+			"imgAlt": "Harmonogram temperatur na panelu dotykowym inteligentnego domu"
+		},
+		"section4": {
+			"heading": "Termostaty, które pasują do wnętrza",
+			"paragraphs": [
+				"Stosujemy designerskie termostaty, takie jak Crestron Horizon czy Loxone Touch, które pasują do włączników i przycisków w domu. Jeśli nie chcesz na ścianie żadnego sterowania, ukrywamy czujniki temperatury i wilgotności, a klimatem sterujesz z panelu lub telefonu.",
+				"Sprawdza się w nowych domach i przy remontach. Położenie termostatów i czujników planujemy z architektami już na etapie projektu."
+			],
+			"imgAlt": "Designerski termostat Crestron Horizon na ścianie"
+		},
+		"section5": {
+			"heading": "Sterowanie z dowolnego miejsca i podgląd zużycia energii",
+			"paragraphs": [
+				"Temperaturę zmieniasz z telefonu, panelu dotykowego albo przycisku. Przed powrotem z urlopu nagrzejesz dom zdalnie, a domek letniskowy czy apartament ogrzejesz jeszcze przed przyjazdem gości.",
+				"W aplikacji widzisz temperatury we wszystkich pomieszczeniach i zużycie energii. Jeśli masz fotowoltaikę, system może wykorzystać nadwyżki do podgrzania wody albo wstępnego ogrzania domu."
+			],
+			"imgAlt": "Sterowanie temperaturą w domu z telefonu"
+		},
+		"section6": {
+			"heading": "Systemy, z którymi pracujemy",
+			"intro": "Wybieramy według rodzaju ogrzewania, wielkości domu i tego, co jeszcze chcesz połączyć.",
+			"items": [
+				{
+					"name": "Crestron",
+					"text": "Termostaty Horizon i sterowanie klimatem jako część całego inteligentnego domu. Sceny ze światłem i roletami oraz sterowanie z paneli dotykowych."
+				},
+				{
+					"name": "Loxone",
+					"text": "Sterowanie ogrzewaniem i chłodzeniem w każdym pomieszczeniu dla domów jednorodzinnych. Harmonogramy, wykrywanie otwartego okna i współpraca z roletami w jednej aplikacji."
+				},
+				{
+					"name": "Pompy ciepła i klimatyzacja",
+					"text": "Pompy ciepła, kotły i klimatyzatory podłączamy przez Modbus, KNX lub interfejs producenta, więc sterujesz nimi z tego samego systemu."
+				},
+				{
+					"name": "Rekuperacja i wentylacja",
+					"text": "Rekuperatorami sterujemy według CO₂, wilgotności i obecności, żeby powietrze w domu było świeże bez zbędnych strat ciepła."
+				}
+			]
+		},
+		"section7": {
+			"heading": "Jak przebiega realizacja",
+			"item1": {
+				"title": "Konsultacja",
+				"description": "Przechodzimy przez źródła ciepła, pomieszczenia i sposób korzystania z domu."
+			},
+			"item2": {
+				"title": "Projekt",
+				"description": "Strefy, termostaty, czujniki, podłączenie urządzeń i budżet."
+			},
+			"item3": {
+				"title": "Instalacja",
+				"description": "Okablowanie i montaż we współpracy z instalatorami ogrzewania i dostawcami urządzeń."
+			},
+			"item4": {
+				"title": "Programowanie",
+				"description": "Harmonogramy, tryby domu, współpraca z roletami i sterowanie z telefonu."
+			},
+			"item5": {
+				"title": "Dostrajanie",
+				"description": "Sprawdzenie temperatur w strefach i dostrojenie regulacji w trakcie pracy."
+			},
+			"item6": {
+				"title": "Przekazanie i serwis",
+				"description": "Szkolenie, dokumentacja i długoterminowe wsparcie."
+			}
+		},
+		"faqs": [
+			{
+				"q": "Czy można podłączyć istniejące ogrzewanie?",
+				"a": "Zwykle tak. Ogrzewanie podłogowe, grzejniki, kotły i pompy ciepła można podłączyć do systemu przez siłowniki termoelektryczne, wyjścia przekaźnikowe albo interfejsy komunikacyjne. Możliwości sprawdzimy na miejscu."
+			},
+			{
+				"q": "Jakie klimatyzatory i pompy ciepła możecie podłączyć?",
+				"a": "Podłączamy urządzenia z interfejsem Modbus lub KNX albo z własną bramką producenta. Konkretny model sprawdzamy przed projektem, żeby było jasne, którymi funkcjami da się sterować."
+			},
+			{
+				"q": "Czy inteligentne sterowanie oszczędza energię?",
+				"a": "Pomaga, bo nie ogrzewa pustych pomieszczeń, wyłącza ogrzewanie przy otwartym oknie, obniża temperaturę, gdy nie ma Cię w domu, i współpracuje z roletami. Efekt zależy od domu, źródła ciepła i sposobu korzystania."
+			},
+			{
+				"q": "Co, jeśli padnie internet?",
+				"a": "Regulacja działa na sterowniku w domu, więc ogrzewanie i harmonogramy pracują dalej. Bez internetu niedostępne jest tylko sterowanie zdalne spoza domu."
+			},
+			{
+				"q": "Czy w każdym pomieszczeniu musi być termostat na ścianie?",
+				"a": "Nie. Czujnik temperatury może być ukryty, a klimatem sterujesz z panelu lub telefonu. Termostat na ścianie montujemy tam, gdzie chcesz mieć sterowanie pod ręką."
+			},
+			{
+				"q": "Ile kosztuje inteligentne sterowanie klimatem?",
+				"a": "Zależy od liczby stref, rodzaju ogrzewania i chłodzenia, wybranych termostatów i tego, co jeszcze łączymy w domu. Po bezpłatnej konsultacji przygotujemy projekt i orientacyjny budżet."
+			}
+		]
+	},
+
+	"security": {
+		"meta": {
+			"title": "Alarm i monitoring domu | Jablotron",
+			"description": "Ochrona domu i willi: systemy alarmowe Jablotron, Paradox i Risco, kamery Ubiquiti i kontrola dostępu w jednym systemie. Projekt i instalacja."
+		},
+		"heading": "Bezpieczeństwo",
+		"title": "Ochrona domu i willi: alarm, kamery i czujniki w jednym systemie",
+		"subtitle": "Projektujemy i instalujemy systemy alarmowe, monitoring i czujniki bezpieczeństwa połączone z oświetleniem, roletami i kontrolą dostępu, żebyś miał dom pod kontrolą z dowolnego miejsca.",
+		"exploreBtn": "Jak działa inteligentna ochrona",
+		"imgAlt": "Nowoczesna willa z monitoringiem i oświetleniem zewnętrznym",
+
+		"intro": {
+			"heading": "Ochrona jako część domu, a nie dodatek",
+			"paragraphs": [
+				"Alarm, kamery i czujniki działają najlepiej, gdy nie pracują każde osobno. Połączone z oświetleniem, roletami i kontrolą dostępu reagują na to, co się dzieje, a Ty widzisz stan domu w jednym miejscu.",
+				"Gdy wychodzisz, jednym przyciskiem uzbrajasz alarm, gasisz światło i zamykasz rolety. Gdy coś się dzieje, dostajesz powiadomienie na telefon i od razu widzisz obraz z kamery."
+			],
+			"imgAlt": "Klawiatura systemu alarmowego przy wejściu do domu"
+		},
+
+		"section1": {
+			"heading": "Systemy alarmowe Jablotron, Paradox i Risco",
+			"paragraphs": [
+				"Planujemy rozmieszczenie czujek ruchu, kontaktronów i czujek zbicia szyby tak, żeby cały dom był chroniony bez martwych stref. Dzielimy go na strefy, więc wieczorem możesz uzbroić parter i swobodnie poruszać się na piętrze.",
+				"Systemem sterujesz z klawiatury, pilota, aplikacji albo bezpośrednio z panelu inteligentnego domu, a można go też podłączyć do stacji monitorowania agencji ochrony."
+			],
+			"imgAlt": "Czujka ruchu systemu alarmowego we wnętrzu"
+		},
+
+		"section2": {
+			"heading": "Monitoring z podglądem na żywo z dowolnego miejsca",
+			"paragraphs": [
+				"Instalujemy systemy kamer Ubiquiti UniFi Protect z nagrywaniem w domu. Nagrania zostają na Twoim rejestratorze, a nie w cudzej chmurze.",
+				"Obraz z kamer na żywo widzisz w telefonie, na panelach dotykowych i na telewizorze. Kamerami obrotowymi PTZ sterujesz z panelu, a inteligentna detekcja odróżnia człowieka lub samochód od gałęzi na wietrze."
+			],
+			"imgAlt": "Zewnętrzna kamera Ubiquiti na elewacji domu"
+		},
+
+		"section3": {
+			"heading": "Dom, który reaguje na alarm",
+			"paragraphs": [
+				"Przy włamaniu zapalają się światła w domu i ogrodzie, rolety się otwierają, żeby było widać wnętrze, a Ty dostajesz powiadomienie z obrazem z kamery. Gdy ktoś dzwoni do drzwi, obraz z kamery sam pojawia się na panelu.",
+				"Gdy jesteś poza domem, system symuluje obecność: zapala i gasi światła i porusza roletami, więc dom nie wygląda na pusty."
+			],
+			"imgAlt": "Panel dotykowy ze stanem alarmu i obrazem z kamer"
+		},
+
+		"section4": {
+			"heading": "Ochrona przed wodą, ogniem i wyciekiem gazu",
+			"paragraphs": [
+				"Bezpieczeństwo to nie tylko ochrona przed złodziejami. Czujniki dymu, zalania i gazu pilnują domu przez całą dobę. Przy wycieku wody system sam zamyka główny zawór, a przy pożarze oświetla drogi ewakuacyjne i otwiera rolety.",
+				"Powiadomienie dostajesz od razu, gdziekolwiek jesteś, i wiesz, co się stało i gdzie."
+			],
+			"imgAlt": "Czujnik zalania przy pralce w pomieszczeniu technicznym"
+		},
+
+		"section5": {
+			"heading": "Planujemy razem z architektami",
+			"paragraphs": [
+				"Czujniki, kamery i okablowanie planujemy już na etapie projektu, żeby były dyskretne i obejmowały wszystkie ważne miejsca. Przy remontach stosujemy czujniki bezprzewodowe, które nie wymagają kucia ścian."
+			]
+		},
+
+		"section6": {
+			"heading": "Systemy, z którymi pracujemy",
+			"intro": "Wybieramy według wielkości domu, wymagań co do ochrony i tego, co jeszcze chcesz połączyć.",
+			"items": [
+				{
+					"name": "Jablotron",
+					"text": "Czeski system alarmowy z aplikacją MyJABLOTRON, czujnikami przewodowymi i bezprzewodowymi oraz możliwością podłączenia do stacji monitorowania."
+				},
+				{
+					"name": "Paradox i Risco",
+					"text": "Profesjonalne centrale alarmowe do większych domów i willi, które łączymy z oświetleniem i sterowaniem inteligentnego domu."
+				},
+				{
+					"name": "Ubiquiti UniFi",
+					"text": "Kamery UniFi Protect z lokalnym nagrywaniem i inteligentną detekcją, razem z siecią UniFi i UniFi Access w jednym ekosystemie."
+				},
+				{
+					"name": "Crestron i Loxone",
+					"text": "System sterowania, który łączy alarm, kamery, oświetlenie i rolety w sceny i pokazuje wszystko na jednym panelu lub w jednej aplikacji."
+				}
+			]
+		},
+
+		"section7": {
+			"heading": "Jak przebiega realizacja",
+			"item1": {
+				"title": "Konsultacja",
+				"description": "Przechodzimy przez dom, działkę i zagrożenia, na które chcesz być przygotowany."
+			},
+			"item2": {
+				"title": "Projekt",
+				"description": "Rozmieszczenie czujników i kamer, strefy, integracja z innymi systemami i budżet."
+			},
+			"item3": {
+				"title": "Instalacja",
+				"description": "Okablowanie i montaż we współpracy z budową."
+			},
+			"item4": {
+				"title": "Programowanie",
+				"description": "Strefy, sceny, powiadomienia i sterowanie z paneli oraz telefonu."
+			},
+			"item5": {
+				"title": "Testy",
+				"description": "Sprawdzenie każdego czujnika, kamery, sygnalizatora i transmisji alarmów."
+			},
+			"item6": {
+				"title": "Przekazanie i serwis",
+				"description": "Szkolenie, dokumentacja i długoterminowe wsparcie."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Czy alarm można podłączyć do agencji ochrony?",
+				"a": "Tak. System alarmowy podłączamy do stacji monitorowania agencji ochrony, która przy alarmie weryfikuje sytuację i wysyła grupę interwencyjną. Umowę zawierasz bezpośrednio z agencją."
+			},
+			{
+				"q": "Co się dzieje przy braku prądu lub internetu?",
+				"a": "Centrala ma akumulator awaryjny i chroni dom także bez prądu. Alarm może wysłać przez moduł GSM, więc działa również bez internetu."
+			},
+			{
+				"q": "Gdzie są zapisywane nagrania z kamer?",
+				"a": "W systemach UniFi Protect nagrania zapisują się na rejestratorze u Ciebie w domu. Dostęp do nich masz tylko Ty i osoby, którym na to pozwolisz."
+			},
+			{
+				"q": "Czy pies lub kot nie będzie włączał alarmu?",
+				"a": "Stosujemy czujki ruchu odporne na zwierzęta i rozmieszczamy je tak, żeby zwierzęta nie powodowały fałszywych alarmów."
+			},
+			{
+				"q": "Czy ochronę można dodać w istniejącym domu?",
+				"a": "Tak. W wykończonych domach stosujemy czujniki bezprzewodowe i kamery zasilane przez kabel sieciowy, więc instalacja jest szybka i bez dużych prac."
+			},
+			{
+				"q": "Ile kosztuje ochrona domu?",
+				"a": "Zależy od wielkości domu, liczby czujników i kamer, wybranego systemu i tego, co jeszcze łączymy. Po bezpłatnej konsultacji przygotujemy projekt i orientacyjny budżet."
+			}
+		]
+	},
+
+	"aboutUs": {
+		"meta": {
+			"title": "O nas | Eksperci Crestron i Loxone",
+			"desc": "Poznaj P&A Vision: programiści inteligentnych domów z ponad 15-letnim międzynarodowym doświadczeniem w Crestron, Loxone i Lutron. Polska, Czechy, UE."
+		},
+
+		"title": "O nas",
+
+		"whoWeAre": {
+			"title": "Kim jesteśmy",
+			"desc": [
+				"Mamy ponad 15 lat międzynarodowego doświadczenia (Wielka Brytania) w systemach inteligentnego domu, instalacjach AV klasy premium i zaawansowanej automatyce budynków.",
+				"Projektujemy i dostarczamy ekskluzywne rozwiązania, które łączą technologię w jeden idealnie spójny system, z naciskiem na komfort, design i pełną niezawodność. Pracujemy z platformami premium, takimi jak Crestron, Crestron Home, Loxone i Lutron, które umożliwiają intuicyjne sterowanie oświetleniem, audio, wideo, roletami i całym otoczeniem nieruchomości.",
+				"Wszystkie technologie, od multimediów i oświetlenia po zarządzanie energią, integrujemy w jedną elegancką i łatwą w obsłudze platformę. Efektem jest przestrzeń, która reaguje na potrzeby użytkowników i daje naprawdę wyjątkowe wrażenia.",
+				"Nasze projekty obejmują też zaawansowaną ochronę nieruchomości. Wdrażamy profesjonalne systemy marek Jablotron, Paradox i Risco, systemy kontroli dostępu UniFi Access i Tedee oraz nowoczesne technologie monitoringu i sieci Ubiquiti.",
+				"Każdy projekt jest dla nas wyjątkowy. Tworzymy rozwiązania na wymiar, które spełniają najwyższe standardy bezpieczeństwa, estetyki i jakości technicznej."
+			]
+		},
+
+		"ourTeam": {
+			"title": "Poznaj nasz zespół",
+			"programmer": "Programista"
+		}
+	},
+
+	"forDevs": {
+		"meta": {
+			"title": "Inteligentny dom dla deweloperów",
+			"description": "Automatyka dla deweloperów i budynków wielorodzinnych. Niższe koszty budowy, wyższa wartość mieszkań. Loxone, Crestron, Lutron od projektu po odbiór."
+		},
+		"heading": "Inteligentna automatyka dla deweloperów",
+		"subheading": "wyższa cena sprzedaży mieszkań · niższe koszty realizacji · szybsza sprzedaż.",
+
+		"faqs": [
+			{
+				"q": "Kiedy zaplanować okablowanie smart w projekcie deweloperskim?",
+				"a": "Najlepiej na etapie projektu. Określenie okablowania i topologii systemu przed budową pozwala uniknąć kosztownych przeróbek i utrzymać przewidywalną cenę za lokal."
+			},
+			{
+				"q": "Jak automatyka obniża koszty budowy?",
+				"a": "Loxone Tree wykorzystuje jedną swobodnie prowadzoną magistralę zamiast okablowania gwiaździstego, co według producenta zmniejsza nakład pracy przy okablowaniu nawet o 80% w porównaniu z klasyczną instalacją w nowym budynku. Jeden zintegrowany system zastępuje też kilka osobnych, co zmniejsza ilość materiału i liczbę branż na budowie."
+			},
+			{
+				"q": "Czy dostarczacie dokumentację projektową i pomiary?",
+				"a": "Tak. Dostarczamy rysunki projektowe, standardy, zestawienia materiałów, protokoły z pomiarów i pełną dokumentację odbiorową oraz koordynujemy się z branżą instalacyjną, budową i IT."
+			},
+			{
+				"q": "Ile kosztuje inteligentna automatyka w przeliczeniu na lokal?",
+				"a": "Zależy od zakresu i poziomu wyposażenia. Dla każdego typu lokalu definiujemy powtarzalny standard, więc dostajesz stałą cenę za lokal, która przewidywalnie skaluje się w całym budynku."
+			},
+			{
+				"q": "Czy jeden system sprawdzi się w różnych typach lokali?",
+				"a": "Tak. Ta sama platforma działa od kawalerki po penthouse. Płacisz tylko za zakres, którego potrzebuje dany lokal, przy jednolitym standardzie w całym projekcie."
+			},
+			{
+				"q": "Czy kupujący mogą rozbudować lub dostosować mieszkanie po wprowadzeniu się?",
+				"a": "Tak. Loxone Air dodaje urządzenia bezprzewodowe bez prac budowlanych, więc mieszkańcy mogą później rozbudować oświetlenie, czujniki czy sterowanie bez nowego okablowania."
+			},
+			{
+				"q": "Czy system obsługuje pomiar energii i zdalne odczyty?",
+				"a": "Tak. Integrujemy monitoring energii i zdalne odczyty liczników ciepła, ciepłej i zimnej wody, co ma coraz większe znaczenie, bo przepisy UE zmierzają do obowiązkowych zdalnych odczytów w nowych budynkach."
+			},
+			{
+				"q": "Czy koordynujecie się z harmonogramem budowy i innymi branżami?",
+				"a": "Tak. Pracujemy etapami razem z budową: projekt, instalacja podtynkowa, wykończenie, konfiguracja, pomiary i odbiór, i koordynujemy się bezpośrednio z innymi branżami na budowie."
+			},
+			{
+				"q": "Czy automatyka pomaga sprzedać mieszkania?",
+				"a": "Funkcje smart są coraz częściej oczekiwane w nowych budynkach. Pomagają wyróżnić lokale, wspierają wyższą cenę i przyciągają kupujących, dla których ważna jest oszczędność energii."
+			},
+			{
+				"q": "Gdzie działacie?",
+				"a": "W Polsce, Czechach i całej UE, przy inwestycjach mieszkaniowych, budynkach wielorodzinnych i projektach komercyjnych."
+			}
+		],
+
+		"exploreBtn": "Rozwiązania dla deweloperów",
+
+		"section1": {
+			"heading": "Dlaczego technologia Crestron podnosi wartość nieruchomości",
+			"list": [
+				"Dzisiejsi kupujący i najemcy oczekują inteligentnej automatyki jako standardu w inwestycjach mieszkaniowych i komercyjnych klasy premium.",
+				"Nieruchomości z automatyką Crestron osiągają wyższą wartość rynkową i wyróżniają się na konkurencyjnym rynku.",
+				"Skalowalna infrastruktura gotowa na przyszłe technologie, aktualizacje i zmieniające się potrzeby użytkowników.",
+				"Wyższa efektywność energetyczna i wsparcie w spełnianiu europejskich norm zrównoważonego rozwoju i charakterystyki energetycznej budynków."
+			]
+		},
+
+		"section2": {
+			"heading": "Co dostarczamy deweloperom",
+			"list": [
+				"Kompletny projekt systemu, dokumentacja techniczna, rysunki, specyfikacje, zestawienie materiałów i koordynacja z budową, branżą instalacyjną i IT.",
+				"Instalacje niskoprądowe i elektryczne dla luksusowych domów, inwestycji mieszkaniowych, biurowców, hoteli i obiektów komercyjnych.",
+				"Profesjonalna integracja Crestron dla oświetlenia, klimatu, rolet, kontroli dostępu, systemów alarmowych i technologii AV.",
+				"Infrastruktura sieciowa klasy enterprise oparta na Ubiquiti, MikroTik i Cisco.",
+				"Inteligentny monitoring i pomiar energii przygotowany na obecne i przyszłe przepisy UE.",
+				"Testy, uruchomienie, dokumentacja powykonawcza i przekazanie projektu.",
+				"Gwarancja, konserwacja, zdalny monitoring i długoterminowe wsparcie techniczne."
+			]
+		},
+
+		"section3": {
+			"heading": "Jak obniżamy koszty projektu",
+			"list": [
+				"Jedna zintegrowana platforma Crestron zastępuje kilka niezależnych systemów do oświetlenia, klimatu, rolet, alarmu i sterowania AV.",
+				"Ustandaryzowana automatyka w wielu lokalach obniża koszty instalacji i upraszcza późniejszą konserwację.",
+				"Modułowa architektura pozwala skalować projekty od luksusowych apartamentów po duże osiedla bez przeprojektowywania całego systemu.",
+				"Centralne zarządzanie budynkiem obniża koszty eksploatacji i zwiększa długoterminową niezawodność.",
+				"Jeden partner od projektu, programowania, uruchomienia i wsparcia ogranicza opóźnienia w koordynacji i ryzyko projektu."
+			]
+		},
+
+		"section4": {
+			"heading": "Zarządzanie energią i integracja fotowoltaiki",
+			"subheading": "Crestron łączy fotowoltaikę, magazyn energii, HVAC, oświetlenie i zarządzanie energią w jedną inteligentną platformę, która pomaga obniżyć koszty eksploatacji i zmaksymalizować efektywność energetyczną.",
+			"list": [
+				"Automatyczna optymalizacja zużycia energii na miejscu według bieżącej produkcji z fotowoltaiki.",
+				"Inteligentne zarządzanie magazynem energii dla efektywnego ładowania, rozładowania i optymalizacji.",
+				"Koordynacja ogrzewania, chłodzenia, rolet, oświetlenia i ładowania samochodów elektrycznych dla maksymalnego wykorzystania energii odnawialnej.",
+				"Monitoring i raportowanie energii w czasie rzeczywistym dla właścicieli budynków, zarządców i mieszkańców.",
+				"Niższe koszty eksploatacji przy jednoczesnym wzroście zrównoważenia i wartości rynkowej inwestycji mieszkaniowych i komercyjnych."
+			]
+		},
+
+		"section5": {
+			"heading": "Etapy realizacji projektu",
+			"list": [
+				"Projekt systemu i inżynieria",
+				"Infrastruktura elektryczna i okablowanie",
+				"Montaż urządzeń",
+				"Programowanie Crestron i uruchomienie",
+				"Testy, przekazanie i stałe wsparcie"
+			]
+		},
+
+		"section6": {
+			"heading": "Nasz proces",
+			"list": [
+				"Wyślij nam dokumentację projektu (PDF, DWG lub BIM).",
+				"Przygotujemy kompletny projekt systemu Crestron i wycenę.",
+				"Nasz zespół zajmie się instalacją, integracją i koordynacją przez cały czas budowy.",
+				"Uruchomimy system, przeszkolimy użytkowników i zapewnimy długoterminowe wsparcie techniczne."
+			]
+		}
+	},
+
+	"forArchitects": {
+		"meta": {
+			"title": "Partner smart home dla architektów | Wille",
+			"description": "Architekci willi i luksusowych domów: współpracujcie z P&A Vision, integratorem Crestron, Loxone i Lutron. Wsparcie od koncepcji po odbiór w całej UE."
+		},
+		"heading": "Twój projekt, w pełni zintegrowany. Partner techniczny dla architektów willi i luksusowych rezydencji.",
+		"subheading": "Współpracujemy z architektami od wczesnej koncepcji, żeby oświetlenie, rolety, audio/wideo i sterowanie klimatem były zaplanowane w projekcie, a nie dokładane na końcu.",
+
+		"faqs": [
+			{
+				"q": "Kiedy architekt powinien zaangażować integratora inteligentnego domu?",
+				"a": "Najlepiej na etapie koncepcji lub studium wykonalności. Wnęki na osłony, trasy kabli, pomieszczenie techniczne i głębokość sufitów podwieszanych można wtedy uwzględnić w projekcie, co pozwala uniknąć kosztownych zmian na budowie i zachować zamysł projektu."
+			},
+			{
+				"q": "Jakich rysunków potrzebujecie do pierwszej propozycji?",
+				"a": "Na początek wystarczą rzuty, przekroje, koncepcja wnętrz i oczekiwania klienta co do sterowania domem. Przyjmujemy PDF, DWG lub BIM i możemy zacząć już od wczesnej koncepcji."
+			},
+			{
+				"q": "Czy pracujecie z plikami BIM i DWG?",
+				"a": "Tak. Do Waszych rysunków dodajemy projekt systemu, trasy kabli, lokalizacje elementów sterujących i układ pomieszczenia technicznego, więc wszystko pozostaje spójne z projektem."
+			},
+			{
+				"q": "Czy możecie koordynować się z naszym projektantem wnętrz?",
+				"a": "Tak. Rozmieszczenie przycisków, głośników, ekranów i opraw ustalamy z Wami i z projektantem wnętrz, żeby technologia pasowała do całości."
+			},
+			{
+				"q": "Czy technikę można ukryć, żeby nie wpływała na wnętrze?",
+				"a": "Tak. Stosujemy ukryte głośniki sufitowe, chowane ekrany i projekcję, zintegrowane osłony i oświetlenie bez widocznego osprzętu. Kluczowe jest wczesne zaplanowanie, najlepiej na etapie projektu."
+			},
+			{
+				"q": "Crestron, Loxone czy Lutron: co polecić klientowi?",
+				"a": "Crestron pasuje do dużych, wymagających willi, które potrzebują maksymalnego dopasowania. Lutron wyróżnia się w sterowaniu oświetleniem i osłonami klasy premium. Loxone to ekonomiczny wybór dla małych i średnich domów. Pomożemy wybrać według skali projektu, budżetu i wymagań klienta."
+			},
+			{
+				"q": "Czy zapewniacie dokumentację, testy i przekazanie?",
+				"a": "Tak. Dostarczamy dokumentację techniczną, zestawienia materiałów, protokoły z pomiarów i pełną dokumentację odbiorową. Testujemy i uruchamiamy system oraz szkolimy klienta przed przekazaniem."
+			},
+			{
+				"q": "Kto serwisuje system po przekazaniu?",
+				"a": "My. Oferujemy serwis gwarancyjny i pogwarancyjny, zdalne zarządzanie i wsparcie techniczne, więc Twój klient zawsze ma jeden punkt kontaktu."
+			},
+			{
+				"q": "Czy pracujecie poza Czechami?",
+				"a": "Tak. Pracujemy w Polsce, Czechach, w całej UE i poza nią, przy willach, luksusowych rezydencjach i projektach komercyjnych. Prześlij nam szczegóły projektu, a potwierdzimy, jak możemy pomóc."
+			}
+		],
+
+		"exploreBtn": "Współpraca z architektami",
+
+		"section1": {
+			"heading": "Dlaczego architekci angażują integratora wcześnie",
+			"list": [
+				"Brak wnęk na rolety i szyny zasłon w ścianach",
+				"Niezaplanowane trasy kabli i peszle, przez co ukryte rozwiązania stają się niemożliwe",
+				"Brak szafy rack lub pomieszczenia technicznego",
+				"Zbyt płytkie sufity podwieszane na głośniki sufitowe i zasilacze oświetlenia",
+				"Przyciski i panele rozmieszczone przypadkowo, burzące kompozycję wnętrza",
+				"Klienci proszący o funkcje „smart” za późno, gdy zmiany są drogie"
+			],
+			"txt1": "Rozwiązujemy to na papierze, zanim stanie się problemem na budowie."
+		},
+
+		"section2": {
+			"heading": "Jak pracujemy z Twoją pracownią",
+			"list": [
+				"Konsultacja na etapie koncepcji: przeglądamy koncepcję i doradzamy, co uwzględnić w projekcie.",
+				"Wsparcie techniczne: architektura systemu, plany okablowania i naniesienia na Wasze rysunki DWG/PDF/BIM.",
+				"Spójność z wnętrzem: rozmieszczenie przycisków, głośników i ekranów ustalamy z Wami i projektantem wnętrz.",
+				"Koordynacja branż: współpracujemy z elektrykami, branżą HVAC, IT i dostawcami osłon, żeby zamysł projektu przetrwał na budowie.",
+				"Prowadzenie zostaje przy Tobie: dopasowujemy się do Twojego języka projektowego i nie narzucamy własnego."
+			]
+		},
+
+		"section3": {
+			"heading": "Co wnosimy do Twoich projektów",
+			"list": [
+				"Ponad 15 lat międzynarodowego doświadczenia w inteligentnych domach, AV klasy premium i automatyce budynków",
+				"Platformy premium: Crestron, Crestron Home, Loxone, Lutron",
+				"Pełny zakres od jednego zespołu: projekt, programowanie, uruchomienie, przekazanie i serwis",
+				"Dokumentacja, protokoły z pomiarów i dokumentacja odbiorowa",
+				"Projekty w Polsce, Czechach i całej UE"
+			]
+		},
+
+		"section4": {
+			"heading": "Technologie, które szanują Twój projekt",
+			"list": [
+				"Oświetlenie: sceny architektoniczne, DALI, ściemnianie bez widocznego osprzętu",
+				"Audio: ukryte i sufitowe głośniki",
+				"Wideo: kino domowe, ukryte ekrany i projekcja",
+				"Osłony: elektryczne żaluzje i zasłony zintegrowane z architekturą",
+				"Klimat: strefowe ogrzewanie i chłodzenie",
+				"Bezpieczeństwo i dostęp: kamery, zamki, bramy",
+				"Sieć: infrastruktura, na której wszystko się opiera (Ubiquiti, MikroTik, Cisco)"
+			]
+		},
+
+		"section5": {
+			"heading": "Wybór właściwej platformy dla klienta",
+			"bestFor": "Najlepszy do",
+			"scale": "Skala",
+			"customization": "Dopasowanie",
+			"crestronBestFor": "Duże, wymagające wille i sterowanie w pełni na wymiar",
+			"lutronBestFor": "Sterowanie oświetleniem i osłonami klasy premium",
+			"loxoneBestFor": "Ekonomiczne inteligentne domy",
+			"crestronScale": "Bardzo duża, dziesiątki stref",
+			"lutronScale": "Skupiony na oświetleniu",
+			"loxoneScale": "Małe i średnie",
+			"crestronCustomization": "Najwyższe",
+			"lutronCustomization": "Wysokie w oświetleniu",
+			"loxoneCustomization": "Średnie"
+		},
+
+		"section6": {
+			"heading": "Typowe scenariusze w willach, które wspieramy",
+			"list": [
+				"Willa z wieloma strefami i scenami świetlnymi w całym domu",
+				"Kino domowe i pokój multimedialny",
+				"Taras z basenem i przestrzenie zewnętrzne",
+				"Dom gościnny lub aneks w tym samym systemie",
+				"Planowanie pomieszczenia technicznego i szafy rack"
+			]
+		},
+		"section7": {
+			"heading": "Przebieg współpracy",
+			"list": [
+				"Rozmowa wstępna o Twoim obecnym lub planowanym projekcie",
+				"Przesyłasz rysunki (PDF, DWG, BIM)",
+				"Przygotowujemy koncepcję techniczną i naniesienia na rysunki",
+				"Wspólny przegląd z Tobą i projektantem wnętrz",
+				"Koordynacja w trakcie budowy",
+				"Programowanie, uruchomienie i przekazanie",
+				"Stały serwis i wsparcie"
+			]
+		},
+		"section8": {
+			"heading": "Czego potrzebujemy od Ciebie / co dostajesz",
+			"list": [
+				"Przesyłasz: rzuty, przekroje, koncepcję wnętrz, wymagania klienta",
+				"Dostajesz: koncepcję systemu, naniesienia na rysunki, zestawienie materiałów, szacunkowy budżet, dane do harmonogramu"
+			]
+		}
+	},
+
+	"loxoneSmartHome": {
+		"meta": {
+			"title": "Loxone Smart Home | Montaż i programowanie",
+			"description": "Loxone w Polsce i Czechach: projekt, montaż, programowanie i wsparcie. Oświetlenie, ogrzewanie, rolety, alarm i fotowoltaika w jednym systemie."
+		},
+
+		"faqs": [
+			{
+				"q": "Czy Loxone jest lepszy od tradycyjnych systemów inteligentnego domu?",
+				"a": "Loxone stawia na prawdziwą automatykę, a nie tylko zdalne sterowanie, więc dom wymaga mniej ręcznej obsługi."
+			},
+			{
+				"q": "Czy Loxone można połączyć z fotowoltaiką?",
+				"a": "Tak. Loxone obsługuje zaawansowane zarządzanie energią i integrację z fotowoltaiką."
+			},
+			{
+				"q": "Czy Loxone współpracuje z inteligentnym oświetleniem?",
+				"a": "Tak. Automatyka oświetlenia to jedna z głównych zalet Loxone."
+			},
+			{
+				"q": "Czy Loxone może sterować ogrzewaniem i chłodzeniem?",
+				"a": "Tak. Zapewnia inteligentne zarządzanie klimatem w całej nieruchomości."
+			},
+			{
+				"q": "Czy Loxone nadaje się do luksusowych domów?",
+				"a": "Tak. Loxone jest szeroko stosowany w inwestycjach mieszkaniowych klasy premium w całej Europie."
+			}
+		]
+	},
+
+	"crestronIntegration": {
+		"meta": {
+			"title": "Integrator Crestron | Inteligentny dom",
+			"description": "Integrator Crestron dla willi i luksusowych domów: projekt, instalacja, programowanie i serwis. Oświetlenie, AV, rolety, klimat i alarm w jednym systemie."
+		},
+		"heading": "Automatyka domu Crestron i inteligentne życie",
+		"subheading": "Miej cały dom pod kontrolą dzięki jednej inteligentnej platformie. Crestron łączy oświetlenie, klimat, bezpieczeństwo, rozrywkę, rolety i kontrolę dostępu w jedno luksusowe doświadczenie inteligentnego domu.",
+		"heroSecondaryBtn": "Rozwiązania Crestron",
+
+		"section1": {
+			"heading": "Dlaczego Crestron?",
+
+			"description": [
+				"Crestron to jedna z najbardziej zaufanych platform automatyki na świecie dla luksusowych domów, rezydencji premium i inteligentnych budynków.",
+				"Zaprojektowany z myślą o niezawodności, wydajności i wyjątkowej wygodzie użytkownika, Crestron łączy wszystkie systemy w nieruchomości w jednym intuicyjnym interfejsie.",
+				"W przeciwieństwie do pojedynczych urządzeń smart Crestron zapewnia w pełni zintegrowany ekosystem, który upraszcza codzienne życie, a jednocześnie zwiększa komfort, bezpieczeństwo i efektywność."
+			]
+		},
+
+		"section2": {
+			"heading": "Czym może sterować Crestron?",
+
+			"item1": {
+				"title": "Sterowanie oświetleniem",
+				"description": "Twórz własne sceny świetlne, które automatycznie dopasowują się do Twoich zajęć i stylu życia."
+			},
+			"item2": {
+				"title": "Sterowanie klimatem",
+				"description": "Utrzymuj idealny komfort dzięki inteligentnej automatyce ogrzewania, chłodzenia i wentylacji."
+			},
+			"item3": {
+				"title": "Kino domowe",
+				"description": "Steruj całą rozrywką jednym dotknięciem."
+			},
+			"item4": {
+				"title": "Multiroom audio",
+				"description": "Ciesz się zsynchronizowaną muzyką w całej nieruchomości."
+			},
+			"item5": {
+				"title": "Alarm i monitoring",
+				"description": "Połącz alarmy, kamery, czujniki i kontrolę dostępu."
+			},
+			"item6": {
+				"title": "Elektryczne rolety",
+				"description": "Automatycznie optymalizuj prywatność, komfort i światło dzienne."
+			},
+			"item7": {
+				"title": "Zarządzanie energią",
+				"description": "Zwiększ efektywność i obniż koszty eksploatacji."
+			}
+		},
+
+		"section3": {
+			"heading": "Panele dotykowe projektowane na wymiar",
+			"paragraphs": [
+				"Większość instalacji Crestron korzysta z tych samych gotowych szablonów. My projektujemy sterowanie pod Ciebie: ścienne panele dotykowe, tablety i aplikacja w telefonie wyglądają jak część wnętrza, a nie jak techniczny wyświetlacz.",
+				"Grafikę dopasowujemy do kolorów, materiałów i stylu Twojego domu. Układ ekranów wynika z tego, jak naprawdę korzystasz z domu: sceny i kino domowe pod ręką w salonie, tryb nocny i żaluzje w sypialni, alarm i kamera przy bramie przy wejściu. Ukrywamy to, czego nie potrzebujesz, więc z obsługą poradzą sobie nawet dzieci i dziadkowie.",
+				"Najpierw pokazujemy projekt na ekranie, poprawiamy go według Twoich uwag, a dopiero potem programujemy. Sterowanie może być po polsku, czesku, angielsku lub w innych językach, więc obsłuży je cała rodzina, goście i personel."
+			],
+			"list": [
+				"Design dopasowany do Twojego wnętrza i stylu",
+				"Układ oparty na pomieszczeniach i codziennych nawykach",
+				"Uproszczony tryb dla dzieci, dziadków i gości",
+				"Ten sam wygląd na panelach ściennych, tabletach i w telefonie",
+				"Sterowanie w kilku językach"
+			]
+		},
+
+		"section4": {
+			"heading": "Inteligentne oświetlenie i rolety",
+			"list1": {
+				"title": "Crestron automatycznie dopasowuje oświetlenie i rolety według:",
+				"list": ["obecności", "światła dziennego", "harmonogramów", "preferencji użytkownika"]
+			},
+			"list2": {
+				"title": "Korzyści:",
+				"list": [
+					"większy komfort",
+					"niższe zużycie energii",
+					"lepsza atmosfera",
+					"wyższe bezpieczeństwo"
+				]
+			}
+		},
+
+		"section5": {
+			"heading": "Kino domowe i rozrywka",
+			"description": "Crestron należy do czołówki systemów AV klasy premium.",
+			"list1": {
+				"title": "Twórz wciągające przestrzenie rozrywki z centralnym sterowaniem:",
+				"list": [
+					"projektorami",
+					"telewizorami",
+					"dźwiękiem przestrzennym",
+					"serwerami multimediów",
+					"platformami streamingowymi"
+				]
+			},
+			"text": "Jeden przycisk od razu przygotowuje całe kino."
+		},
+
+		"section6": {
+			"heading": "Bezpieczeństwo i kontrola dostępu",
+			"description": "Monitoruj i kontroluj swoją nieruchomość z dowolnego miejsca.",
+			"list1": {
+				"title": "Połącz:",
+				"list": [
+					"inteligentne zamki",
+					"wideodomofony",
+					"kamery monitoringu",
+					"systemy alarmowe",
+					"sterowanie bramą"
+				]
+			},
+			"text": "w jedną platformę."
+		},
+
+		"section7": {
+			"heading": "Integracja urządzeń innych producentów",
+			"paragraphs": [
+				"Nie każde urządzenie w domu ma gotowy sterownik dla Crestron. Klimatyzatory, magazyny energii, falowniki fotowoltaiczne i systemy dostępu często używają własnych protokołów, dlatego wielu integratorów je pomija, a Ty obsługujesz je w osobnej aplikacji.",
+				"Do takich urządzeń piszemy własne moduły, więc sterujesz nimi tak jak resztą domu: ustawiasz klimatyzację z panelu w każdym pomieszczeniu, widzisz stan baterii i produkcję z fotowoltaiki, a wejście do domu i połączenia z wideodomofonu masz prosto na panelu dotykowym.",
+				"Nie wiesz, czy urządzenie w Twoim domu może działać z Crestronem? Wyślij nam markę i model, a sprawdzimy."
+			],
+			"list": [
+				"Klimatyzatory i pompy ciepła przez Modbus",
+				"Magazyny energii i falowniki fotowoltaiczne",
+				"Systemy wejścia i wideodomofony UniFi Access",
+				"Urządzenia z interfejsem TCP/IP, RS-232 lub RS-485",
+				"Moduły dostępne także dla innych integratorów"
+			]
+		},
+
+		"section8": {
+			"heading": "Dlaczego P&A Vision?",
+			"list1": {
+				"title": "Jako Twój integrator Crestron P&A Vision zapewnia:",
+				"list": [
+					"Konsultację",
+					"Projekt systemu",
+					"Profesjonalną instalację",
+					"Programowanie i projekt interfejsu",
+					"Uruchomienie",
+					"Stałe wsparcie"
+				]
+			},
+			"text": "Tworzymy inteligentne domy dopasowane do stylu życia każdego klienta, z gwarancją niezawodności, skalowalności i wyjątkowej wygody użytkowania."
+		},
+
+		"section9": {
+			"heading": "Jak przebiega instalacja Crestron",
+			"item1": {
+				"title": "Rozpoznanie",
+				"description": "Poznajemy Twój styl życia i wymagania projektu."
+			},
+			"item2": {
+				"title": "Projekt",
+				"description": "Tworzymy strategię automatyki na wymiar."
+			},
+			"item3": {
+				"title": "Integracja",
+				"description": "Profesjonalna instalacja wszystkich połączonych systemów."
+			},
+			"item4": {
+				"title": "Programowanie",
+				"description": "Dopasowanie logiki automatyki i interfejsu użytkownika."
+			},
+			"item5": {
+				"title": "Testy",
+				"description": "Sprawdzenie bezbłędnego działania."
+			},
+			"item6": {
+				"title": "Wsparcie",
+				"description": "Długoterminowa konserwacja i optymalizacja."
+			}
+		},
+
+		"faqs": [
+			{
+				"q": "Czym jest Crestron Home?",
+				"a": "Crestron Home to platforma automatyki klasy premium, która łączy oświetlenie, klimat, rozrywkę, bezpieczeństwo i rolety w jeden inteligentny system."
+			},
+			{
+				"q": "Czy Crestron nadaje się do luksusowych domów?",
+				"a": "Tak. Crestron jest szeroko stosowany w luksusowych inwestycjach mieszkaniowych, willach, penthouse'ach i projektach premium na całym świecie."
+			},
+			{
+				"q": "Czy Crestron można połączyć z istniejącymi systemami?",
+				"a": "W wielu przypadkach tak. Crestron obsługuje integrację z szeroką gamą technologii innych producentów."
+			},
+			{
+				"q": "Czy mogę sterować domem zdalnie?",
+				"a": "Tak. Crestron umożliwia bezpieczny zdalny dostęp z urządzeń mobilnych."
+			},
+			{
+				"q": "Czy Crestron jest lepszy niż kilka aplikacji smart home?",
+				"a": "Przewagą Crestronu jest centralizacja. Zamiast wielu aplikacji sterujesz wszystkimi systemami z jednej platformy."
+			}
+		]
+	},
+
+	"ourSolutions": {
+		"title": "Nasze inteligentne rozwiązania",
+		"showroom": {
+			"badge": "Showroom",
+			"title": "Showroom inteligentnego domu",
+			"description": [
+				"Rozważamy kilka kierunków: showroom marki we współpracy z producentami takimi jak Samsung, profesjonalne studio nagrań oraz wielofunkcyjną wspólną przestrzeń łączącą inteligentny dom i integrację komercyjną. Wybieramy koncepcję, która da najwięcej naszym klientom w całej UE.",
+				"Zanim otworzymy showroom, nasi specjaliści zaprojektują rozwiązanie dokładnie pod Twój dom lub projekt. Podczas niezobowiązującej konsultacji przeprowadzimy Cię przez integrację systemów, budżet i instalację, jasno i bez presji.",
+				"Chcesz zobaczyć go jako jeden z pierwszych? Skontaktuj się z nami, a poinformujemy Cię o otwarciu showroomu i nowościach w inteligentnym mieszkaniu w całej Europie."
+			]
+		},
+		"office": {
+			"badge": "Biuro",
+			"title": "Inteligentne biuro i przestrzeń pracy",
+			"description": [
+				"Zamień miejsce pracy w produktywne, profesjonalne środowisko. P&A Vision łączy rezerwację sal, wideokonferencje, oświetlenie DALI, rolety, klimat i audio/wideo w jeden system, który dopasowuje się do tego, jak naprawdę pracuje Twój zespół.",
+				"Zespół rezerwuje salę jednym dotknięciem, a przestrzeń przygotowuje się sama: na ekranie uruchamia się Zoom lub Microsoft Teams, opuszcza się ekran projekcyjny albo włącza monitor, aktywują się mikrofony i głośniki, oświetlenie DALI ustawia odpowiednią scenę, a żaluzje się obracają, żeby słońce nie raziło w kamerę. Panel przy drzwiach od razu pokazuje, czy sala jest wolna czy zajęta, więc spotkania nigdy się nie nakładają.",
+				"Prowadź płynne wideokonferencje dzięki automatycznemu kadrowaniu kamery i skalibrowanemu dźwiękowi w sali, bez majstrowania przy sprzęcie przed każdym połączeniem. Adresowalne oświetlenie DALI daje regulowaną biel i sceny zgodne z rytmem dnia dla każdej oprawy, ustawienia do prezentacji i skupienia oraz ściemnianie pojedynczych opraw, które obniża zużycie energii. Razem z efektywnym sterowaniem klimatem koszty eksploatacji spadają, a komfort pozostaje wysoki, a wszystko monitorujesz i obsługujesz z jednego miejsca.",
+				"Projektujemy i dostarczamy rezerwację sal, wideokonferencje, profesjonalne audio i oświetlenie DALI dla biur i przestrzeni firmowych w całej UE. Niezawodnie, elegancko i z dbałością o szczegóły."
+			]
+		},
+		"familyHome": {
+			"badge": "Dom rodzinny",
+			"title": "Inteligentny dom rodzinny",
+			"description": [
+				"Dom, który dopasowuje się do Ciebie i Twojego stylu życia.",
+				"P&A Vision łączy oświetlenie, ogrzewanie, klimatyzację, rolety, alarm i domową rozrywkę w jeden łatwy w obsłudze system. Pracujemy ze sprawdzonymi technologiami Crestron, Loxone i Lutron, dzięki którym projektujemy rozwiązania od domów jednorodzinnych po duże luksusowe rezydencje. Przy bardziej wymagających projektach stosujemy głównie Crestron, który oferuje szerokie możliwości integracji, wysoką niezawodność i wygodne sterowanie całym domem.",
+				"Komfort, o którym nie musisz myśleć.",
+				"Oświetlenie dopasowuje się do pory dnia, żaluzje reagują na słońce, a temperatura automatycznie ustawia się pod potrzeby każdego pomieszczenia. Jednym przyciskiem przygotujesz dom na spokojny wieczór, film albo wyjście do pracy. Inteligentna automatyka uprzyjemnia codzienne życie i pomaga obniżyć zużycie energii. Dzięki elastyczności systemów, z których korzystamy, łatwo sterować nawet dużymi nieruchomościami z dziesiątkami osobnych stref.",
+				"Bezpieczeństwo i kontrola, gdziekolwiek jesteś.",
+				"Kamery, alarm, bramę wjazdową i inteligentne zamki masz pod kontrolą prosto z telefonu. W każdej chwili sprawdzisz, co dzieje się wokół domu, kto stoi przy drzwiach albo czy wszystko jest dobrze zabezpieczone. Czy jesteś w pracy, na urlopie czy na drugim końcu świata, zawsze wiesz, co dzieje się w domu.",
+				"Rozwiązanie zaprojektowane właśnie dla Ciebie.",
+				"Projektujemy, instalujemy i programujemy systemy inteligentnego domu dla domów jednorodzinnych i luksusowych willi w całej Europie. Od prostej automatyki po kompletne rozwiązania Crestron, które łączą wszystkie technologie w domu, każdy projekt dopasowujemy do Twoich wymagań, charakteru nieruchomości i budżetu."
+			]
+		},
+		"business": {
+			"badge": "Firmy",
+			"title": "Inteligentne rozwiązania dla firm i przestrzeni komercyjnych",
+			"description": [
+				"Od hoteli i restauracji po sklepy i showroomy: P&A Vision dostarcza profesjonalną automatykę i infrastrukturę sieciową dla przestrzeni komercyjnych. Okablowanie strukturalne, sieci Wi-Fi, monitoring, systemy alarmowe i kontrola dostępu działają razem jako jedna niezawodna całość.",
+				"Niezawodna sieć to fundament każdej działalności. Projektujemy i budujemy infrastrukturę sieciową z bezpieczeństwem w centrum, z segmentacją sieci, firewallem, monitoringiem i kopiami zapasowymi, i łączymy ją z kamerami, systemami dostępu i alarmami w jednym przejrzystym interfejsie.",
+				"Obniż zużycie prądu dzięki inteligentnemu zarządzaniu energią: automatycznemu wyłączaniu urządzeń oraz sterowaniu oświetleniem i klimatem według obecności i harmonogramu. Koszty widzisz w czasie rzeczywistym, a system rośnie razem z Twoją firmą.",
+				"Projektujemy i integrujemy sieci, systemy bezpieczeństwa i rozwiązania oszczędzające energię dla firm w całej UE, z naciskiem na niezawodność, bezpieczeństwo i profesjonalny wygląd."
+			]
+		}
+	},
+
+	"crestronApp": {
+		"title": "Pobierz aplikację Crestron Home® na swoje urządzenia.",
+		"hint": "Tryb demo dostępny tylko na iOS, na Androidzie wymagany jest system"
+	},
+	"contacts": {
+		"meta": {
+			"title": "Kontakt | Integrator Crestron i Loxone",
+			"description": "Planujesz inteligentny dom, AV lub oświetlenie? Skontaktuj się z P&A Vision, integratorem Crestron, Loxone i Lutron. Pierwsza konsultacja gratis."
+		},
+
+		"heading": "Skontaktuj się z nami – bezpłatna konsultacja",
+		"callUs": "Zadzwoń",
+		"callUsDescription": "Zadzwoń w godzinach pracy, aby otrzymać bezpłatną konsultację.",
+		"writeToUs": "Napisz do nas",
+		"writeToUsDescription": "Odpowiemy w ciągu 12 godzin.",
+		"title": "Formularz kontaktowy",
+		"name": "Imię i nazwisko",
+		"tel": "Numer telefonu",
+		"message": "Wiadomość",
+		"submit": "Wyślij",
+		"loading": "Wysyłanie...",
+		"success": "Wysłano pomyślnie!",
+		"required": "wymagane"
+	},
+
+	"contactUsBanner": {
+		"heading": "Masz projekt? Porozmawiajmy",
+		"description": "Zostaw imię i numer telefonu. Oddzwonimy, omówimy Twój projekt i zaproponujemy rozwiązanie na wymiar, bez zobowiązań i bez presji. Nie lubisz formularzy? Napisz do nas na"
+	},
+
+	"faqs": {
+		"heading": "Najczęstsze pytania"
+	},
+
+	"appointment": {
+		"meta": {
+			"title": "Umów spotkanie | Bezpłatna konsultacja",
+			"description": "Umów niezobowiązującą konsultację w sprawie inteligentnego domu i AV. Wybierz termin w kalendarzu, pierwsza konsultacja jest bezpłatna. Crestron, Loxone."
+		},
+
+		"selected": "wybrano",
+		"pickADateHint": "Wybierz datę w kalendarzu, aby zobaczyć wolne godziny",
+		"availableHours": "Wolne godziny"
+	},
+	"footer": {
+		"allRightsReserved": "Wszelkie prawa zastrzeżone.",
+		"solutions": "Rozwiązania",
+		"followUs": "Obserwuj nas",
+		"privacyPolicy": "Polityka prywatności"
+	}
+}

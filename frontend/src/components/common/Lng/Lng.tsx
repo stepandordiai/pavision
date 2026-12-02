@@ -12,6 +12,7 @@ const languages = [
 	{ label: "English", code: "en", icon: "/lng-icons/en.png" },
 	{ label: "Deutsch", code: "de", icon: "/lng-icons/de.png" },
 	{ label: "Slovenčina", code: "sk", icon: "/lng-icons/sk.png" },
+	{ label: "Polski", code: "pl", icon: "/lng-icons/pl.png" },
 ] as const;
 
 const Lng = () => {
