@@ -11,7 +11,8 @@
 		"loxone": "Loxone Smart Home",
 		"bookAConsultation": "Free consultation",
 		"lighting": "Lighting",
-		"climate": "Climate"
+		"climate": "Climate",
+		"cinemaAndVideo": "Video & Cinema"
 	},
 
 	"homeTitle": "Home",
@@ -20,6 +21,7 @@
 	"contactsTitle": "Contacts",
 	"contactUs": "Contact us",
 	"navigation": "Navigation",
+	"solutions": "Solutions",
 
 	"hero": {
 		"title": "Turnkey Smart Home & AV Systems",
@@ -407,11 +409,12 @@
 		]
 	},
 
-	"video": {
+	"cinemaAndVideo": {
 		"meta": {
 			"title": "Home Cinema & Multiroom Video | Crestron",
 			"description": "Design and installation of home cinemas, projection and smart TVs with video distribution to multiple rooms. One control for the whole house, Crestron."
 		},
+
 		"heading": "Video & Cinema",
 		"title": "Custom home cinema and video systems",
 		"subtitle": "We design and install home cinemas, projection and whole-house video distribution. Superb picture and surround sound, one-button control and no cables or boxes in sight.",
@@ -1721,7 +1724,6 @@
 	},
 	"footer": {
 		"allRightsReserved": "All rights reserved.",
-		"solutions": "Solutions",
 		"followUs": "Follow us",
 		"privacyPolicy": "Privacy Policy"
 	}

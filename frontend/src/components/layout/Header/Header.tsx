@@ -136,7 +136,7 @@ const Header = () => {
 							}}
 							className={`header-nav__link-btn ${solutionsExpanded ? "header-nav__link-btn--active" : ""}`}
 						>
-							Solutions
+							{t("solutions")}
 						</button>
 						<TransitionLink
 							className={`header-nav__link ${pathname === "/for-developers" ? "header-nav__link--active" : ""}`}

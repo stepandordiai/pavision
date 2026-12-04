@@ -115,7 +115,7 @@ export default async function OurSolutions() {
 								<span>
 									<TvIcon size={20} />
 								</span>
-								<span>{t("video.heading")}</span>
+								<span>{t("cinemaAndVideo.heading")}</span>
 							</TransitionLink>
 							<TransitionLink href="/audio" className="our-solutions__link">
 								<span>
@@ -205,7 +205,7 @@ export default async function OurSolutions() {
 								<span>
 									<TvIcon size={20} />
 								</span>
-								<span>{t("video.heading")}</span>
+								<span>{t("cinemaAndVideo.heading")}</span>
 							</TransitionLink>
 							<TransitionLink href="/climate" className="our-solutions__link">
 								<span>

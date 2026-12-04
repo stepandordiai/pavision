@@ -11,7 +11,8 @@
 		"loxone": "Loxone Smart Home",
 		"bookAConsultation": "Bezpłatna konsultacja",
 		"lighting": "Oświetlenie",
-		"climate": "Klimat"
+		"climate": "Klimat",
+		"cinemaAndVideo": "Wideo i kino"
 	},
 
 	"homeTitle": "Strona główna",
@@ -20,6 +21,7 @@
 	"contactsTitle": "Kontakt",
 	"contactUs": "Skontaktuj się z nami",
 	"navigation": "Nawigacja",
+	"solutions": "Rozwiązania",
 
 	"hero": {
 		"title": "Inteligentny dom i systemy AV pod klucz",
@@ -407,11 +409,12 @@
 		]
 	},
 
-	"video": {
+	"cinemaAndVideo": {
 		"meta": {
 			"title": "Kino domowe i multiroom wideo | Crestron",
 			"description": "Projekt i instalacja kina domowego, projekcji i smart TV z dystrybucją obrazu do wielu pomieszczeń. Jedno sterowanie dla całego domu z Crestronem."
 		},
+
 		"heading": "Wideo i kino",
 		"title": "Kino domowe i systemy wideo na wymiar",
 		"subtitle": "Projektujemy i instalujemy kina domowe, projekcję i dystrybucję obrazu w całym domu. Świetny obraz i dźwięk przestrzenny, sterowanie jednym przyciskiem i żadnych widocznych kabli ani pudełek.",
@@ -1499,7 +1502,12 @@
 			"heading": "Inteligentne oświetlenie i rolety",
 			"list1": {
 				"title": "Crestron automatycznie dopasowuje oświetlenie i rolety według:",
-				"list": ["obecności", "światła dziennego", "harmonogramów", "preferencji użytkownika"]
+				"list": [
+					"obecności",
+					"światła dziennego",
+					"harmonogramów",
+					"preferencji użytkownika"
+				]
 			},
 			"list2": {
 				"title": "Korzyści:",
@@ -1721,7 +1729,6 @@
 	},
 	"footer": {
 		"allRightsReserved": "Wszelkie prawa zastrzeżone.",
-		"solutions": "Rozwiązania",
 		"followUs": "Obserwuj nas",
 		"privacyPolicy": "Polityka prywatności"
 	}

@@ -11,7 +11,8 @@
 		"loxone": "Loxone Smart Home",
 		"bookAConsultation": "Kostenlose Beratung",
 		"lighting": "Beleuchtung",
-		"climate": "Klima"
+		"climate": "Klima",
+		"cinemaAndVideo": "Video & Heimkino"
 	},
 
 	"homeTitle": "Startseite",
@@ -20,6 +21,7 @@
 	"contactsTitle": "Kontakt",
 	"contactUs": "Kontakt",
 	"navigation": "Navigation",
+	"solutions": "Lösungen",
 
 	"hero": {
 		"title": "Smart Home & AV-Systeme schlüsselfertig",
@@ -407,11 +409,12 @@
 		]
 	},
 
-	"video": {
+	"cinemaAndVideo": {
 		"meta": {
 			"title": "Heimkino & Multiroom-Video | Crestron",
 			"description": "Planung und Installation von Heimkinos, Projektion und Smart-TVs mit Videoverteilung in mehrere Räume. Eine Bedienung für das ganze Haus mit Crestron."
 		},
+
 		"heading": "Video & Heimkino",
 		"title": "Heimkino und Videosysteme nach Maß",
 		"subtitle": "Wir planen und installieren Heimkinos, Projektion und Videoverteilung im ganzen Haus. Erstklassiges Bild und Surround-Sound, Bedienung per Tastendruck und keine sichtbaren Kabel oder Geräte.",
@@ -1726,7 +1729,6 @@
 	},
 	"footer": {
 		"allRightsReserved": "Alle Rechte vorbehalten.",
-		"solutions": "Lösungen",
 		"followUs": "Folgen Sie uns",
 		"privacyPolicy": "Datenschutzerklärung"
 	}

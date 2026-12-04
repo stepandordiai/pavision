@@ -14,7 +14,7 @@ export async function generateMetadata({
 	params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
 	const { locale } = await params;
-	const t = await getTranslations({ locale, namespace: "video.meta" });
+	const t = await getTranslations({ locale, namespace: "cinemaAndVideo.meta" });
 	const languages = Object.fromEntries(
 		routing.locales.map((l) => [l, `/${l}/${PAGE}`]),
 	);
@@ -47,30 +47,30 @@ export default async function CinemaAndVideo({
 }) {
 	const { locale } = await params;
 	setRequestLocale(locale);
-	const t = await getTranslations();
+	const t = await getTranslations("cinemaAndVideo");
 
 	return (
 		<main>
 			<HeroParallax
-				heading={t("video.title")}
-				subheading={t("video.subtitle")}
+				heading={t("title")}
+				subheading={t("subtitle")}
 				imgSrc="/video/01-c.png"
-				secondaryBtnTxt={t("video.exploreBtn")}
-				imgAlt={t("video.imgAlt")}
-				currentPage={t("video.heading")}
+				secondaryBtnTxt={t("exploreBtn")}
+				imgAlt={t("imgAlt")}
+				currentPage={t("heading")}
 				locale={locale}
 			/>
 			<section className="section" id="section">
-				<h2 className="section__title">{t("video.intro.heading")}</h2>
-				{(t.raw("video.intro.paragraphs") as string[]).map((p, i) => (
+				<h2 className="section__title">{t("intro.heading")}</h2>
+				{(t.raw("intro.paragraphs") as string[]).map((p, i) => (
 					<p key={i}>{p}</p>
 				))}
 			</section>
 			<section className="section">
-				<h2 className="section__title">{t("video.section1.heading")}</h2>
+				<h2 className="section__title">{t("section1.heading")}</h2>
 				<div className="technology-section-container">
 					<div>
-						{(t.raw("video.section1.paragraphs") as string[]).map((p, i) => (
+						{(t.raw("section1.paragraphs") as string[]).map((p, i) => (
 							<p key={i}>{p}</p>
 						))}
 					</div>
@@ -79,88 +79,88 @@ export default async function CinemaAndVideo({
 							borderRadius: 10,
 						}}
 						src="/video/02.jpg"
-						alt={t("video.section1.imgAlt")}
+						alt={t("section1.imgAlt")}
 					/>
 				</div>
 			</section>
 			<section className="section">
-				<h2 className="section__title">{t("video.section2.heading")}</h2>
-				{(t.raw("video.section2.paragraphs") as string[]).map((p, i) => (
+				<h2 className="section__title">{t("section2.heading")}</h2>
+				{(t.raw("section2.paragraphs") as string[]).map((p, i) => (
 					<p key={i}>{p}</p>
 				))}
 			</section>
 			<section className="section">
-				<h2 className="section__title">{t("video.section3.heading")}</h2>
+				<h2 className="section__title">{t("section3.heading")}</h2>
 				<div className="technology-section-container">
 					<img
 						style={{
 							borderRadius: 10,
 						}}
 						src="/video/03.png"
-						alt={t("video.section3.imgAlt")}
+						alt={t("section3.imgAlt")}
 					/>
 					<div>
-						{(t.raw("video.section3.paragraphs") as string[]).map((p, i) => (
+						{(t.raw("section3.paragraphs") as string[]).map((p, i) => (
 							<p key={i}>{p}</p>
 						))}
 					</div>
 				</div>
 			</section>
 			<section className="section">
-				<h2 className="section__title">{t("video.section4.heading")}</h2>
-				{(t.raw("video.section4.paragraphs") as string[]).map((p, i) => (
+				<h2 className="section__title">{t("section4.heading")}</h2>
+				{(t.raw("section4.paragraphs") as string[]).map((p, i) => (
 					<p key={i}>{p}</p>
 				))}
 			</section>
 			<section className="section">
-				<h2 className="section__title">{t("video.section5.heading")}</h2>
-				{(t.raw("video.section5.paragraphs") as string[]).map((p, i) => (
+				<h2 className="section__title">{t("section5.heading")}</h2>
+				{(t.raw("section5.paragraphs") as string[]).map((p, i) => (
 					<p key={i}>{p}</p>
 				))}
 			</section>
 			<section className="section">
-				<h2 className="section__title">{t("video.section6.heading")}</h2>
-				<p>{t("video.section6.intro")}</p>
-				{(
-					t.raw("video.section6.items") as { name: string; text: string }[]
-				).map((item) => (
-					<div key={item.name}>
-						<h3>{item.name}</h3>
-						<p>{item.text}</p>
-					</div>
-				))}
+				<h2 className="section__title">{t("section6.heading")}</h2>
+				<p>{t("section6.intro")}</p>
+				{(t.raw("section6.items") as { name: string; text: string }[]).map(
+					(item) => (
+						<div key={item.name}>
+							<h3>{item.name}</h3>
+							<p>{item.text}</p>
+						</div>
+					),
+				)}
 			</section>
 			<section className="section">
-				<h2 className="section__title">{t("video.section7.heading")}</h2>
+				<h2 className="section__title">{t("section7.heading")}</h2>
 
 				<div className="video-flex-process">
 					<div>
-						<h3>{t("video.section7.item1.title")}</h3>
-						<p>{t("video.section7.item1.description")}</p>
+						<h3>{t("section7.item1.title")}</h3>
+						<p>{t("section7.item1.description")}</p>
 					</div>
 					<div>
-						<h3>{t("video.section7.item2.title")}</h3>
-						<p>{t("video.section7.item2.description")}</p>
+						<h3>{t("section7.item2.title")}</h3>
+						<p>{t("section7.item2.description")}</p>
 					</div>
 					<div>
-						<h3>{t("video.section7.item3.title")}</h3>
-						<p>{t("video.section7.item3.description")}</p>
+						<h3>{t("section7.item3.title")}</h3>
+						<p>{t("section7.item3.description")}</p>
 					</div>
 					<div>
-						<h3>{t("video.section7.item4.title")}</h3>
-						<p>{t("video.section7.item4.description")}</p>
+						<h3>{t("section7.item4.title")}</h3>
+						<p>{t("section7.item4.description")}</p>
 					</div>
 					<div>
-						<h3>{t("video.section7.item5.title")}</h3>
-						<p>{t("video.section7.item5.description")}</p>
+						<h3>{t("section7.item5.title")}</h3>
+						<p>{t("section7.item5.description")}</p>
 					</div>
 					<div>
-						<h3>{t("video.section7.item6.title")}</h3>
-						<p>{t("video.section7.item6.description")}</p>
+						<h3>{t("section7.item6.title")}</h3>
+						<p>{t("section7.item6.description")}</p>
 					</div>
 				</div>
 			</section>
-			<Faqs faqs="video.faqs" />
+			<Faqs faqs="cinemaAndVideo.faqs" />
 			<ContactUsBanner />
 		</main>
 	);

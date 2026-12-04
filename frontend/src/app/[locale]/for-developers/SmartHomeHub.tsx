@@ -127,8 +127,8 @@ export default async function SmartHomeHub({
 		key: t("homeAccess.heading"),
 		power: "Energy",
 		camera: t("audio.heading"),
-		film: t("video.heading"),
-		bulb: t("lighting.heading"),
+		film: t("cinemaAndVideo.heading"),
+		bulb: t("nav.lighting"),
 		cctv: "Surveillance",
 	};
 

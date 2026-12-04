@@ -11,7 +11,8 @@
 		"loxone": "Loxone Smart Home",
 		"bookAConsultation": "Bezplatná konzultácia",
 		"lighting": "Osvetlenie",
-		"climate": "Klíma"
+		"climate": "Klíma",
+		"cinemaAndVideo": "Video a kino"
 	},
 
 	"homeTitle": "Domov",
@@ -20,6 +21,7 @@
 	"contactsTitle": "Kontakty",
 	"contactUs": "Kontaktujte nás",
 	"navigation": "Navigácia",
+	"solutions": "Riešenia",
 
 	"hero": {
 		"title": "Inteligentná domácnosť a AV systémy na kľúč",
@@ -407,12 +409,11 @@
 		]
 	},
 
-	"video": {
+	"cinemaAndVideo": {
 		"meta": {
 			"title": "Domáce kino a multiroom video | Crestron",
 			"description": "Návrh a inštalácia domácich kín, projekcie a smart TV s rozvodom videa do viacerých miestností. Jedno ovládanie pre celý dom s Crestronom."
 		},
-		"heading": "Video a kino",
 		"title": "Domáce kino a video systémy na mieru",
 		"subtitle": "Navrhujeme a inštalujeme domáce kiná, projekciu a rozvod videa po celom dome. Skvelý obraz a priestorový zvuk, ovládanie jedným tlačidlom a žiadne viditeľné káble ani krabičky.",
 		"exploreBtn": "Ako u nás vyzerá domáce kino",
@@ -1499,7 +1500,12 @@
 			"heading": "Inteligentné osvetlenie a tienenie",
 			"list1": {
 				"title": "Crestron automaticky prispôsobuje osvetlenie a tienenie podľa:",
-				"list": ["prítomnosti", "denného svetla", "rozvrhov", "preferencií používateľa"]
+				"list": [
+					"prítomnosti",
+					"denného svetla",
+					"rozvrhov",
+					"preferencií používateľa"
+				]
 			},
 			"list2": {
 				"title": "Výhody:",
@@ -1721,7 +1727,6 @@
 	},
 	"footer": {
 		"allRightsReserved": "Všetky práva vyhradené.",
-		"solutions": "Riešenia",
 		"followUs": "Sledujte nás",
 		"privacyPolicy": "Ochrana osobných údajov"
 	}

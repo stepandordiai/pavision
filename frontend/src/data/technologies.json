@@ -14,7 +14,7 @@
 		"path": "/access-control"
 	},
 	{
-		"title": "video.heading",
+		"title": "cinemaAndVideo.heading",
 		"description": "Snadné ovládání videa",
 		"img": "/video/01-c.png",
 		"icon": "/technology-icons/video.png",

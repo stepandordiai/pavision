@@ -107,7 +107,7 @@ export default function TechnologiesClient() {
 						<div className="technology__icon-container">
 							<TvIcon size={20} />
 						</div>
-						<h3>{t("video.heading")}</h3>
+						<h3>{t("cinemaAndVideo.heading")}</h3>
 					</div>
 				</TransitionLink>
 			</SwiperSlide>

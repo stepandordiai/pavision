@@ -47,34 +47,32 @@ export default async function AccessControl({
 }) {
 	const { locale } = await params;
 	setRequestLocale(locale);
-	const t = await getTranslations();
+	const t = await getTranslations("homeAccess");
 
 	return (
 		<main style={{ overflow: "hidden" }}>
 			<HeroParallax
-				heading={t("homeAccess.title")}
-				subheading={t("homeAccess.subtitle")}
+				heading={t("title")}
+				subheading={t("subtitle")}
 				imgSrc="/access-control.jpg"
-				secondaryBtnTxt={t("homeAccess.exploreBtn")}
-				imgAlt={t("homeAccess.imgAlt")}
-				currentPage={t("homeAccess.heading")}
+				secondaryBtnTxt={t("exploreBtn")}
+				imgAlt={t("imgAlt")}
+				currentPage={t("heading")}
 				locale={locale}
 			/>
 			<section className="technology-section" id="section">
-				<h2 className="section__title">{t("homeAccess.intro.heading")}</h2>
-				{(t.raw("homeAccess.intro.paragraphs") as string[]).map((p, i) => (
+				<h2 className="section__title">{t("intro.heading")}</h2>
+				{(t.raw("intro.paragraphs") as string[]).map((p, i) => (
 					<p key={i}>{p}</p>
 				))}
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("homeAccess.section1.heading")}</h2>
+				<h2 className="section__title">{t("section1.heading")}</h2>
 				<div className="technology-section-container">
 					<div>
-						{(t.raw("homeAccess.section1.paragraphs") as string[]).map(
-							(p, i) => (
-								<p key={i}>{p}</p>
-							),
-						)}
+						{(t.raw("section1.paragraphs") as string[]).map((p, i) => (
+							<p key={i}>{p}</p>
+						))}
 					</div>
 					{/* TODO: check /05.jpg fits this topic, or replace with your own photo of a lock/reader */}
 					<img
@@ -82,12 +80,12 @@ export default async function AccessControl({
 							borderRadius: 10,
 						}}
 						src="/05.jpg"
-						alt={t("homeAccess.section1.imgAlt")}
+						alt={t("section1.imgAlt")}
 					/>
 				</div>
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("homeAccess.section2.heading")}</h2>
+				<h2 className="section__title">{t("section2.heading")}</h2>
 				<div className="technology-section-container">
 					<img
 						style={{
@@ -95,54 +93,52 @@ export default async function AccessControl({
 							maxHeight: "100svh",
 						}}
 						src="/home-access/03.png"
-						alt={t("homeAccess.section2.imgAlt")}
+						alt={t("section2.imgAlt")}
 					/>
 					<div>
-						{(t.raw("homeAccess.section2.paragraphs") as string[]).map(
-							(p, i) => (
-								<p key={i}>{p}</p>
-							),
-						)}
+						{(t.raw("section2.paragraphs") as string[]).map((p, i) => (
+							<p key={i}>{p}</p>
+						))}
 					</div>
 				</div>
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("homeAccess.section3.heading")}</h2>
-				{(t.raw("homeAccess.section3.paragraphs") as string[]).map((p, i) => (
+				<h2 className="section__title">{t("section3.heading")}</h2>
+				{(t.raw("section3.paragraphs") as string[]).map((p, i) => (
 					<p key={i}>{p}</p>
 				))}
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("homeAccess.section4.heading")}</h2>
-				{(t.raw("homeAccess.section4.paragraphs") as string[]).map((p, i) => (
+				<h2 className="section__title">{t("section4.heading")}</h2>
+				{(t.raw("section4.paragraphs") as string[]).map((p, i) => (
 					<p key={i}>{p}</p>
 				))}
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("homeAccess.section5.heading")}</h2>
-				{(t.raw("homeAccess.section5.paragraphs") as string[]).map((p, i) => (
+				<h2 className="section__title">{t("section5.heading")}</h2>
+				{(t.raw("section5.paragraphs") as string[]).map((p, i) => (
 					<p key={i}>{p}</p>
 				))}
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("homeAccess.section6.heading")}</h2>
-				<p>{t("homeAccess.section6.intro")}</p>
-				{(
-					t.raw("homeAccess.section6.items") as { name: string; text: string }[]
-				).map((item) => (
-					<div key={item.name}>
-						<h3>{item.name}</h3>
-						<p>{item.text}</p>
-					</div>
-				))}
+				<h2 className="section__title">{t("section6.heading")}</h2>
+				<p>{t("section6.intro")}</p>
+				{(t.raw("section6.items") as { name: string; text: string }[]).map(
+					(item) => (
+						<div key={item.name}>
+							<h3>{item.name}</h3>
+							<p>{item.text}</p>
+						</div>
+					),
+				)}
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("homeAccess.section7.heading")}</h2>
+				<h2 className="section__title">{t("section7.heading")}</h2>
 				<ol>
 					{[1, 2, 3, 4, 5, 6].map((n) => (
 						<li key={n}>
-							<h3>{t(`homeAccess.section7.item${n}.title`)}</h3>
-							<p>{t(`homeAccess.section7.item${n}.description`)}</p>
+							<h3>{t(`section7.item${n}.title`)}</h3>
+							<p>{t(`section7.item${n}.description`)}</p>
 						</li>
 					))}
 				</ol>

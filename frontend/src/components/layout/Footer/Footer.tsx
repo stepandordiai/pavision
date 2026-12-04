@@ -58,7 +58,7 @@ const Footer = () => {
 						</ul>
 					</div>
 					<div>
-						<p style={{ marginBottom: 10 }}>{t("footer.solutions")}</p>
+						<p style={{ marginBottom: 10 }}>{t("solutions")}</p>
 						<ul>
 							{technologies.map((technology, i) => {
 								return (

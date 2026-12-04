@@ -47,31 +47,31 @@ export default async function Audio({
 }) {
 	const { locale } = await params;
 	setRequestLocale(locale);
-	const t = await getTranslations();
+	const t = await getTranslations("audio");
 
 	return (
 		<main style={{ overflow: "hidden" }}>
 			<HeroParallax
-				heading={t("audio.title")}
-				subheading={t("audio.subtitle")}
+				heading={t("title")}
+				subheading={t("subtitle")}
 				// TODO: hotlinked Bowers & Wilkins image — replace with your own photo in /public
 				imgSrc="https://www.bowerswilkins.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw0b413071/bowers/Rich-Content/bandw_formationbar_be_desktop.jpg"
-				secondaryBtnTxt={t("audio.exploreBtn")}
-				imgAlt={t("audio.imgAlt")}
-				currentPage={t("audio.heading")}
+				secondaryBtnTxt={t("exploreBtn")}
+				imgAlt={t("imgAlt")}
+				currentPage={t("heading")}
 				locale={locale}
 			/>
 			<section className="technology-section" id="section">
-				<h2 className="section__title">{t("audio.intro.heading")}</h2>
-				{(t.raw("audio.intro.paragraphs") as string[]).map((p, i) => (
+				<h2 className="section__title">{t("intro.heading")}</h2>
+				{(t.raw("intro.paragraphs") as string[]).map((p, i) => (
 					<p key={i}>{p}</p>
 				))}
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("audio.section1.heading")}</h2>
+				<h2 className="section__title">{t("section1.heading")}</h2>
 				<div className="technology-section-container">
 					<div>
-						{(t.raw("audio.section1.paragraphs") as string[]).map((p, i) => (
+						{(t.raw("section1.paragraphs") as string[]).map((p, i) => (
 							<p key={i}>{p}</p>
 						))}
 					</div>
@@ -80,83 +80,83 @@ export default async function Audio({
 							borderRadius: 10,
 						}}
 						src="/audio/01.png"
-						alt={t("audio.section1.imgAlt")}
+						alt={t("section1.imgAlt")}
 					/>
 				</div>
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("audio.section2.heading")}</h2>
-				{(t.raw("audio.section2.paragraphs") as string[]).map((p, i) => (
+				<h2 className="section__title">{t("section2.heading")}</h2>
+				{(t.raw("section2.paragraphs") as string[]).map((p, i) => (
 					<p key={i}>{p}</p>
 				))}
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("audio.section3.heading")}</h2>
-				{(t.raw("audio.section3.paragraphs") as string[]).map((p, i) => (
+				<h2 className="section__title">{t("section3.heading")}</h2>
+				{(t.raw("section3.paragraphs") as string[]).map((p, i) => (
 					<p key={i}>{p}</p>
 				))}
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("audio.section4.heading")}</h2>
+				<h2 className="section__title">{t("section4.heading")}</h2>
 				<div className="technology-section-container">
 					<img
 						style={{
 							borderRadius: 10,
 						}}
 						src="/audio/02.png"
-						alt={t("audio.section4.imgAlt")}
+						alt={t("section4.imgAlt")}
 					/>
 					<div>
-						{(t.raw("audio.section4.paragraphs") as string[]).map((p, i) => (
+						{(t.raw("section4.paragraphs") as string[]).map((p, i) => (
 							<p key={i}>{p}</p>
 						))}
 					</div>
 				</div>
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("audio.section5.heading")}</h2>
-				{(t.raw("audio.section5.paragraphs") as string[]).map((p, i) => (
+				<h2 className="section__title">{t("section5.heading")}</h2>
+				{(t.raw("section5.paragraphs") as string[]).map((p, i) => (
 					<p key={i}>{p}</p>
 				))}
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("audio.section6.heading")}</h2>
-				<p>{t("audio.section6.intro")}</p>
-				{(
-					t.raw("audio.section6.items") as { name: string; text: string }[]
-				).map((item) => (
-					<div key={item.name}>
-						<h3>{item.name}</h3>
-						<p>{item.text}</p>
-					</div>
-				))}
+				<h2 className="section__title">{t("section6.heading")}</h2>
+				<p>{t("section6.intro")}</p>
+				{(t.raw("section6.items") as { name: string; text: string }[]).map(
+					(item) => (
+						<div key={item.name}>
+							<h3>{item.name}</h3>
+							<p>{item.text}</p>
+						</div>
+					),
+				)}
 			</section>
 			<section className="technology-section">
-				<h2 className="section__title">{t("audio.section7.heading")}</h2>
+				<h2 className="section__title">{t("section7.heading")}</h2>
 				<div className="audio-flex-process">
 					<div>
-						<h3>{t("audio.section7.item1.title")}</h3>
-						<p>{t("audio.section7.item1.description")}</p>
+						<h3>{t("section7.item1.title")}</h3>
+						<p>{t("section7.item1.description")}</p>
 					</div>
 					<div>
-						<h3>{t("audio.section7.item2.title")}</h3>
-						<p>{t("audio.section7.item2.description")}</p>
+						<h3>{t("section7.item2.title")}</h3>
+						<p>{t("section7.item2.description")}</p>
 					</div>
 					<div>
-						<h3>{t("audio.section7.item3.title")}</h3>
-						<p>{t("audio.section7.item3.description")}</p>
+						<h3>{t("section7.item3.title")}</h3>
+						<p>{t("section7.item3.description")}</p>
 					</div>
 					<div>
-						<h3>{t("audio.section7.item4.title")}</h3>
-						<p>{t("audio.section7.item4.description")}</p>
+						<h3>{t("section7.item4.title")}</h3>
+						<p>{t("section7.item4.description")}</p>
 					</div>
 					<div>
-						<h3>{t("audio.section7.item5.title")}</h3>
-						<p>{t("audio.section7.item5.description")}</p>
+						<h3>{t("section7.item5.title")}</h3>
+						<p>{t("section7.item5.description")}</p>
 					</div>
 					<div>
-						<h3>{t("audio.section7.item6.title")}</h3>
-						<p>{t("audio.section7.item6.description")}</p>
+						<h3>{t("section7.item6.title")}</h3>
+						<p>{t("section7.item6.description")}</p>
 					</div>
 				</div>
 			</section>

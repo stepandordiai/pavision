@@ -11,11 +11,13 @@
 		"loxone": "Chytrá domácnost Loxone",
 		"bookAConsultation": "Nezávazná konzultace",
 		"lighting": "Osvětlení",
-		"climate": "Klima"
+		"climate": "Klima",
+		"cinemaAndVideo": "Video a domácí kino"
 	},
 
 	"contactUs": "Kontaktujte nás",
 	"navigation": "Navigace",
+	"solutions": "Řešení",
 
 	"hero": {
 		"title": "Chytrá domácnost a AV systémy na klíč",
@@ -932,7 +934,7 @@
 		]
 	},
 
-	"video": {
+	"cinemaAndVideo": {
 		"meta": {
 			"title": "Domácí kino a multiroom video | Crestron",
 			"description": "Návrh a instalace domácího kina, projekce a chytrých televizí s rozvodem videa do více místností. Jedno ovládání pro celý dům, Crestron."
@@ -1727,7 +1729,6 @@
 
 	"footer": {
 		"allRightsReserved": "Všechna práva vyhrazena.",
-		"solutions": "Řešení",
 		"followUs": "Sledujte nás",
 		"privacyPolicy": "Ochrana osobních údajů"
 	}
