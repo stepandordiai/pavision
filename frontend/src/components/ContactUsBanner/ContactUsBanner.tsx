@@ -4,6 +4,7 @@ import { supabase } from "@/lib/supabase";
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import "./styles.scss";
+import { Link } from "@/i18n/navigation";
 
 const INIT_FORM = {
 	name: "",
@@ -81,9 +82,7 @@ export default function ContactUsBanner() {
 					<div
 						className={`input-container ${form.name !== "" ? "input-container--active" : ""}`}
 					>
-						<label htmlFor="name">
-							{t("contacts.name")} ({t("contacts.required")})
-						</label>
+						<label htmlFor="name">{t("contacts.name")}</label>
 						<input
 							onChange={(e) => handleForm(e.target.name, e.target.value)}
 							value={form.name}
@@ -98,9 +97,7 @@ export default function ContactUsBanner() {
 					<div
 						className={`input-container ${form.tel !== "" ? "input-container--active" : ""}`}
 					>
-						<label htmlFor="tel">
-							{t("contacts.tel")} ({t("contacts.required")})
-						</label>
+						<label htmlFor="tel">{t("contacts.tel")}</label>
 						<input
 							onChange={(e) => handleForm(e.target.name, e.target.value)}
 							value={form.tel}
@@ -116,15 +113,19 @@ export default function ContactUsBanner() {
 						style={{ height: "100%" }}
 						className={`input-container ${form.message !== "" ? "input-container--active" : ""}`}
 					>
-						<label htmlFor="message">{t("contacts.message")}</label>
+						<label htmlFor="message">
+							{t("contacts.message")} ({t("contacts.optional")})
+						</label>
 						<textarea
 							onChange={(e) => handleForm(e.target.name, e.target.value)}
 							value={form.message}
 							name="message"
 							className="textarea"
 							id="message"
-							disabled={success}
+							rows={5}
+							maxLength={600}
 						></textarea>
+						<span className="input-indicator">{form.message.length} / 600</span>
 					</div>
 					<button className="form__btn" type="submit" disabled={success}>
 						{loading
@@ -133,6 +134,14 @@ export default function ContactUsBanner() {
 								? t("contacts.success")
 								: t("contacts.submit")}
 					</button>
+					<p>
+						By submitting this form, you agree to the processing of the personal
+						data you provide in accordance with our{" "}
+						<Link className="link" href="/privacy-policy">
+							Privacy Policy
+						</Link>
+						.
+					</p>
 				</form>
 			</div>
 		</section>

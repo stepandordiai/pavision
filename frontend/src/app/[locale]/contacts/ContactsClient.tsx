@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { supabase } from "@/lib/supabase";
 import { useState } from "react";
+import { Link } from "@/i18n/navigation";
 
 const INIT_FORM = {
 	name: "",
@@ -64,9 +65,7 @@ export default function ContactsClient() {
 			<div
 				className={`input-container ${form.name !== "" ? "input-container--active" : ""}`}
 			>
-				<label htmlFor="name">
-					{t("name")} ({t("required")})
-				</label>
+				<label htmlFor="name">{t("name")}</label>
 				<input
 					onChange={(e) => handleForm(e.target.name, e.target.value)}
 					value={form.name}
@@ -81,9 +80,7 @@ export default function ContactsClient() {
 			<div
 				className={`input-container ${form.tel !== "" ? "input-container--active" : ""}`}
 			>
-				<label htmlFor="tel">
-					{t("tel")} ({t("required")})
-				</label>
+				<label htmlFor="tel">{t("tel")}</label>
 				<input
 					onChange={(e) => handleForm(e.target.name, e.target.value)}
 					value={form.tel}
@@ -98,7 +95,7 @@ export default function ContactsClient() {
 			<div
 				className={`input-container ${form.email !== "" ? "input-container--active" : ""}`}
 			>
-				<label htmlFor="email">Email ({t("required")})</label>
+				<label htmlFor="email">Email ({t("optional")})</label>
 				<input
 					onChange={(e) => handleForm(e.target.name, e.target.value)}
 					value={form.email}
@@ -107,7 +104,6 @@ export default function ContactsClient() {
 					id="email"
 					autoComplete="email"
 					disabled={success}
-					required
 				/>
 			</div>
 			<div
@@ -115,7 +111,7 @@ export default function ContactsClient() {
 				className={`input-container ${form.message !== "" ? "input-container--active" : ""}`}
 			>
 				<label htmlFor="message">
-					{t("message")} ({t("required")})
+					{t("message")} ({t("optional")})
 				</label>
 				<textarea
 					onChange={(e) => handleForm(e.target.name, e.target.value)}
@@ -124,12 +120,22 @@ export default function ContactsClient() {
 					className="textarea"
 					id="message"
 					disabled={success}
-					required
+					rows={10}
+					maxLength={600}
 				></textarea>
+				<span className="input-indicator">{form.message.length} / 600</span>
 			</div>
 			<button className="form__btn" type="submit" disabled={success}>
 				{loading ? t("loading") : success ? t("success") : t("submit")}
 			</button>
+			<p>
+				By submitting this form, you agree to the processing of the personal
+				data you provide in accordance with our{" "}
+				<Link className="link" href="/privacy-policy">
+					Privacy Policy
+				</Link>
+				.
+			</p>
 		</form>
 	);
 }

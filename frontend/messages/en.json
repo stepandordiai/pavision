@@ -1700,7 +1700,7 @@
 		"submit": "Submit",
 		"loading": "Sending...",
 		"success": "Successfully sent!",
-		"required": "required"
+		"optional": "optional"
 	},
 
 	"contactUsBanner": {

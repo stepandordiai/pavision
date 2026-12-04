@@ -1705,7 +1705,7 @@
 		"submit": "Absenden",
 		"loading": "Wird gesendet...",
 		"success": "Erfolgreich gesendet!",
-		"required": "Pflichtfeld"
+		"optional": "optional"
 	},
 
 	"contactUsBanner": {

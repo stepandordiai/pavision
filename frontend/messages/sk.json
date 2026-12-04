@@ -1703,7 +1703,7 @@
 		"submit": "Odoslať",
 		"loading": "Odosiela sa...",
 		"success": "Úspešne odoslané!",
-		"required": "povinné"
+		"optional": "nepovinné"
 	},
 
 	"contactUsBanner": {
