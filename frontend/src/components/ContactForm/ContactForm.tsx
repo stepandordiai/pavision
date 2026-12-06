@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { supabase } from "@/lib/supabase";
 import { useState } from "react";
 import { Link } from "@/i18n/navigation";
+import "./styles.scss";
 
 const INIT_FORM = {
 	name: "",
@@ -12,7 +13,7 @@ const INIT_FORM = {
 	message: "",
 };
 
-export default function ContactsClient() {
+export default function ContactForm() {
 	const t = useTranslations("contacts");
 
 	const [formError, setFormError] = useState<string | null>(null);

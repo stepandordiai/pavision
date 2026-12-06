@@ -3,11 +3,11 @@ import EnvelopeIcon from "@/components/icons/EnvelopeIcon";
 import TelIcon from "@/components/icons/TelIcon";
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
-import ContactsClient from "./ContactsClient";
 import Breadcrumbs from "@/components/common/Breadcrumbs/Breadcrumbs";
 import PersonFillIcon from "@/components/icons/PersonFillIcon";
 import socials from "@/data/socials.json";
 import { Fragment } from "react";
+import ContactForm from "@/components/ContactForm/ContactForm";
 import "./Contacts.scss";
 
 const PAGE = "contacts";
@@ -231,7 +231,7 @@ export default async function Contacts({
 					</div>
 				</div>
 				<div className="contacts-form">
-					<ContactsClient />
+					<ContactForm />
 				</div>
 			</div>
 		</main>

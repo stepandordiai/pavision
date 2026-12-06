@@ -374,7 +374,7 @@ const Header = () => {
 										}
 										className={`menu-nav__link-btn  ${menuOpen ? "menu-nav__link-btn--visible" : ""} ${menuSolutionsExpanded ? "menu-nav__link-btn--active" : ""}`}
 									>
-										Solutions
+										{t("solutions")}
 									</button>
 								</div>
 								<div
