@@ -35,13 +35,13 @@ export const metadata: Metadata = {
 	},
 };
 
-// TODO: LEARN THIS
+// TODO: learn this (cs, en, de, etc...)
 export function generateStaticParams() {
 	return routing.locales.map((locale) => ({ locale }));
 }
 
-// TODO: LEARN THIS
-export const dynamicParams = false;
+// TODO: learn this
+// export const dynamicParams = false;
 
 // TODO: learn this
 export function generateJsonLd(locale: string) {

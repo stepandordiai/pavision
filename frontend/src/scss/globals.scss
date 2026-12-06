@@ -157,6 +157,26 @@ main {
 	}
 }
 
+.not-found {
+	min-height: 100dvh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+
+	h1,
+	p {
+		font-size: clamp(2rem, 6vw, 5rem);
+	}
+}
+
+.loading {
+	min-height: 100dvh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
 @media screen and (width < 1000px) {
 	.technology-section-container {
 		grid-template-columns: repeat(1, 1fr);

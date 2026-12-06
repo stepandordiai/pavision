@@ -1731,5 +1731,10 @@
 		"allRightsReserved": "Wszelkie prawa zastrzeżone.",
 		"followUs": "Obserwuj nas",
 		"privacyPolicy": "Polityka prywatności"
+	},
+
+	"notFound": {
+		"heading": "Nie znaleziono strony",
+		"backHome": "Wróć na stronę główną"
 	}
 }

@@ -1731,5 +1731,10 @@
 		"allRightsReserved": "Všechna práva vyhrazena.",
 		"followUs": "Sledujte nás",
 		"privacyPolicy": "Ochrana osobních údajů"
+	},
+
+	"notFound": {
+		"heading": "Stránka nenalezena",
+		"backHome": "Zpět na úvod"
 	}
 }

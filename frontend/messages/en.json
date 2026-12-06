@@ -1726,5 +1726,10 @@
 		"allRightsReserved": "All rights reserved.",
 		"followUs": "Follow us",
 		"privacyPolicy": "Privacy Policy"
+	},
+
+	"notFound": {
+		"heading": "Page not found",
+		"backHome": "Return to home"
 	}
 }
