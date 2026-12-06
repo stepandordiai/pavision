@@ -1638,15 +1638,6 @@
 
 	"ourSolutions": {
 		"title": "Nasze inteligentne rozwiązania",
-		"showroom": {
-			"badge": "Showroom",
-			"title": "Showroom inteligentnego domu",
-			"description": [
-				"Rozważamy kilka kierunków: showroom marki we współpracy z producentami takimi jak Samsung, profesjonalne studio nagrań oraz wielofunkcyjną wspólną przestrzeń łączącą inteligentny dom i integrację komercyjną. Wybieramy koncepcję, która da najwięcej naszym klientom w całej UE.",
-				"Zanim otworzymy showroom, nasi specjaliści zaprojektują rozwiązanie dokładnie pod Twój dom lub projekt. Podczas niezobowiązującej konsultacji przeprowadzimy Cię przez integrację systemów, budżet i instalację, jasno i bez presji.",
-				"Chcesz zobaczyć go jako jeden z pierwszych? Skontaktuj się z nami, a poinformujemy Cię o otwarciu showroomu i nowościach w inteligentnym mieszkaniu w całej Europie."
-			]
-		},
 		"office": {
 			"badge": "Biuro",
 			"title": "Inteligentne biuro i przestrzeń pracy",
@@ -1655,7 +1646,8 @@
 				"Zespół rezerwuje salę jednym dotknięciem, a przestrzeń przygotowuje się sama: na ekranie uruchamia się Zoom lub Microsoft Teams, opuszcza się ekran projekcyjny albo włącza monitor, aktywują się mikrofony i głośniki, oświetlenie DALI ustawia odpowiednią scenę, a żaluzje się obracają, żeby słońce nie raziło w kamerę. Panel przy drzwiach od razu pokazuje, czy sala jest wolna czy zajęta, więc spotkania nigdy się nie nakładają.",
 				"Prowadź płynne wideokonferencje dzięki automatycznemu kadrowaniu kamery i skalibrowanemu dźwiękowi w sali, bez majstrowania przy sprzęcie przed każdym połączeniem. Adresowalne oświetlenie DALI daje regulowaną biel i sceny zgodne z rytmem dnia dla każdej oprawy, ustawienia do prezentacji i skupienia oraz ściemnianie pojedynczych opraw, które obniża zużycie energii. Razem z efektywnym sterowaniem klimatem koszty eksploatacji spadają, a komfort pozostaje wysoki, a wszystko monitorujesz i obsługujesz z jednego miejsca.",
 				"Projektujemy i dostarczamy rezerwację sal, wideokonferencje, profesjonalne audio i oświetlenie DALI dla biur i przestrzeni firmowych w całej UE. Niezawodnie, elegancko i z dbałością o szczegóły."
-			]
+			],
+			"imgAlt": "Inteligentne biuro z salą konferencyjną, wideokonferencją i oświetleniem DALI"
 		},
 		"familyHome": {
 			"badge": "Dom rodzinny",
@@ -1669,7 +1661,8 @@
 				"Kamery, alarm, bramę wjazdową i inteligentne zamki masz pod kontrolą prosto z telefonu. W każdej chwili sprawdzisz, co dzieje się wokół domu, kto stoi przy drzwiach albo czy wszystko jest dobrze zabezpieczone. Czy jesteś w pracy, na urlopie czy na drugim końcu świata, zawsze wiesz, co dzieje się w domu.",
 				"Rozwiązanie zaprojektowane właśnie dla Ciebie.",
 				"Projektujemy, instalujemy i programujemy systemy inteligentnego domu dla domów jednorodzinnych i luksusowych willi w całej Europie. Od prostej automatyki po kompletne rozwiązania Crestron, które łączą wszystkie technologie w domu, każdy projekt dopasowujemy do Twoich wymagań, charakteru nieruchomości i budżetu."
-			]
+			],
+			"imgAlt": "Inteligentny dom jednorodzinny z automatycznym oświetleniem, roletami i sterowaniem z telefonu"
 		},
 		"business": {
 			"badge": "Firmy",
@@ -1679,7 +1672,8 @@
 				"Niezawodna sieć to fundament każdej działalności. Projektujemy i budujemy infrastrukturę sieciową z bezpieczeństwem w centrum, z segmentacją sieci, firewallem, monitoringiem i kopiami zapasowymi, i łączymy ją z kamerami, systemami dostępu i alarmami w jednym przejrzystym interfejsie.",
 				"Obniż zużycie prądu dzięki inteligentnemu zarządzaniu energią: automatycznemu wyłączaniu urządzeń oraz sterowaniu oświetleniem i klimatem według obecności i harmonogramu. Koszty widzisz w czasie rzeczywistym, a system rośnie razem z Twoją firmą.",
 				"Projektujemy i integrujemy sieci, systemy bezpieczeństwa i rozwiązania oszczędzające energię dla firm w całej UE, z naciskiem na niezawodność, bezpieczeństwo i profesjonalny wygląd."
-			]
+			],
+			"imgAlt": "Infrastruktura sieciowa, monitoring i kontrola dostępu dla firm i przestrzeni komercyjnych"
 		}
 	},
 

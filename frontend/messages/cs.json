@@ -1636,15 +1636,6 @@
 
 	"ourSolutions": {
 		"title": "Naše inteligentní řešení",
-		"showroom": {
-			"badge": "Showroom",
-			"title": "Showroom chytré domácnosti",
-			"description": [
-				"Zvažujeme hned několik směrů – značkový showroom ve spolupráci s výrobci jako Samsung, profesionální nahrávací audio studio i sdílený multifunkční prostor, kde se potkají chytré technologie pro domácnost i komerční interiéry. Vybíráme variantu, která našim klientům v České republice přinese nejvíc.",
-				"Než showroom otevřeme, navrhneme vám řešení na míru přímo pro váš dům nebo byt. Při nezávazné konzultaci probereme integraci systémů, rozpočet i realizaci – srozumitelně a bez tlaku na rychlé rozhodnutí.",
-				"Chcete být u toho jako první? Ozvěte se nám a my vás budeme informovat o spuštění showroomu i o aktuálních možnostech inteligentního bydlení v České republice."
-			]
-		},
 		"office": {
 			"badge": "Kancelář",
 			"title": "Chytrá kancelář a pracovní prostředí",
@@ -1653,7 +1644,8 @@
 				"Váš tým si rezervuje místnost jedním klepnutím a prostor se připraví sám – na obrazovce se spustí Zoom nebo Microsoft Teams, sjede projekce nebo plátno, aktivují se mikrofony a reproduktory a osvětlení řízené protokolem DALI nastaví správnou scénu, zatímco žaluzie potlačí odlesky v kameře. Panel u dveří na první pohled ukáže, zda je místnost volná, nebo obsazená, takže se schůzky nikdy nepřekrývají.",
 				"Veďte plynulé videokonference s automatickým snímáním kamery a vyladěným zvukem místnosti – bez zdlouhavého nastavování techniky před každým hovorem. Adresovatelné osvětlení DALI nabízí laditelnou bílou a scény pro zdravé osvětlení (human-centric) pro každé svítidlo, přednastavené režimy pro prezentace i soustředěnou práci a stmívání jednotlivých svítidel, které šetří energii. Ve spojení s úsporným řízením klimatu klesají provozní náklady a komfort zůstává vysoký – vše sledujete a ovládáte z jednoho místa.",
 				"Navrhujeme a dodáváme řešení pro rezervaci zasedacích místností, videokonference, profesionální ozvučení a osvětlení DALI pro kanceláře a firemní prostory po celé EU. Spolehlivě, elegantně a s důrazem na detail."
-			]
+			],
+			"imgAlt": "Chytrá kancelář se zasedací místností, videokonferencí a DALI osvětlením"
 		},
 		"familyHome": {
 			"badge": "Rodinný dům",
@@ -1667,7 +1659,8 @@
 				"Kamerový systém, zabezpečení, vstupní bránu i chytré zámky můžete mít pod kontrolou přímo ze svého telefonu. Kdykoli se podíváte, co se děje kolem domu, kdo stojí u dveří nebo zda je vše řádně zabezpečeno. Ať už jste v práci, na dovolené nebo na druhém konci světa, o svém domově máte vždy přehled.",
 				"Řešení navržené přímo pro vás.",
 				"Navrhujeme, instalujeme a programujeme systémy chytré domácnosti pro rodinné domy i luxusní vily po celé Evropě. Od jednodušších automatizací až po komplexní řešení Crestron, která propojují veškeré technologie v domě. Každý projekt připravujeme individuálně s ohledem na vaše požadavky, charakter nemovitosti i rozpočet."
-			]
+			],
+			"imgAlt": "Chytrý rodinný dům s automatizovaným osvětlením, stíněním a ovládáním z telefonu"
 		},
 		"business": {
 			"badge": "Firma",
@@ -1677,7 +1670,8 @@
 				"Spolehlivá síť je základ každého provozu. Navrhneme a postavíme síťovou infrastrukturu s důrazem na bezpečnost – segmentaci sítě, firewall, monitoring i zálohování – a propojíme ji s kamerami, přístupovými systémy a alarmem do jednoho přehledného rozhraní.",
 				"Snižte spotřebu elektřiny díky chytrému řízení energií – automatické vypínání spotřebičů, regulaci osvětlení i klimatizace podle obsazenosti a harmonogramu. Získáte přehled o nákladech v reálném čase a systém roste spolu s vaší firmou.",
 				"Navrhujeme a integrujeme sítě, zabezpečení a úsporná energetická řešení pro firmy po celé České republice – s důrazem na spolehlivost, bezpečnost a reprezentativní vzhled."
-			]
+			],
+			"imgAlt": "Síťová infrastruktura, kamery a kontrola přístupu pro firmy a komerční prostory"
 		}
 	},
 

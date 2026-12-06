@@ -1636,15 +1636,6 @@
 
 	"ourSolutions": {
 		"title": "Naše inteligentné riešenia",
-		"showroom": {
-			"badge": "Showroom",
-			"title": "Showroom inteligentnej domácnosti",
-			"description": [
-				"Zvažujeme niekoľko smerov: značkový showroom v spolupráci s výrobcami, ako je Samsung, profesionálne nahrávacie štúdio a multifunkčný zdieľaný priestor, ktorý spája inteligentnú domácnosť a komerčnú integráciu. Vyberáme koncept, ktorý prinesie najväčšiu hodnotu našim klientom v celej EÚ.",
-				"Kým showroom otvoríme, naši špecialisti navrhnú riešenie presne pre váš dom alebo projekt. Na nezáväznej konzultácii vás prevedieme integráciou systémov, rozpočtom aj inštaláciou, zrozumiteľne a bez nátlaku.",
-				"Chcete ho vidieť medzi prvými? Ozvite sa nám a budeme vás informovať o otvorení showroomu a o novinkách v oblasti inteligentného bývania v celej Európe."
-			]
-		},
 		"office": {
 			"badge": "Kancelária",
 			"title": "Inteligentná kancelária a pracovný priestor",
@@ -1653,7 +1644,8 @@
 				"Tím si jedným ťuknutím zarezervuje zasadačku a priestor sa pripraví sám: na obrazovke sa spustí Zoom alebo Microsoft Teams, zíde projekčné plátno alebo sa zapne obrazovka, aktivujú sa mikrofóny a reproduktory, DALI osvetlenie nastaví správnu scénu a žalúzie sa natočia, aby na kamere neoslňovalo slnko. Panel pri dverách na prvý pohľad ukáže, či je miestnosť voľná alebo obsadená, takže sa stretnutia nikdy neprekrývajú.",
 				"Videokonferencie prebiehajú hladko vďaka automatickému zaostrovaniu kamery a nakalibrovanému zvuku v miestnosti, bez ladenia techniky pred každým hovorom. Adresovateľné DALI osvetlenie ponúka laditeľnú bielu a scény podľa ľudského rytmu pre každé svietidlo, predvoľby na prezentácie a sústredenú prácu a stmievanie jednotlivých svietidiel, ktoré znižuje spotrebu. Spolu s efektívnym riadením klímy klesajú prevádzkové náklady a komfort zostáva vysoký, všetko monitorované a ovládané z jedného miesta.",
 				"Navrhujeme a dodávame rezerváciu zasadačiek, videokonferencie, profesionálne audio a DALI osvetlenie pre kancelárie a firemné priestory v celej EÚ. Spoľahlivo, elegantne a s dôrazom na detail."
-			]
+			],
+			"imgAlt": "Inteligentná kancelária so zasadačkou, videokonferenciou a DALI osvetlením"
 		},
 		"familyHome": {
 			"badge": "Rodinný dom",
@@ -1667,7 +1659,8 @@
 				"Kamery, alarm, vjazdovú bránu aj inteligentné zámky máte pod kontrolou priamo z telefónu. Kedykoľvek si overíte, čo sa deje okolo domu, kto je pri dverách alebo či je všetko riadne zabezpečené. Či ste v práci, na dovolenke alebo na druhom konci sveta, vždy viete, čo sa doma deje.",
 				"Riešenie navrhnuté práve pre vás.",
 				"Navrhujeme, inštalujeme a programujeme inteligentné domácnosti pre rodinné domy a luxusné vily v celej Európe. Od jednoduchej automatizácie až po kompletné riešenia Crestron, ktoré prepoja všetky technológie v dome, je každý projekt prispôsobený vašim požiadavkám, charakteru nehnuteľnosti a rozpočtu."
-			]
+			],
+			"imgAlt": "Inteligentný rodinný dom s automatizovaným osvetlením, tienením a ovládaním z telefónu"
 		},
 		"business": {
 			"badge": "Firmy",
@@ -1677,7 +1670,8 @@
 				"Spoľahlivá sieť je základom každej prevádzky. Navrhujeme a staviame sieťovú infraštruktúru s dôrazom na bezpečnosť, so segmentáciou siete, firewallom, monitoringom a zálohovaním, a prepájame ju s kamerami, prístupovými systémami a alarmami v jednom prehľadnom rozhraní.",
 				"Znížte spotrebu elektriny vďaka inteligentnému riadeniu energie: automatické vypínanie zariadení a riadenie osvetlenia a klímy podľa obsadenosti a rozvrhu. Náklady vidíte v reálnom čase a systém rastie spolu s vaším podnikaním.",
 				"Navrhujeme a integrujeme siete, zabezpečenie a úsporné riešenia pre firmy v celej EÚ, s dôrazom na spoľahlivosť, bezpečnosť a profesionálny vzhľad."
-			]
+			],
+			"imgAlt": "Sieťová infraštruktúra, kamery a kontrola prístupu pre firmy a komerčné priestory"
 		}
 	},
 

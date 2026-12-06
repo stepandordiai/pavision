@@ -1638,15 +1638,6 @@
 
 	"ourSolutions": {
 		"title": "Unsere intelligenten Lösungen",
-		"showroom": {
-			"badge": "Showroom",
-			"title": "Smart-Home-Showroom",
-			"description": [
-				"Wir prüfen derzeit mehrere Richtungen: einen Markenshowroom in Partnerschaft mit Herstellern wie Samsung, ein professionelles Tonstudio und einen multifunktionalen Raum, der Smart Home und gewerbliche Integration verbindet. Wir wählen das Konzept, das unseren Kunden in der EU den größten Mehrwert bietet.",
-				"Bis zur Eröffnung des Showrooms planen unsere Spezialisten eine Lösung, die genau auf Ihr Haus oder Projekt zugeschnitten ist. In einer unverbindlichen Beratung erklären wir Ihnen Systemintegration, Budget und Installation, verständlich und ohne Druck.",
-				"Möchten Sie den Showroom als Erste sehen? Melden Sie sich bei uns, und wir halten Sie über die Eröffnung und die Neuheiten im Bereich intelligentes Wohnen auf dem Laufenden."
-			]
-		},
 		"office": {
 			"badge": "Büro",
 			"title": "Smart Office & Arbeitsplatz",
@@ -1655,7 +1646,8 @@
 				"Ihr Team bucht einen Besprechungsraum mit einem Fingertipp, und der Raum bereitet sich selbst vor: Zoom oder Microsoft Teams startet auf dem Raumdisplay, Leinwand oder Bildschirm fahren herunter, Mikrofone und Lautsprecher schalten sich ein, die DALI-Beleuchtung wählt die passende Szene, und die Jalousien verhindern Blendung im Kamerabild. Ein Panel an der Tür zeigt auf einen Blick, ob der Raum frei oder belegt ist, sodass sich Besprechungen nie überschneiden.",
 				"Führen Sie Videokonferenzen ohne Aufwand, mit automatischer Kameraausrichtung und eingemessenem Raumklang, ohne vor jedem Call an der Technik herumzuprobieren. Adressierbare DALI-Beleuchtung bietet Tunable White und Human Centric Lighting pro Leuchte, Szenen für Präsentation und konzentriertes Arbeiten sowie Dimmen jeder einzelnen Leuchte, das den Energieverbrauch senkt. Zusammen mit effizienter Klimasteuerung sinken die Betriebskosten bei hohem Komfort, und alles wird von einer Stelle aus überwacht und gesteuert.",
 				"Wir planen und realisieren Raumbuchung, Videokonferenzen, professionelles Audio und DALI-Beleuchtung für Büros und Unternehmen in der gesamten EU. Zuverlässig, elegant und mit Liebe zum Detail."
-			]
+			],
+			"imgAlt": "Smartes Büro mit Besprechungsraum, Videokonferenz und DALI-Beleuchtung"
 		},
 		"familyHome": {
 			"badge": "Einfamilienhaus",
@@ -1669,7 +1661,8 @@
 				"Kameras, Alarmanlage, Einfahrtstor und smarte Türschlösser haben Sie direkt auf Ihrem Smartphone im Blick. Sehen Sie jederzeit nach, was rund ums Haus passiert, wer vor der Tür steht oder ob alles gesichert ist. Ob im Büro, im Urlaub oder am anderen Ende der Welt: Sie wissen immer, was zu Hause los ist.",
 				"Eine Lösung, die für Sie geplant wird.",
 				"Wir planen, installieren und programmieren Smart-Home-Systeme für Einfamilienhäuser und Luxusvillen in ganz Europa. Von einfacher Automation bis zu kompletten Crestron-Lösungen, die alle Technik im Haus verbinden, ist jedes Projekt auf Ihre Anforderungen, den Charakter Ihrer Immobilie und Ihr Budget abgestimmt."
-			]
+			],
+			"imgAlt": "Chytrý rodinný dům s automatizovaným osvětlením, stíněním a ovládáním z telefonu"
 		},
 		"business": {
 			"badge": "Gewerbe",
@@ -1679,7 +1672,8 @@
 				"Ein verlässliches Netzwerk ist die Grundlage jedes Betriebs. Wir planen und bauen Netzwerkinfrastruktur mit Sicherheit im Kern, mit Netzwerksegmentierung, Firewall, Monitoring und Backup, und verbinden sie mit Kameras, Zutrittssystemen und Alarmanlagen in einer übersichtlichen Oberfläche.",
 				"Senken Sie den Stromverbrauch mit intelligentem Energiemanagement: automatische Abschaltung von Geräten sowie Licht- und Klimasteuerung nach Belegung und Zeitplan. Sie sehen die Kosten in Echtzeit, und das System wächst mit Ihrem Unternehmen.",
 				"Wir planen und integrieren Netzwerke, Sicherheitstechnik und Energiesparlösungen für Unternehmen in der gesamten EU, mit Fokus auf Zuverlässigkeit, Sicherheit und einen professionellen Auftritt."
-			]
+			],
+			"imgAlt": "Netzwerkinfrastruktur, Videoüberwachung und Zutrittskontrolle für Unternehmen und Gewerbeflächen"
 		}
 	},
 
