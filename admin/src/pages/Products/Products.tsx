@@ -11,8 +11,11 @@ import "./styles.scss";
 
 const EMPTY_FORM: ProductSave = {
 	slug: "",
+	meta_title: "",
+	meta_description: "",
 	is_active: true,
 	img: null,
+	image_alt: "",
 	current_img: null,
 	name: "",
 	category: "",
@@ -269,18 +272,62 @@ export default function Products({
 						/>
 					</div>
 					<div>
-						<label htmlFor="productName">Slug *</label>
+						<label htmlFor="imageAlt">Image alt *</label>
 						<input
-							id="productName"
+							id="imageAlt"
+							className="input"
+							onChange={(e) => handleFormData(e.target.name, e.target.value)}
+							value={formData.image_alt}
+							name="image_alt"
+							type="text"
+							required
+						/>
+					</div>
+					<div>
+						<label htmlFor="metaTitle">Meta title *</label>
+						<input
+							id="metaTitle"
+							className="input"
+							type="text"
+							name="meta_title"
+							onChange={(e) => handleFormData(e.target.name, e.target.value)}
+							value={formData.meta_title}
+							required
+						/>
+						<span style={{ fontSize: "12px" }}>
+							Text length: {formData.meta_title?.length ?? 0} (Recommended 60)
+						</span>
+					</div>
+					<div>
+						<label htmlFor="metaDescription">Meta description *</label>
+						<input
+							id="metaDescription"
+							className="input"
+							type="text"
+							name="meta_description"
+							onChange={(e) => handleFormData(e.target.name, e.target.value)}
+							value={formData.meta_description}
+							required
+						/>
+						<span style={{ fontSize: "12px" }}>
+							Text length: {formData.meta_description?.length ?? 0} (Recommended
+							160)
+						</span>
+					</div>
+					<div>
+						<label htmlFor="slug">Slug *</label>
+						<input
+							id="slug"
 							className="input"
 							onChange={(e) => handleFormData(e.target.name, e.target.value)}
 							value={formData.slug}
 							name="slug"
 							type="text"
+							required
 						/>
 					</div>
 					<div>
-						<label htmlFor="productName">Product name</label>
+						<label htmlFor="productName">Product name *</label>
 						<input
 							id="productName"
 							className="input"
@@ -289,10 +336,11 @@ export default function Products({
 							name="name"
 							type="text"
 							placeholder="Enter product name"
+							required
 						/>
 					</div>
 					<div>
-						<label htmlFor="category">Category</label>
+						<label htmlFor="category">Category *</label>
 						<input
 							id="category"
 							className="input"
@@ -301,21 +349,11 @@ export default function Products({
 							name="category"
 							type="text"
 							placeholder="Enter product technology"
+							required
 						/>
 					</div>
-					{/* <div>
-						<label htmlFor="">Technology</label>
-						<input
-							className="input"
-							onChange={(e) => handleFormData(e.target.name, e.target.value)}
-							value={formData.technology}
-							name="technology"
-							type="text"
-							placeholder="Enter product technology"
-						/>
-					</div> */}
 					<div>
-						<label htmlFor="brand">Brand</label>
+						<label htmlFor="brand">Brand *</label>
 						<input
 							id="brand"
 							className="input"
@@ -324,6 +362,7 @@ export default function Products({
 							name="brand"
 							type="text"
 							placeholder="Enter product brand"
+							required
 						/>
 					</div>
 					<div>

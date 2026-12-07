@@ -46,13 +46,9 @@ export async function generateMetadata({
 		routing.locales.map((l) => [l, `/${l}/${PAGE}/${slug}`]),
 	);
 
-	const description = product.description
-		? product.description.replace(/\s+/g, " ").slice(0, 155)
-		: undefined;
-
 	return {
-		title: product.name,
-		description,
+		title: product.meta_title,
+		description: product.meta_description,
 		alternates: {
 			canonical: `/${locale}/${PAGE}/${slug}`,
 			languages: {

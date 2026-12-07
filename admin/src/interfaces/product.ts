@@ -1,7 +1,10 @@
 export interface Product {
 	id: string;
 	slug: string;
+	meta_title: string;
+	meta_description: string;
 	img: string | null;
+	image_alt: string;
 	name: string;
 	is_active: boolean;
 	created_at: string;
