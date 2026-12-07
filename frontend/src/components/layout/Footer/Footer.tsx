@@ -1,7 +1,7 @@
 "use client";
 
 import { usePathname } from "@/i18n/navigation";
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
 import technologies from "@/data/technologies.json";
 import navLinks from "@/data/nav-links.json";
 import { TransitionLink } from "@/components/TransitionLink";
@@ -10,9 +10,41 @@ import socials from "@/data/socials.json";
 import Lng from "@/components/common/Lng/Lng";
 import "./Footer.scss";
 
+const workingHours = [
+	{
+		hours: "8:00 - 17:00",
+	},
+	{
+		hours: "8:00 - 17:00",
+	},
+	{
+		hours: "8:00 - 17:00",
+	},
+	{
+		hours: "8:00 - 17:00",
+	},
+	{
+		hours: "8:00 - 17:00",
+	},
+	{
+		hours: "9:00 - 15:00",
+	},
+	{
+		hours: null,
+	},
+];
+
+const MONDAY_DATE = new Date(2024, 0, 1);
+
+const getWeekday = (index: number, locale: string) => {
+	const date = new Date(MONDAY_DATE);
+	date.setDate(MONDAY_DATE.getDate() + index);
+	return new Intl.DateTimeFormat(locale, { weekday: "long" }).format(date);
+};
+
 const Footer = () => {
 	const t = useTranslations();
-
+	const locale = useLocale();
 	const pathname = usePathname();
 
 	return (
@@ -124,6 +156,26 @@ const Footer = () => {
 										>
 											{s.label}
 										</a>
+									</li>
+								);
+							})}
+						</ul>
+					</div>
+					<div>
+						<p style={{ marginBottom: 10 }}>{t("workingHours")}</p>
+						<ul>
+							{workingHours.map((day, index) => {
+								return (
+									<li
+										key={index}
+										style={{
+											display: "flex",
+											justifyContent: "space-between",
+											gap: "20px",
+										}}
+									>
+										<span>{getWeekday(index, locale)}</span>
+										<span>{day.hours ?? t("closed")}</span>
 									</li>
 								);
 							})}

@@ -8,9 +8,43 @@ import PersonFillIcon from "@/components/icons/PersonFillIcon";
 import socials from "@/data/socials.json";
 import { Fragment } from "react";
 import ContactForm from "@/components/ContactForm/ContactForm";
+import ClockFillIcon from "@/components/icons/ClockFillIcon";
+import { EMAIL } from "@/lib/constants";
 import "./Contacts.scss";
 
 const PAGE = "contacts";
+
+const workingHours = [
+	{
+		hours: "8:00 - 17:00",
+	},
+	{
+		hours: "8:00 - 17:00",
+	},
+	{
+		hours: "8:00 - 17:00",
+	},
+	{
+		hours: "8:00 - 17:00",
+	},
+	{
+		hours: "8:00 - 17:00",
+	},
+	{
+		hours: "9:00 - 15:00",
+	},
+	{
+		hours: null,
+	},
+];
+
+const MONDAY_DATE = new Date(2024, 0, 1);
+
+const getWeekday = (index: number, locale: string) => {
+	const date = new Date(MONDAY_DATE);
+	date.setDate(MONDAY_DATE.getDate() + index);
+	return new Intl.DateTimeFormat(locale, { weekday: "long" }).format(date);
+};
 
 export async function generateMetadata({
 	params,
@@ -202,9 +236,40 @@ export default async function Contacts({
 								</div>
 								<p>{t("contacts.writeToUsDescription")}</p>
 							</div>
-							<a className="link" href="mailto:info@pavision.cz">
-								info@pavision.cz
+							<a className="link" href={`mailto:${EMAIL}`}>
+								{EMAIL}
 							</a>
+						</div>
+						<div>
+							<div
+								style={{
+									display: "flex",
+									alignItems: "center",
+									gap: 5,
+									marginBottom: 10,
+								}}
+							>
+								<ClockFillIcon />
+								<h2 style={{ fontSize: "18px", fontWeight: 500 }}>
+									{t("workingHours")}
+								</h2>
+							</div>
+							<ul>
+								{workingHours.map((day, index) => {
+									return (
+										<li
+											key={index}
+											style={{
+												display: "flex",
+												justifyContent: "space-between",
+											}}
+										>
+											<span>{getWeekday(index, locale)}</span>
+											<span>{day.hours ?? t("closed")}</span>
+										</li>
+									);
+								})}
+							</ul>
 						</div>
 					</div>
 					<div style={{ marginTop: "auto" }}>
