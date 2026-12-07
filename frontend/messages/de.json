@@ -12,7 +12,8 @@
 		"bookAConsultation": "Kostenlose Beratung",
 		"lighting": "Beleuchtung",
 		"climate": "Klima",
-		"cinemaAndVideo": "Video & Heimkino"
+		"cinemaAndVideo": "Video & Heimkino",
+		"loxonePartnerAlt": "P&A Vision – zertifizierter Loxone Silver Partner"
 	},
 
 	"homeTitle": "Startseite",
@@ -1402,34 +1403,180 @@
 
 	"loxoneSmartHome": {
 		"meta": {
-			"title": "Loxone Smart Home Partner | Installation",
-			"description": "Loxone-Partner für Deutschland, Österreich und Tschechien: Planung, Installation, Programmierung und Support. Licht, Heizung, Beschattung, Sicherheit, PV."
+			"title": "Loxone Smart Home | Planung & Installation",
+			"description": "Zertifizierter Loxone Silver Partner: Planung, Installation, Programmierung und Support. Licht, Heizung, Beschattung, Sicherheit und PV in einem System."
 		},
-
+		"heading": "Loxone Smart Home: Installation und Programmierung",
+		"subheading": "Wir planen, installieren und programmieren Loxone Smart Homes für Einfamilienhäuser und Wohnungen. Licht, Heizung, Beschattung, Sicherheit, Audio und Energie in einem System, das Sie über eine App bedienen.",
+		"exploreBtn": "Was Loxone kann",
+		"imgAlt": "Einfamilienhaus mit Loxone Smart Home",
+		"numbers": {
+			"heading": "P&A Vision in Zahlen",
+			"years": "Jahre Erfahrung mit Loxone",
+			"installations": "Loxone-Installationen in Tschechien und der EU",
+			"partner": "zertifizierter Loxone Partner"
+		},
+		"why": {
+			"heading": "Warum Loxone?",
+			"paragraphs": [
+				"Loxone ist ein Smart-Home-System aus Österreich, das Licht, Heizung, Beschattung, Sicherheit und Energie im Einfamilienhaus zu einem Ganzen verbindet. Ein Miniserver steuert das Haus, und Sie bedienen alles über eine App.",
+				"Anders als einzelne smarte Geräte mit jeweils eigener App arbeitet Loxone als ein System. Das Haus reagiert von selbst: Es schaltet das Licht ein, wenn Sie hereinkommen, schließt bei Sommerhitze die Jalousien und spart Energie, wenn niemand zu Hause ist."
+			],
+			"benefitsTitle": "Vorteile:",
+			"benefits": [
+				"Eine App für das ganze Haus",
+				"Energiesparende Automatisierung",
+				"Mehr Sicherheit",
+				"Mehr Komfort",
+				"Später einfach erweiterbar",
+				"Niedrigere Betriebskosten"
+			],
+			"imgAlt": "Loxone Miniserver und Smart-Home-Steuerung"
+		},
+		"controls": {
+			"heading": "Was kann Loxone steuern?",
+			"more": "Mehr",
+			"items": {
+				"lighting": {
+					"title": "Smarte Beleuchtung",
+					"text": "Lichtszenen, Dimmen, Präsenzerkennung und Automatik nach Tageslicht.",
+					"imgAlt": "Smarte Beleuchtung mit Loxone"
+				},
+				"climate": {
+					"title": "Heizen und Kühlen",
+					"text": "Heizen, Kühlen und Lüften pro Raum mit automatischer Temperaturregelung.",
+					"imgAlt": "Heizen und Kühlen mit Loxone"
+				},
+				"audio": {
+					"title": "Multiroom-Audio",
+					"text": "Musik in jedem Raum als Teil Ihres Smart Homes.",
+					"imgAlt": "Multiroom-Audio mit Loxone"
+				},
+				"access": {
+					"title": "Zutritt",
+					"text": "Smarte Schlösser, Video-Türsprechanlage, schlüsselloser Zutritt und Fernzugriff.",
+					"imgAlt": "Loxone Zutrittskontrolle am Hauseingang"
+				},
+				"security": {
+					"title": "Sicherheit",
+					"text": "Bewegungserkennung, Alarm, Kameraeinbindung und Anwesenheitssimulation.",
+					"imgAlt": "Sicherheitssystem mit Loxone im Einfamilienhaus"
+				},
+				"shading": {
+					"title": "Smarte Beschattung",
+					"text": "Automatische Jalousien und Beschattung für Komfort und weniger Energieverbrauch.",
+					"imgAlt": "Automatische Jalousien mit Loxone"
+				},
+				"energy": {
+					"title": "Energiemanagement",
+					"text": "Photovoltaik, Batteriespeicher, E-Auto-Laden und Verbrauchsüberwachung.",
+					"imgAlt": "Energiemanagement mit Photovoltaik und Loxone"
+				}
+			}
+		},
+		"lighting": {
+			"heading": "Licht, das von selbst funktioniert",
+			"text": "Loxone passt das Licht automatisch an Anwesenheit, Tageslicht, Tageszeit und Ihre Vorlieben an.",
+			"benefitsTitle": "Vorteile:",
+			"benefits": [
+				"Automatische Lichtszenen",
+				"Energieeinsparung",
+				"Mehr Komfort",
+				"Mehr Sicherheit",
+				"Bedienung per App, Taster oder Touchpanel"
+			],
+			"imgAlt": "Automatische Beleuchtung im Wohnzimmer mit Loxone"
+		},
+		"climate": {
+			"heading": "Intelligenter heizen und kühlen",
+			"text": "Halten Sie in jedem Raum die richtige Temperatur bei möglichst geringem Energieverbrauch.",
+			"featuresTitle": "Funktionen:",
+			"features": [
+				"Smarte Thermostate",
+				"Einzelraumregelung",
+				"Automatische Zeitpläne",
+				"Optimierung nach Wettervorhersage",
+				"Energieeffizienter Betrieb"
+			],
+			"imgAlt": "Raumtemperaturregelung mit Loxone"
+		},
+		"security": {
+			"heading": "Smarter Schutz für Ihr Zuhause",
+			"text": "Zutritt, Alarmanlage, Kameras und Überwachung in einem sicheren System.",
+			"items": [
+				"Smarte Schlösser",
+				"Video-Türsprechanlage",
+				"Anwesenheitssimulation",
+				"Alarmbenachrichtigungen",
+				"Fernüberwachung"
+			],
+			"imgAlt": "Loxone Intercom und NFC Code Touch am Eingang"
+		},
+		"energy": {
+			"heading": "Energiekosten senken",
+			"text": "Überwachen und automatisieren Sie den Energieverbrauch im ganzen Haus.",
+			"capabilitiesTitle": "Möglichkeiten:",
+			"capabilities": [
+				"Steuerung der Photovoltaik",
+				"Optimierung des Batteriespeichers",
+				"Einbindung der Wallbox",
+				"Verbrauchsüberwachung",
+				"Automatischer Energieausgleich"
+			],
+			"imgAlt": "Loxone App mit PV-Ertrag und Energieverbrauch"
+		},
+		"whyUs": {
+			"heading": "Warum P&A Vision?",
+			"intro": "Als zertifizierter Loxone Silver Partner bietet P&A Vision:",
+			"services": [
+				"Beratung",
+				"Systemplanung",
+				"Professionelle Installation",
+				"Programmierung",
+				"Inbetriebnahme",
+				"Laufender Support"
+			],
+			"text": "Jedes Loxone-Haus planen wir danach, wie die Familie wirklich lebt, damit es zuverlässig, leicht erweiterbar und einfach zu bedienen ist."
+		},
+		"process": {
+			"heading": "So läuft ein Loxone-Projekt ab",
+			"step": "Schritt",
+			"steps": [
+				"Beratung und Planung",
+				"Systemplanung",
+				"Installation",
+				"Programmierung und Automatisierung",
+				"Test und Übergabe",
+				"Support und Optimierung"
+			]
+		},
 		"faqs": [
 			{
-				"q": "Ist Loxone besser als klassische Smart-Home-Systeme?",
-				"a": "Loxone setzt auf echte Automation statt bloßer Fernbedienung, sodass Sie im Alltag deutlich weniger selbst schalten müssen."
+				"q": "Ist Loxone besser als andere Smart-Home-Systeme?",
+				"a": "Loxone setzt auf echte Automatisierung statt nur Fernbedienung. Das Haus reagiert selbst auf Anwesenheit, Uhrzeit, Wetter und Temperatur, sodass Sie kaum etwas bedienen müssen. Alles läuft auf einem Miniserver und in einer App."
 			},
 			{
-				"q": "Lässt sich Loxone mit einer Photovoltaikanlage verbinden?",
-				"a": "Ja. Loxone unterstützt ein umfassendes Energiemanagement und die Einbindung von Photovoltaik."
+				"q": "Arbeitet Loxone mit Photovoltaik zusammen?",
+				"a": "Ja. Loxone überwacht den PV-Ertrag und nutzt Überschüsse für Warmwasser, Batteriespeicher, Wärmepumpe oder das Laden des E-Autos."
 			},
 			{
-				"q": "Funktioniert Loxone mit smarter Beleuchtung?",
-				"a": "Ja. Die Lichtsteuerung gehört zu den größten Stärken von Loxone."
+				"q": "Steuert Loxone die Beleuchtung?",
+				"a": "Ja. Licht gehört zu den größten Stärken von Loxone: Szenen, Dimmen, Präsenzmelder und Automatik nach Tageslicht."
 			},
 			{
 				"q": "Kann Loxone Heizung und Kühlung steuern?",
-				"a": "Ja. Loxone regelt das Raumklima intelligent im ganzen Haus."
+				"a": "Ja. Loxone regelt die Temperatur in jedem Raum, arbeitet mit Wärmepumpen, Fußbodenheizung und Klimaanlagen und stimmt die Heizung auf die Beschattung ab."
 			},
 			{
-				"q": "Eignet sich Loxone für Luxusimmobilien?",
-				"a": "Ja. Loxone wird in vielen hochwertigen Wohnprojekten in ganz Europa eingesetzt."
+				"q": "Funktioniert Loxone ohne Internet?",
+				"a": "Ja. Der Miniserver läuft direkt im Haus, sodass Licht, Heizung und Automatik auch ohne Internet funktionieren. Das Internet brauchen Sie nur für den Fernzugriff."
+			},
+			{
+				"q": "Was kostet ein Loxone Smart Home?",
+				"a": "Das hängt von der Größe des Hauses und davon ab, was Sie steuern möchten. Ein Einfamilienhaus mit Licht, Heizung und Beschattung ist ein ganz anderes Budget als ein Komplettsystem mit Audio, Sicherheit und Energiemanagement. Nach einer kostenlosen Erstberatung erstellen wir eine Planung und ein unverbindliches Budget."
 			}
 		]
 	},
-
 	"crestronIntegration": {
 		"meta": {
 			"title": "Crestron Integrator | Smart Home für Villen",

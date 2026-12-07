@@ -233,11 +233,7 @@ const Header = () => {
 							href="/loxone-smart-home"
 						>
 							<div className="header-bottom__link-content">
-								<img
-									src="/loxone-partner-logo.svg"
-									width={200}
-									alt="P&A Vision s.r.o. - certified Loxone silver partner"
-								/>
+								<img src="/loxone-partner-logo-1.webp" width={200} alt="" />
 								<div
 									style={{
 										display: "flex",
@@ -498,9 +494,9 @@ const Header = () => {
 										>
 											<div className="header-bottom__link-content">
 												<img
-													src="/loxone-partner-logo.svg"
+													src="/loxone-partner-logo-1.webp"
 													width={200}
-													alt="P&A Vision s.r.o. - certified Loxone silver partner"
+													alt=""
 												/>
 												<div
 													style={{

@@ -12,7 +12,8 @@
 		"bookAConsultation": "Bezpłatna konsultacja",
 		"lighting": "Oświetlenie",
 		"climate": "Klimat",
-		"cinemaAndVideo": "Wideo i kino"
+		"cinemaAndVideo": "Wideo i kino",
+		"loxonePartnerAlt": "P&A Vision – certyfikowany Loxone Silver Partner"
 	},
 
 	"homeTitle": "Strona główna",
@@ -1405,31 +1406,177 @@
 			"title": "Loxone Smart Home | Montaż i programowanie",
 			"description": "Loxone w Polsce i Czechach: projekt, montaż, programowanie i wsparcie. Oświetlenie, ogrzewanie, rolety, alarm i fotowoltaika w jednym systemie."
 		},
-
+		"heading": "Inteligentny dom Loxone: montaż i programowanie",
+		"subheading": "Projektujemy, instalujemy i programujemy inteligentne domy Loxone dla domów jednorodzinnych i mieszkań. Oświetlenie, ogrzewanie, rolety, alarm, audio i energia w jednym systemie, którym sterujesz z jednej aplikacji.",
+		"exploreBtn": "Co potrafi Loxone",
+		"imgAlt": "Dom jednorodzinny z inteligentnym systemem Loxone",
+		"numbers": {
+			"heading": "P&A Vision w liczbach",
+			"years": "lata doświadczenia z Loxone",
+			"installations": "instalacji Loxone w Czechach i UE",
+			"partner": "certyfikowany Partner Loxone"
+		},
+		"why": {
+			"heading": "Dlaczego Loxone?",
+			"paragraphs": [
+				"Loxone to austriacki system inteligentnego domu, który łączy oświetlenie, ogrzewanie, rolety, alarm i energię w domu jednorodzinnym w jedną całość. Domem zarządza jeden Miniserver, a wszystkim sterujesz z jednej aplikacji.",
+				"W przeciwieństwie do pojedynczych urządzeń smart, z których każde ma własną aplikację, Loxone działa jako jeden system. Dom reaguje sam: zapala światło, gdy wchodzisz, w upał zasłania żaluzje i oszczędza energię, gdy nikogo nie ma w domu."
+			],
+			"benefitsTitle": "Korzyści:",
+			"benefits": [
+				"Jedna aplikacja do całego domu",
+				"Energooszczędna automatyka",
+				"Większe bezpieczeństwo",
+				"Większy komfort",
+				"Łatwa rozbudowa w przyszłości",
+				"Niższe koszty eksploatacji"
+			],
+			"imgAlt": "Loxone Miniserver i sterowanie inteligentnym domem"
+		},
+		"controls": {
+			"heading": "Czym steruje Loxone?",
+			"more": "Więcej",
+			"items": {
+				"lighting": {
+					"title": "Inteligentne oświetlenie",
+					"text": "Sceny świetlne, ściemnianie, wykrywanie obecności i automatyka według światła dziennego.",
+					"imgAlt": "Inteligentne oświetlenie sterowane przez Loxone"
+				},
+				"climate": {
+					"title": "Ogrzewanie i chłodzenie",
+					"text": "Ogrzewanie, chłodzenie i wentylacja w każdym pomieszczeniu z automatyczną regulacją temperatury.",
+					"imgAlt": "Ogrzewanie i chłodzenie sterowane przez Loxone"
+				},
+				"audio": {
+					"title": "Multiroom audio",
+					"text": "Muzyka w każdym pomieszczeniu jako część inteligentnego domu.",
+					"imgAlt": "Multiroom audio zintegrowane z Loxone"
+				},
+				"access": {
+					"title": "Dostęp do domu",
+					"text": "Inteligentne zamki, wideodomofon, wejście bez klucza i zdalny dostęp.",
+					"imgAlt": "System dostępu Loxone przy wejściu"
+				},
+				"security": {
+					"title": "Bezpieczeństwo",
+					"text": "Wykrywanie ruchu, alarm, integracja kamer i symulacja obecności.",
+					"imgAlt": "Ochrona domu jednorodzinnego z systemem Loxone"
+				},
+				"shading": {
+					"title": "Inteligentne rolety",
+					"text": "Automatyczne żaluzje i rolety dla komfortu i niższego zużycia energii.",
+					"imgAlt": "Automatyczne żaluzje sterowane przez Loxone"
+				},
+				"energy": {
+					"title": "Zarządzanie energią",
+					"text": "Fotowoltaika, magazyn energii, ładowanie samochodu elektrycznego i monitoring zużycia.",
+					"imgAlt": "Zarządzanie energią z fotowoltaiką i Loxone"
+				}
+			}
+		},
+		"lighting": {
+			"heading": "Oświetlenie, które działa samo",
+			"text": "Loxone automatycznie dopasowuje oświetlenie do obecności, światła dziennego, pory dnia i Twoich preferencji.",
+			"benefitsTitle": "Korzyści:",
+			"benefits": [
+				"Automatyczne sceny świetlne",
+				"Oszczędność energii",
+				"Większy komfort",
+				"Większe bezpieczeństwo",
+				"Sterowanie z aplikacji, przycisków lub panelu dotykowego"
+			],
+			"imgAlt": "Automatyczne oświetlenie salonu z systemem Loxone"
+		},
+		"climate": {
+			"heading": "Inteligentniejsze ogrzewanie i chłodzenie",
+			"text": "Utrzymuj właściwą temperaturę w każdym pomieszczeniu przy jak najniższym zużyciu energii.",
+			"featuresTitle": "Funkcje:",
+			"features": [
+				"Inteligentne termostaty",
+				"Sterowanie w każdym pomieszczeniu",
+				"Automatyczne harmonogramy",
+				"Optymalizacja według prognozy pogody",
+				"Energooszczędna praca"
+			],
+			"imgAlt": "Regulacja temperatury w pomieszczeniu z systemem Loxone"
+		},
+		"security": {
+			"heading": "Inteligentna ochrona domu",
+			"text": "Kontrola dostępu, alarm, kamery i monitoring połączone w jednym bezpiecznym systemie.",
+			"items": [
+				"Inteligentne zamki",
+				"Wideodomofon",
+				"Symulacja obecności",
+				"Powiadomienia o alarmie",
+				"Zdalny podgląd"
+			],
+			"imgAlt": "Loxone Intercom i NFC Code Touch przy wejściu"
+		},
+		"energy": {
+			"heading": "Niższe rachunki za energię",
+			"text": "Monitoruj i automatyzuj zużycie energii w całym domu.",
+			"capabilitiesTitle": "Możliwości:",
+			"capabilities": [
+				"Zarządzanie fotowoltaiką",
+				"Optymalizacja magazynu energii",
+				"Integracja ładowarki samochodu elektrycznego",
+				"Monitoring zużycia",
+				"Automatyczne bilansowanie energii"
+			],
+			"imgAlt": "Aplikacja Loxone z produkcją z fotowoltaiki i zużyciem energii"
+		},
+		"whyUs": {
+			"heading": "Dlaczego P&A Vision?",
+			"intro": "Jako certyfikowany Loxone Silver Partner zapewniamy:",
+			"services": [
+				"Konsultację",
+				"Projekt systemu",
+				"Profesjonalny montaż",
+				"Programowanie",
+				"Uruchomienie",
+				"Stałe wsparcie"
+			],
+			"text": "Każdy dom z Loxone projektujemy pod to, jak naprawdę żyje rodzina, żeby był niezawodny, łatwy w rozbudowie i prosty w obsłudze."
+		},
+		"process": {
+			"heading": "Jak przebiega realizacja Loxone",
+			"step": "Krok",
+			"steps": [
+				"Konsultacja i planowanie",
+				"Projekt systemu",
+				"Instalacja",
+				"Programowanie i automatyka",
+				"Testy i przekazanie",
+				"Wsparcie i optymalizacja"
+			]
+		},
 		"faqs": [
 			{
-				"q": "Czy Loxone jest lepszy od tradycyjnych systemów inteligentnego domu?",
-				"a": "Loxone stawia na prawdziwą automatykę, a nie tylko zdalne sterowanie, więc dom wymaga mniej ręcznej obsługi."
+				"q": "Czy Loxone jest lepszy od innych systemów inteligentnego domu?",
+				"a": "Loxone stawia na prawdziwą automatykę, a nie tylko zdalne sterowanie. Dom sam reaguje na obecność, porę dnia, pogodę i temperaturę, więc prawie niczego nie musisz obsługiwać ręcznie. Wszystko działa na jednym Miniserverze i w jednej aplikacji."
 			},
 			{
-				"q": "Czy Loxone można połączyć z fotowoltaiką?",
-				"a": "Tak. Loxone obsługuje zaawansowane zarządzanie energią i integrację z fotowoltaiką."
+				"q": "Czy Loxone współpracuje z fotowoltaiką?",
+				"a": "Tak. Loxone monitoruje produkcję z fotowoltaiki i wykorzystuje nadwyżki do podgrzewania wody, ładowania magazynu energii, pracy pompy ciepła albo ładowania samochodu elektrycznego."
 			},
 			{
-				"q": "Czy Loxone współpracuje z inteligentnym oświetleniem?",
-				"a": "Tak. Automatyka oświetlenia to jedna z głównych zalet Loxone."
+				"q": "Czy Loxone steruje oświetleniem?",
+				"a": "Tak. Oświetlenie to jedna z najmocniejszych stron Loxone: sceny, ściemnianie, czujniki obecności i automatyka według światła dziennego."
 			},
 			{
 				"q": "Czy Loxone może sterować ogrzewaniem i chłodzeniem?",
-				"a": "Tak. Zapewnia inteligentne zarządzanie klimatem w całej nieruchomości."
+				"a": "Tak. Loxone reguluje temperaturę w każdym pomieszczeniu, współpracuje z pompami ciepła, ogrzewaniem podłogowym i klimatyzacją oraz zgrywa ogrzewanie z roletami."
 			},
 			{
-				"q": "Czy Loxone nadaje się do luksusowych domów?",
-				"a": "Tak. Loxone jest szeroko stosowany w inwestycjach mieszkaniowych klasy premium w całej Europie."
+				"q": "Czy Loxone działa bez internetu?",
+				"a": "Tak. Miniserver pracuje lokalnie w domu, więc oświetlenie, ogrzewanie i automatyka działają także bez internetu. Internet jest potrzebny tylko do zdalnego dostępu."
+			},
+			{
+				"q": "Ile kosztuje inteligentny dom Loxone?",
+				"a": "Zależy od wielkości domu i tego, czym chcesz sterować. Dom jednorodzinny z oświetleniem, ogrzewaniem i roletami to zupełnie inny budżet niż kompletny system z audio, alarmem i zarządzaniem energią. Po bezpłatnej konsultacji przygotujemy projekt i orientacyjny budżet."
 			}
 		]
 	},
-
 	"crestronIntegration": {
 		"meta": {
 			"title": "Integrator Crestron | Inteligentny dom",

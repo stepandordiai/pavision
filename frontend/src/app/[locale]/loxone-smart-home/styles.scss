@@ -1,3 +1,26 @@
+.loxone__section-container {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+	background: var(--secondary-clr);
+	padding: 20px;
+	border-radius: 10px;
+
+	li {
+		display: flex;
+		flex-direction: column;
+
+		span:nth-child(1) {
+			font-size: clamp(2rem, 4vw, 2.5rem);
+			font-weight: 600;
+		}
+
+		span:nth-child(2) {
+			font-weight: 500;
+		}
+	}
+}
+
 .loxone-smart-home-list {
 	li {
 		list-style-position: inside !important;
@@ -149,6 +172,10 @@
 }
 
 @media screen and (width < 800px) {
+	.loxone__section-container {
+		grid-template-columns: repeat(2, 1fr);
+	}
+
 	.loxone-smart-home-flex-img {
 		display: flex;
 		flex-direction: column;
@@ -168,5 +195,11 @@
 			align-items: center;
 			transition: flex 0.5s;
 		}
+	}
+}
+
+@media screen and (width < 800px) {
+	.loxone__section-container {
+		grid-template-columns: repeat(1, 1fr);
 	}
 }

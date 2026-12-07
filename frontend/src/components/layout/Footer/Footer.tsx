@@ -130,6 +130,17 @@ const Footer = () => {
 						</ul>
 					</div>
 				</nav>
+				<a
+					href="https://www.loxone.com/cscz/partner/27201-sobeslavova-1381-krocehlavy-272-01-kladno/pa-vision-sro/"
+					target="_blank"
+					rel="noopener"
+				>
+					<img
+						src="/loxone-partner-logo-1.webp"
+						width={200}
+						alt={t("nav.loxonePartnerAlt")}
+					/>
+				</a>
 				<div className="footer__divider"></div>
 				<div className="footer__bottom">
 					<p>&copy; {new Date().getFullYear()} P&A Vision s.r.o.</p>

@@ -12,7 +12,8 @@
 		"bookAConsultation": "Nezávazná konzultace",
 		"lighting": "Osvětlení",
 		"climate": "Klima",
-		"cinemaAndVideo": "Video a domácí kino"
+		"cinemaAndVideo": "Video a domácí kino",
+		"loxonePartnerAlt": "P&A Vision – certifikovaný Loxone Silver Partner"
 	},
 
 	"contactUs": "Kontaktujte nás",
@@ -420,30 +421,177 @@
 
 	"loxoneSmartHome": {
 		"meta": {
-			"title": "Loxone chytrá domácnost | Instalace na klíč",
-			"description": "Loxone partner po celé ČR: návrh, instalace, programování a servis. Osvětlení, vytápění, stínění, zabezpečení i fotovoltaika v jednom systému."
+			"title": "Loxone chytrý dům | Instalace a programování",
+			"description": "Certifikovaný Loxone Silver Partner: návrh, instalace, programování a servis. Osvětlení, vytápění, stínění, zabezpečení a fotovoltaika v jednom systému."
 		},
-
+		"heading": "Instalace a programování chytré domácnosti Loxone",
+		"subheading": "Navrhujeme, instalujeme a programujeme chytré domácnosti Loxone pro rodinné domy a byty. Osvětlení, vytápění, stínění, zabezpečení, audio i energie v jednom systému, který ovládáte z jedné aplikace.",
+		"exploreBtn": "Co umí Loxone",
+		"imgAlt": "Rodinný dům s chytrou domácností Loxone",
+		"numbers": {
+			"heading": "P&A Vision v číslech",
+			"years": "roky zkušeností s Loxone",
+			"installations": "instalací Loxone v ČR a EU",
+			"partner": "certifikovaný Loxone Partner"
+		},
+		"why": {
+			"heading": "Proč Loxone?",
+			"paragraphs": [
+				"Loxone je rakouský systém chytré domácnosti, který propojí osvětlení, vytápění, stínění, zabezpečení a energie v rodinném domě do jednoho celku. Dům řídí jeden Miniserver a vše ovládáte z jedné aplikace.",
+				"Na rozdíl od samostatných chytrých zařízení, z nichž každé má vlastní aplikaci, funguje Loxone jako jeden systém. Dům reaguje sám: rozsvítí, když přijdete, v letním vedru zatáhne žaluzie a ušetří energii, když nikdo není doma."
+			],
+			"benefitsTitle": "Výhody:",
+			"benefits": [
+				"Jedna aplikace pro celý dům",
+				"Úsporná automatizace",
+				"Vyšší bezpečnost",
+				"Větší pohodlí",
+				"Snadné pozdější rozšíření",
+				"Nižší provozní náklady"
+			],
+			"imgAlt": "Loxone Miniserver a řízení chytré domácnosti"
+		},
+		"controls": {
+			"heading": "Co Loxone ovládá?",
+			"more": "Více",
+			"items": {
+				"lighting": {
+					"title": "Chytré osvětlení",
+					"text": "Světelné scény, stmívání, detekce přítomnosti a automatika podle denního světla.",
+					"imgAlt": "Chytré osvětlení řízené systémem Loxone"
+				},
+				"climate": {
+					"title": "Vytápění a chlazení",
+					"text": "Vytápění, chlazení a větrání po místnostech s automatickou regulací teploty.",
+					"imgAlt": "Vytápění a chlazení řízené systémem Loxone"
+				},
+				"audio": {
+					"title": "Multiroom audio",
+					"text": "Hudba v každé místnosti jako součást chytré domácnosti.",
+					"imgAlt": "Multiroom audio propojené s Loxone"
+				},
+				"access": {
+					"title": "Přístup do domu",
+					"text": "Chytré zámky, videotelefon, vstup bez klíče a přístup na dálku.",
+					"imgAlt": "Přístupový systém Loxone u vchodu"
+				},
+				"security": {
+					"title": "Zabezpečení",
+					"text": "Detekce pohybu, alarm, napojení kamer a simulace přítomnosti.",
+					"imgAlt": "Zabezpečení rodinného domu se systémem Loxone"
+				},
+				"shading": {
+					"title": "Chytré stínění",
+					"text": "Automatické žaluzie a stínění pro pohodlí a nižší spotřebu energie.",
+					"imgAlt": "Automatické žaluzie řízené systémem Loxone"
+				},
+				"energy": {
+					"title": "Řízení energie",
+					"text": "Fotovoltaika, baterie, nabíjení elektromobilu a sledování spotřeby.",
+					"imgAlt": "Řízení energie s fotovoltaikou a Loxone"
+				}
+			}
+		},
+		"lighting": {
+			"heading": "Osvětlení, které funguje samo",
+			"text": "Loxone automaticky přizpůsobuje osvětlení podle přítomnosti, denního světla, denní doby a vašich preferencí.",
+			"benefitsTitle": "Výhody:",
+			"benefits": [
+				"Automatické světelné scény",
+				"Úspora energie",
+				"Větší pohodlí",
+				"Vyšší bezpečnost",
+				"Ovládání z aplikace, tlačítek nebo dotykového panelu"
+			],
+			"imgAlt": "Automatické osvětlení obývacího pokoje se systémem Loxone"
+		},
+		"climate": {
+			"heading": "Chytřejší vytápění a chlazení",
+			"text": "Udržujte správnou teplotu v každé místnosti s co nejnižší spotřebou energie.",
+			"featuresTitle": "Funkce:",
+			"features": [
+				"Chytré termostaty",
+				"Regulace po místnostech",
+				"Automatické rozvrhy",
+				"Optimalizace podle předpovědi počasí",
+				"Úsporný provoz"
+			],
+			"imgAlt": "Regulace teploty v místnosti se systémem Loxone"
+		},
+		"security": {
+			"heading": "Chytrá ochrana domu",
+			"text": "Přístup, alarm, kamery a dohled propojené v jednom bezpečném systému.",
+			"items": [
+				"Chytré zámky",
+				"Videotelefon",
+				"Simulace přítomnosti",
+				"Upozornění na poplach",
+				"Dohled na dálku"
+			],
+			"imgAlt": "Loxone Intercom a NFC Code Touch u vchodu"
+		},
+		"energy": {
+			"heading": "Nižší náklady na energie",
+			"text": "Sledujte a automatizujte spotřebu energie v celém domě.",
+			"capabilitiesTitle": "Možnosti:",
+			"capabilities": [
+				"Řízení fotovoltaiky",
+				"Optimalizace bateriového úložiště",
+				"Napojení nabíječky elektromobilu",
+				"Sledování spotřeby",
+				"Automatické vyrovnávání energie"
+			],
+			"imgAlt": "Aplikace Loxone s výrobou fotovoltaiky a spotřebou energie"
+		},
+		"whyUs": {
+			"heading": "Proč spolupracovat s P&A Vision?",
+			"intro": "Jako certifikovaný Loxone Silver Partner zajistíme:",
+			"services": [
+				"Konzultaci",
+				"Návrh systému",
+				"Profesionální instalaci",
+				"Programování",
+				"Uvedení do provozu",
+				"Dlouhodobou podporu"
+			],
+			"text": "Každý dům s Loxone navrhujeme podle toho, jak rodina skutečně žije, aby byl spolehlivý, snadno rozšiřitelný a jednoduchý na ovládání."
+		},
+		"process": {
+			"heading": "Jak probíhá realizace Loxone",
+			"step": "Krok",
+			"steps": [
+				"Konzultace a plánování",
+				"Návrh systému",
+				"Instalace",
+				"Programování a automatizace",
+				"Testování a předání",
+				"Podpora a optimalizace"
+			]
+		},
 		"faqs": [
 			{
-				"q": "Je Loxone lepší než tradiční systémy chytré domácnosti?",
-				"a": "Loxone se zaměřuje na skutečnou automatizaci, ne jen na dálkové ovládání, takže snižuje potřebu ručních zásahů."
+				"q": "Je Loxone lepší než jiné systémy chytré domácnosti?",
+				"a": "Loxone se zaměřuje na skutečnou automatizaci, ne jen na ovládání na dálku. Dům sám reaguje na přítomnost, čas, počasí i teplotu, takže skoro na nic nemusíte sahat. Vše běží na jednom Miniserveru a v jedné aplikaci."
 			},
 			{
-				"q": "Lze Loxone propojit s fotovoltaikou?",
-				"a": "Ano. Loxone podporuje pokročilé řízení energií i integraci s fotovoltaikou."
+				"q": "Umí Loxone spolupracovat s fotovoltaikou?",
+				"a": "Ano. Loxone sleduje výrobu fotovoltaiky a přebytky dokáže využít pro ohřev vody, baterii, tepelné čerpadlo nebo nabíjení elektromobilu."
 			},
 			{
-				"q": "Funguje Loxone s chytrým osvětlením?",
-				"a": "Ano. Automatizace osvětlení patří mezi hlavní přednosti Loxone."
+				"q": "Ovládá Loxone osvětlení?",
+				"a": "Ano. Osvětlení patří k nejsilnějším stránkám Loxone: scény, stmívání, senzory přítomnosti a automatika podle denního světla."
 			},
 			{
-				"q": "Umí Loxone řídit vytápění a chlazení?",
-				"a": "Ano. Zajišťuje inteligentní řízení klimatu v celém objektu."
+				"q": "Dokáže Loxone řídit vytápění a chlazení?",
+				"a": "Ano. Loxone reguluje teplotu v každé místnosti, spolupracuje s tepelnými čerpadly, podlahovým topením i klimatizací a sladí vytápění se stíněním."
 			},
 			{
-				"q": "Hodí se Loxone do luxusních domů?",
-				"a": "Rozhodně. Loxone se hojně používá v prémiových rezidenčních projektech po celé Evropě."
+				"q": "Funguje Loxone bez internetu?",
+				"a": "Ano. Miniserver běží přímo v domě, takže osvětlení, vytápění i automatiky fungují i bez internetu. Ten potřebujete jen pro ovládání na dálku."
+			},
+			{
+				"q": "Kolik stojí chytrá domácnost Loxone?",
+				"a": "Záleží na velikosti domu a na tom, co chcete ovládat. Rodinný dům s osvětlením, vytápěním a stíněním je úplně jiný rozpočet než kompletní systém s audiem, zabezpečením a řízením energie. Po úvodní konzultaci, která je zdarma, připravíme návrh a orientační rozpočet."
 			}
 		]
 	},

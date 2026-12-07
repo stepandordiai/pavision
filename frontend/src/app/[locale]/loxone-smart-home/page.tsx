@@ -8,6 +8,58 @@ import "./styles.scss";
 
 const PAGE = "loxone-smart-home";
 
+const CONTROLS = [
+	{
+		key: "lighting",
+		href: "/lighting",
+		img: "/loxone-smart-home-lighting.jpg",
+	},
+	{
+		key: "climate",
+		href: "/climate",
+		img: "https://www.loxone.com/enus/wp-content/uploads/sites/13/2021/08/Replacing-the-HVAC-system.jpg",
+	},
+	{
+		key: "audio",
+		href: "/audio",
+		img: "https://www.soundsuit.fm/images/sonos/loxone_hero_full_e2d9ac8e.jpg",
+	},
+	{
+		key: "access",
+		href: "/access-control",
+		img: "/loxone-smart-home-home-access.jpg",
+	},
+	{
+		key: "security",
+		href: "/security",
+		img: "https://images.squarespace-cdn.com/content/v1/625702dfac602b778c23aa2c/1751296538172-I73ZA3PW2XKOQ00WJTT7/Loxone-domestic.png?format=750w",
+	},
+	{
+		key: "shading",
+		href: "/shades",
+		img: "https://www.loxone.com/enus/wp-content/uploads/sites/13/2019/09/shading_remote_air.jpg",
+	},
+	{
+		key: "energy",
+		href: null,
+		img: "https://www.loxone.com/int/wp-content/uploads/sites/21/2025/10/PH-Header-Blog-Easy-Energymanagement.jpg",
+	},
+] as const;
+
+const SECURITY_IMAGES = [
+	"https://pim.loxone.com//01%20Product%20Data/01%20Products/Access/100481%20-%20NFC%20Code%20Touch%20Tree%20Wei%C3%9F/Images/ph-shop-100481-NFC-Code-Touch-Tree-Wei%C3%9F-09.jpg",
+	"https://pim.loxone.com//01%20Product%20Data/01%20Products/Access/100485%20-%20Intercom%20Anthrazit/Images/PH-Shop-Intercom-1.jpg",
+];
+
+const SERVICE_IMAGES = [
+	"https://www.loxone.com/enus/wp-content/uploads/sites/13/2021/09/PH-Header-Blog-Smart-Home-Installation-Consulting.jpg",
+	"https://www.loxone.com/enus/wp-content/uploads/sites/13/2026/03/ph_loxone_header_software-scaled-1.jpg",
+	"/loxone-smart-home.jpg",
+	"https://www.loxone.com/enen/wp-content/uploads/sites/3/2026/03/PH-Library.jpg",
+	"https://infrastor.de/wp-content/uploads/2024/09/Loxone-App-1.jpg",
+	"https://www.loxone.com/enus/wp-content/uploads/sites/13/2026/04/fs-header-support-loxone-desktop-scaled-1.jpg",
+];
+
 export async function generateMetadata({
 	params,
 }: {
@@ -55,262 +107,180 @@ export default async function LoxoneSmartHome({
 	return (
 		<main>
 			<HeroParallax
-				heading="Loxone Smart Home Installation & Automation"
-				subheading="Experience complete home automation with Loxone. Control lighting,
-				climate, security, shading, audio, and energy management through one
-				intelligent system designed around your lifestyle."
+				heading={t("loxoneSmartHome.heading")}
+				subheading={t("loxoneSmartHome.subheading")}
 				imgSrc="/loxone-smart-home.jpg"
-				secondaryBtnTxt="Explore Loxone Solutions"
+				secondaryBtnTxt={t("loxoneSmartHome.exploreBtn")}
+				imgAlt={t("loxoneSmartHome.imgAlt")}
 				currentPage={t("nav.loxone")}
 				locale={locale}
 			/>
 			<section className="section" id="section">
-				<h2 className="section__title">Why Choose Loxone?</h2>
+				<h2 className="section__title">
+					{t("loxoneSmartHome.numbers.heading")}
+				</h2>
+				<ul className="loxone__section-container">
+					<li>
+						<span>4+</span>
+						<span>{t("loxoneSmartHome.numbers.years")}</span>
+					</li>
+					<li>
+						<span>50+</span>
+						<span>{t("loxoneSmartHome.numbers.installations")}</span>
+					</li>
+					<li>
+						<span>Silver</span>
+						<span>{t("loxoneSmartHome.numbers.partner")}</span>
+					</li>
+				</ul>
+			</section>
+			<section className="section">
+				<h2 className="section__title">{t("loxoneSmartHome.why.heading")}</h2>
 				<div className="section-container">
 					<div
 						style={{ display: "flex", flexDirection: "column", gap: "10px" }}
 					>
-						<p>
-							Loxone is one of Europe's leading intelligent building automation
-							platforms, designed to connect every aspect of your home into a
-							single, easy-to-use system.
-						</p>
-						<p>
-							Unlike traditional smart home products that rely on multiple apps
-							and disconnected devices, Loxone brings everything together in one
-							integrated ecosystem.
-						</p>
-						<p>Benefits include:</p>
+						{(t.raw("loxoneSmartHome.why.paragraphs") as string[]).map(
+							(p, i) => (
+								<p key={i}>{p}</p>
+							),
+						)}
+						<p>{t("loxoneSmartHome.why.benefitsTitle")}</p>
 						<ul className="loxone-smart-home-list">
-							<li>One app for complete control</li>
-							<li>Energy-efficient automation</li>
-							<li>Enhanced security</li>
-							<li>Increased comfort</li>
-							<li>Future-ready scalability</li>
-							<li>Reduced operating costs</li>
+							{(t.raw("loxoneSmartHome.why.benefits") as string[]).map(
+								(item, i) => (
+									<li key={i}>{item}</li>
+								),
+							)}
 						</ul>
 					</div>
+					{/* TODO: hotlinked from portal.loxone.com, replace with your own photo in /public */}
 					<img
 						style={{ borderRadius: "10px" }}
 						src="https://portal.loxone.com/admin/wp-content/uploads/2023/12/1702551165-1024x576.jpeg"
-						alt=""
+						alt={t("loxoneSmartHome.why.imgAlt")}
 					/>
 				</div>
 			</section>
 			<section className="section">
-				<h2 className="section__title">What Can Loxone Control?</h2>
+				<h2 className="section__title">
+					{t("loxoneSmartHome.controls.heading")}
+				</h2>
 				<div className="loxone-smart-home-flex">
-					<div>
-						<h3>Smart Lighting</h3>
-						<p>
-							Automated scenes, dimming, occupancy detection, and
-							daylight-responsive control.
-						</p>
-						<TransitionLink
-							style={{ alignSelf: "flex-end" }}
-							className="link"
-							href="/lighting"
-						>
-							More
-						</TransitionLink>
-						<img
-							src="/loxone-smart-home-lighting.jpg"
-							alt="Loxone smart home lighting"
-						/>
-					</div>
-					<div>
-						<h3>Climate Control</h3>
-						<p>Heating, cooling, ventilation, and temperature optimization.</p>
-						<TransitionLink
-							style={{ alignSelf: "flex-end" }}
-							className="link"
-							href="/climate"
-						>
-							More
-						</TransitionLink>
-						<img
-							src="https://www.loxone.com/enus/wp-content/uploads/sites/13/2021/08/Replacing-the-HVAC-system.jpg"
-							alt=""
-						/>
-					</div>
-					<div>
-						<h3>Smart Audio</h3>
-						<p>Multi-room audio integrated directly into your smart home.</p>
-						<TransitionLink
-							style={{ alignSelf: "flex-end" }}
-							className="link"
-							href="/audio"
-						>
-							More
-						</TransitionLink>
-						<img
-							src="https://www.soundsuit.fm/images/sonos/loxone_hero_full_e2d9ac8e.jpg"
-							alt=""
-						/>
-					</div>
-					<div>
-						<h3>Home Access</h3>
-						<p>Smart locks, intercoms, keyless entry, and remote access.</p>
-						<TransitionLink
-							style={{ alignSelf: "flex-end" }}
-							className="link"
-							href="/access-control"
-						>
-							More
-						</TransitionLink>
-						<img
-							src="/loxone-smart-home-home-access.jpg"
-							alt="Loxone smart home access"
-						/>
-					</div>
-					<div>
-						<h3>Security</h3>
-						<p>
-							Motion detection, alarms, surveillance integration, and presence
-							simulation.
-						</p>
-						<TransitionLink
-							style={{ alignSelf: "flex-end" }}
-							className="link"
-							href="/security"
-						>
-							More
-						</TransitionLink>
-						<img
-							src="https://images.squarespace-cdn.com/content/v1/625702dfac602b778c23aa2c/1751296538172-I73ZA3PW2XKOQ00WJTT7/Loxone-domestic.png?format=750w"
-							alt=""
-						/>
-					</div>
-					<div>
-						<h3>Smart Shading</h3>
-						<p>
-							Automated blinds and shading systems for comfort and energy
-							efficiency.
-						</p>
-						<TransitionLink
-							style={{ alignSelf: "flex-end" }}
-							className="link"
-							href="/shades"
-						>
-							More
-						</TransitionLink>
-						<img
-							src="https://www.loxone.com/enus/wp-content/uploads/sites/13/2019/09/shading_remote_air.jpg"
-							alt=""
-						/>
-					</div>
-					<div>
-						<h3>Energy Management</h3>
-						<p>
-							Solar integration, battery management, EV charging, and energy
-							monitoring.
-						</p>
-						<img
-							src="https://www.loxone.com/int/wp-content/uploads/sites/21/2025/10/PH-Header-Blog-Easy-Energymanagement.jpg"
-							alt=""
-						/>
-					</div>
+					{CONTROLS.map((item) => (
+						<div key={item.key}>
+							<h3>{t(`loxoneSmartHome.controls.items.${item.key}.title`)}</h3>
+							<p>{t(`loxoneSmartHome.controls.items.${item.key}.text`)}</p>
+							{item.href && (
+								<TransitionLink
+									style={{ alignSelf: "flex-end" }}
+									className="link"
+									href={item.href}
+								>
+									{t("loxoneSmartHome.controls.more")}
+								</TransitionLink>
+							)}
+							<img
+								src={item.img}
+								alt={t(`loxoneSmartHome.controls.items.${item.key}.imgAlt`)}
+							/>
+						</div>
+					))}
 				</div>
 			</section>
 			<section className="section">
-				<h2 className="section__title">Intelligent Lighting Automation</h2>
+				<h2 className="section__title">
+					{t("loxoneSmartHome.lighting.heading")}
+				</h2>
 				<div className="section-container">
-					<img src="/09.jpg" alt="" />
+					<img src="/09.jpg" alt={t("loxoneSmartHome.lighting.imgAlt")} />
 					<div
 						style={{ display: "flex", flexDirection: "column", gap: "10px" }}
 					>
-						<p>
-							Loxone automatically adjusts lighting based on occupancy, daylight
-							levels, time of day, and user preferences.
-						</p>
-						<p>Benefits:</p>
+						<p>{t("loxoneSmartHome.lighting.text")}</p>
+						<p>{t("loxoneSmartHome.lighting.benefitsTitle")}</p>
 						<ul className="loxone-smart-home-list">
-							<li>Automated lighting scenes</li>
-							<li>Energy savings</li>
-							<li>Improved comfort</li>
-							<li>Enhanced security</li>
-							<li>Voice and app control</li>
+							{(t.raw("loxoneSmartHome.lighting.benefits") as string[]).map(
+								(item, i) => (
+									<li key={i}>{item}</li>
+								),
+							)}
 						</ul>
 					</div>
 				</div>
 			</section>
 			<section className="section">
-				<h2 className="section__title">Smarter Heating and Cooling</h2>
+				<h2 className="section__title">
+					{t("loxoneSmartHome.climate.heading")}
+				</h2>
 				<div className="section-container">
 					<div
 						style={{ display: "flex", flexDirection: "column", gap: "10px" }}
 					>
-						<p>
-							Maintain perfect comfort while minimizing energy consumption
-							through intelligent climate automation.
-						</p>
-						<p>Features:</p>
+						<p>{t("loxoneSmartHome.climate.text")}</p>
+						<p>{t("loxoneSmartHome.climate.featuresTitle")}</p>
 						<ul>
-							<li>Smart thermostats</li>
-							<li>Room-by-room control</li>
-							<li>Automated schedules</li>
-							<li>Weather-based optimization</li>
-							<li>Energy-efficient operation</li>
+							{(t.raw("loxoneSmartHome.climate.features") as string[]).map(
+								(item, i) => (
+									<li key={i}>{item}</li>
+								),
+							)}
 						</ul>
 					</div>
 					<img
 						style={{ maxHeight: "100svh", borderRadius: "10px" }}
 						src="/10.jpg"
-						alt=""
+						alt={t("loxoneSmartHome.climate.imgAlt")}
 					/>
 				</div>
 			</section>
 			<section className="section">
-				<h2 className="section__title">Intelligent Home Protection</h2>
+				<h2 className="section__title">
+					{t("loxoneSmartHome.security.heading")}
+				</h2>
 				<div className="section-container">
+					{/* TODO: hotlinked from squarespace, replace with your own photo in /public */}
 					<img
 						style={{ borderRadius: "10px" }}
 						src="https://images.squarespace-cdn.com/content/v1/57ab07976a49635fe425fbf1/1672777734317-6WIRDVF5UTYKE2ZCR9OV/%28c%29Loxone-Intercom-NFC-Code-Touch-03.jpg"
-						alt=""
+						alt={t("loxoneSmartHome.security.imgAlt")}
 					/>
 					<div
 						style={{ display: "flex", flexDirection: "column", gap: "10px" }}
 					>
-						<p>
-							Integrate access control, alarms, cameras, and monitoring into one
-							secure platform.
-						</p>
+						<p>{t("loxoneSmartHome.security.text")}</p>
 						<ul className="loxone-smart-home-list-flex">
-							<li>
-								<span>Smart locks</span>
-								<img
-									src="https://pim.loxone.com//01%20Product%20Data/01%20Products/Access/100481%20-%20NFC%20Code%20Touch%20Tree%20Wei%C3%9F/Images/ph-shop-100481-NFC-Code-Touch-Tree-Wei%C3%9F-09.jpg"
-									alt=""
-								/>
-							</li>
-							<li>
-								<span>Video intercoms</span>
-								<img
-									src="https://pim.loxone.com//01%20Product%20Data/01%20Products/Access/100485%20-%20Intercom%20Anthrazit/Images/PH-Shop-Intercom-1.jpg"
-									alt=""
-								/>
-							</li>
-							<li>Presence simulation</li>
-							<li>Alarm notifications</li>
-							<li>Remote monitoring</li>
+							{(t.raw("loxoneSmartHome.security.items") as string[]).map(
+								(item, i) =>
+									SECURITY_IMAGES[i] ? (
+										<li key={i}>
+											<span>{item}</span>
+											<img src={SECURITY_IMAGES[i]} alt="" />
+										</li>
+									) : (
+										<li key={i}>{item}</li>
+									),
+							)}
 						</ul>
 					</div>
 				</div>
 			</section>
 			<section className="section">
-				<h2 className="section__title">Optimize Energy Consumption</h2>
+				<h2 className="section__title">
+					{t("loxoneSmartHome.energy.heading")}
+				</h2>
 				<div className="section-container">
 					<div
 						style={{ display: "flex", flexDirection: "column", gap: "10px" }}
 					>
-						<p>Monitor and automate energy use across your property.</p>
-						<p>Capabilities:</p>
+						<p>{t("loxoneSmartHome.energy.text")}</p>
+						<p>{t("loxoneSmartHome.energy.capabilitiesTitle")}</p>
 						<ul className="loxone-smart-home-list">
-							<li>Solar management</li>
-							<li>Battery storage optimization</li>
-							<li>EV charger integration</li>
-							<li>Consumption monitoring</li>
-							<li>Automated energy balancing</li>
+							{(t.raw("loxoneSmartHome.energy.capabilities") as string[]).map(
+								(item, i) => (
+									<li key={i}>{item}</li>
+								),
+							)}
 						</ul>
 					</div>
 					<div
@@ -319,13 +289,13 @@ export default async function LoxoneSmartHome({
 							gridTemplateColumns:
 								"repeat(auto-fill, minmax(min(100%, 170px), 170px))",
 							gap: "10px",
-							// height: "100svh",
 							justifyContent: "center",
 						}}
 					>
+						{/* TODO: hotlinked from loxone.com, replace with your own screenshots in /public */}
 						<img
 							src="https://www.loxone.com/cscz/wp-content/uploads/sites/7/2024/06/Mockup-%E2%80%93-iPhone-13-Pro-3.png"
-							alt=""
+							alt={t("loxoneSmartHome.energy.imgAlt")}
 						/>
 						<img
 							src="https://www.loxone.com/cscz/wp-content/uploads/sites/7/2024/06/Vizu-1-F.png"
@@ -343,83 +313,37 @@ export default async function LoxoneSmartHome({
 				</div>
 			</section>
 			<section className="section">
-				<h2 className="section__title">Why Work With P&A Vision?</h2>
+				<h2 className="section__title">{t("loxoneSmartHome.whyUs.heading")}</h2>
 				<div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-					<p>As an official Loxone Partner, P&A Vision provides:</p>
+					<p>{t("loxoneSmartHome.whyUs.intro")}</p>
 					<ul className="loxone-smart-home-flex-img">
-						<li>
-							<span>Consultation</span>
-							<img
-								src="https://www.loxone.com/enus/wp-content/uploads/sites/13/2021/09/PH-Header-Blog-Smart-Home-Installation-Consulting.jpg"
-								alt=""
-							/>
-						</li>
-						<li>
-							<span>System design</span>
-							<img
-								src="https://www.loxone.com/enus/wp-content/uploads/sites/13/2026/03/ph_loxone_header_software-scaled-1.jpg"
-								alt=""
-							/>
-						</li>
-						<li>
-							<span>Professional installation</span>
-							<img src="/loxone-smart-home.jpg" alt="" />
-						</li>
-						<li>
-							<span>Programming</span>
-							<img
-								src="https://www.loxone.com/enen/wp-content/uploads/sites/3/2026/03/PH-Library.jpg"
-								alt=""
-							/>
-						</li>
-						<li>
-							<span>Commissioning</span>
-							<img
-								src="https://infrastor.de/wp-content/uploads/2024/09/Loxone-App-1.jpg"
-								alt=""
-							/>
-						</li>
-						<li>
-							<span>Ongoing support</span>
-							<img
-								src="https://www.loxone.com/enus/wp-content/uploads/sites/13/2026/04/fs-header-support-loxone-desktop-scaled-1.jpg"
-								alt=""
-							/>
-						</li>
+						{(t.raw("loxoneSmartHome.whyUs.services") as string[]).map(
+							(item, i) => (
+								<li key={i}>
+									<span>{item}</span>
+									<img src={SERVICE_IMAGES[i]} alt="" />
+								</li>
+							),
+						)}
 					</ul>
-					<p>
-						We create intelligent homes tailored to each client's lifestyle,
-						ensuring reliability, scalability, and exceptional user experience.
-					</p>
+					<p>{t("loxoneSmartHome.whyUs.text")}</p>
 				</div>
 			</section>
 			<section className="section">
-				<h2 className="section__title">Our Loxone Installation Process</h2>
+				<h2 className="section__title">
+					{t("loxoneSmartHome.process.heading")}
+				</h2>
 				<div className="loxone-smart-home-flex-process">
-					<div>
-						<span>Step 1</span>
-						<p>Consultation & Planning</p>
-					</div>
-					<div>
-						<span>Step 2</span>
-						<p>System Design</p>
-					</div>
-					<div>
-						<span>Step 3</span>
-						<p>Installation</p>
-					</div>
-					<div>
-						<span>Step 4</span>
-						<p>Programming & Automation</p>
-					</div>
-					<div>
-						<span>Step 5</span>
-						<p>Testing & Handover</p>
-					</div>
-					<div>
-						<span>Step 6</span>
-						<p>Support & Optimization</p>
-					</div>
+					{(t.raw("loxoneSmartHome.process.steps") as string[]).map(
+						(step, i) => (
+							<div key={i}>
+								<span>
+									{t("loxoneSmartHome.process.step")} {i + 1}
+								</span>
+								<p>{step}</p>
+							</div>
+						),
+					)}
 				</div>
 			</section>
 			<Faqs faqs={"loxoneSmartHome.faqs"} />

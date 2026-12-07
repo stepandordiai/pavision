@@ -12,7 +12,8 @@
 		"bookAConsultation": "Bezplatná konzultácia",
 		"lighting": "Osvetlenie",
 		"climate": "Klíma",
-		"cinemaAndVideo": "Video a kino"
+		"cinemaAndVideo": "Video a kino",
+		"loxonePartnerAlt": "P&A Vision – certifikovaný Loxone Silver Partner"
 	},
 
 	"homeTitle": "Domov",
@@ -1403,27 +1404,174 @@
 			"title": "Loxone Smart Home | Inštalácia a programovanie",
 			"description": "Loxone na Slovensku a v Česku: návrh, inštalácia, programovanie a podpora. Osvetlenie, kúrenie, tienenie, zabezpečenie a fotovoltika v jednom systéme."
 		},
-
+		"heading": "Inštalácia a programovanie inteligentnej domácnosti Loxone",
+		"subheading": "Navrhujeme, inštalujeme a programujeme inteligentné domácnosti Loxone pre rodinné domy a byty. Osvetlenie, kúrenie, tienenie, zabezpečenie, audio aj energie v jednom systéme, ktorý ovládate z jednej aplikácie.",
+		"exploreBtn": "Čo dokáže Loxone",
+		"imgAlt": "Rodinný dom s inteligentnou domácnosťou Loxone",
+		"numbers": {
+			"heading": "P&A Vision v číslach",
+			"years": "roky skúseností s Loxone",
+			"installations": "inštalácií Loxone v Česku a EÚ",
+			"partner": "certifikovaný Loxone Partner"
+		},
+		"why": {
+			"heading": "Prečo Loxone?",
+			"paragraphs": [
+				"Loxone je rakúsky systém inteligentnej domácnosti, ktorý prepojí osvetlenie, kúrenie, tienenie, zabezpečenie a energie v rodinnom dome do jedného celku. Dom riadi jeden Miniserver a všetko ovládate z jednej aplikácie.",
+				"Na rozdiel od samostatných smart zariadení, z ktorých každé má vlastnú aplikáciu, funguje Loxone ako jeden systém. Dom reaguje sám: rozsvieti, keď prídete, v letných horúčavách zatiahne žalúzie a ušetrí energiu, keď nikto nie je doma."
+			],
+			"benefitsTitle": "Výhody:",
+			"benefits": [
+				"Jedna aplikácia pre celý dom",
+				"Úsporná automatizácia",
+				"Vyššia bezpečnosť",
+				"Väčšie pohodlie",
+				"Jednoduché neskoršie rozšírenie",
+				"Nižšie prevádzkové náklady"
+			],
+			"imgAlt": "Loxone Miniserver a riadenie inteligentnej domácnosti"
+		},
+		"controls": {
+			"heading": "Čo Loxone ovláda?",
+			"more": "Viac",
+			"items": {
+				"lighting": {
+					"title": "Inteligentné osvetlenie",
+					"text": "Svetelné scény, stmievanie, detekcia prítomnosti a automatika podľa denného svetla.",
+					"imgAlt": "Inteligentné osvetlenie riadené systémom Loxone"
+				},
+				"climate": {
+					"title": "Kúrenie a chladenie",
+					"text": "Kúrenie, chladenie a vetranie po miestnostiach s automatickou reguláciou teploty.",
+					"imgAlt": "Kúrenie a chladenie riadené systémom Loxone"
+				},
+				"audio": {
+					"title": "Multiroom audio",
+					"text": "Hudba v každej miestnosti ako súčasť inteligentnej domácnosti.",
+					"imgAlt": "Multiroom audio prepojené s Loxone"
+				},
+				"access": {
+					"title": "Prístup do domu",
+					"text": "Inteligentné zámky, videovrátnik, vstup bez kľúča a prístup na diaľku.",
+					"imgAlt": "Prístupový systém Loxone pri vchode"
+				},
+				"security": {
+					"title": "Zabezpečenie",
+					"text": "Detekcia pohybu, alarm, napojenie kamier a simulácia prítomnosti.",
+					"imgAlt": "Zabezpečenie rodinného domu so systémom Loxone"
+				},
+				"shading": {
+					"title": "Inteligentné tienenie",
+					"text": "Automatické žalúzie a tienenie pre pohodlie a nižšiu spotrebu energie.",
+					"imgAlt": "Automatické žalúzie riadené systémom Loxone"
+				},
+				"energy": {
+					"title": "Riadenie energie",
+					"text": "Fotovoltika, batérie, nabíjanie elektromobilu a sledovanie spotreby.",
+					"imgAlt": "Riadenie energie s fotovoltikou a Loxone"
+				}
+			}
+		},
+		"lighting": {
+			"heading": "Osvetlenie, ktoré funguje samo",
+			"text": "Loxone automaticky prispôsobuje osvetlenie podľa prítomnosti, denného svetla, dennej doby a vašich preferencií.",
+			"benefitsTitle": "Výhody:",
+			"benefits": [
+				"Automatické svetelné scény",
+				"Úspora energie",
+				"Väčšie pohodlie",
+				"Vyššia bezpečnosť",
+				"Ovládanie z aplikácie, tlačidiel alebo dotykového panelu"
+			],
+			"imgAlt": "Automatické osvetlenie obývačky so systémom Loxone"
+		},
+		"climate": {
+			"heading": "Inteligentnejšie kúrenie a chladenie",
+			"text": "Udržujte správnu teplotu v každej miestnosti s čo najnižšou spotrebou energie.",
+			"featuresTitle": "Funkcie:",
+			"features": [
+				"Inteligentné termostaty",
+				"Regulácia po miestnostiach",
+				"Automatické rozvrhy",
+				"Optimalizácia podľa predpovede počasia",
+				"Úsporná prevádzka"
+			],
+			"imgAlt": "Regulácia teploty v miestnosti so systémom Loxone"
+		},
+		"security": {
+			"heading": "Inteligentná ochrana domu",
+			"text": "Prístup, alarm, kamery a dohľad prepojené v jednom bezpečnom systéme.",
+			"items": [
+				"Inteligentné zámky",
+				"Videovrátnik",
+				"Simulácia prítomnosti",
+				"Upozornenia na poplach",
+				"Dohľad na diaľku"
+			],
+			"imgAlt": "Loxone Intercom a NFC Code Touch pri vchode"
+		},
+		"energy": {
+			"heading": "Nižšie náklady na energie",
+			"text": "Sledujte a automatizujte spotrebu energie v celom dome.",
+			"capabilitiesTitle": "Možnosti:",
+			"capabilities": [
+				"Riadenie fotovoltiky",
+				"Optimalizácia batériového úložiska",
+				"Napojenie nabíjačky elektromobilu",
+				"Sledovanie spotreby",
+				"Automatické vyrovnávanie energie"
+			],
+			"imgAlt": "Aplikácia Loxone s výrobou fotovoltiky a spotrebou energie"
+		},
+		"whyUs": {
+			"heading": "Prečo spolupracovať s P&A Vision?",
+			"intro": "Ako certifikovaný Loxone Silver Partner zabezpečíme:",
+			"services": [
+				"Konzultáciu",
+				"Návrh systému",
+				"Profesionálnu inštaláciu",
+				"Programovanie",
+				"Uvedenie do prevádzky",
+				"Dlhodobú podporu"
+			],
+			"text": "Každý dom s Loxone navrhujeme podľa toho, ako rodina naozaj žije, aby bol spoľahlivý, ľahko rozšíriteľný a jednoduchý na ovládanie."
+		},
+		"process": {
+			"heading": "Ako prebieha realizácia Loxone",
+			"step": "Krok",
+			"steps": [
+				"Konzultácia a plánovanie",
+				"Návrh systému",
+				"Inštalácia",
+				"Programovanie a automatizácia",
+				"Testovanie a odovzdanie",
+				"Podpora a optimalizácia"
+			]
+		},
 		"faqs": [
 			{
-				"q": "Je Loxone lepší ako tradičné systémy inteligentnej domácnosti?",
-				"a": "Loxone sa zameriava na skutočnú automatizáciu, nie len na jednoduché ovládanie na diaľku, takže dom potrebuje menej ručných zásahov."
+				"q": "Je Loxone lepší ako iné systémy inteligentnej domácnosti?",
+				"a": "Loxone sa zameriava na skutočnú automatizáciu, nie len na ovládanie na diaľku. Dom sám reaguje na prítomnosť, čas, počasie aj teplotu, takže takmer na nič nemusíte siahať. Všetko beží na jednom Miniserveri a v jednej aplikácii."
 			},
 			{
-				"q": "Dá sa Loxone prepojiť s fotovoltikou?",
-				"a": "Áno. Loxone podporuje pokročilé riadenie energie a integráciu fotovoltiky."
+				"q": "Vie Loxone spolupracovať s fotovoltikou?",
+				"a": "Áno. Loxone sleduje výrobu fotovoltiky a prebytky dokáže využiť na ohrev vody, batériu, tepelné čerpadlo alebo nabíjanie elektromobilu."
 			},
 			{
-				"q": "Funguje Loxone s inteligentným osvetlením?",
-				"a": "Áno. Automatizácia osvetlenia patrí k hlavným silným stránkam Loxone."
+				"q": "Ovláda Loxone osvetlenie?",
+				"a": "Áno. Osvetlenie patrí k najsilnejším stránkam Loxone: scény, stmievanie, senzory prítomnosti a automatika podľa denného svetla."
 			},
 			{
 				"q": "Dokáže Loxone riadiť kúrenie a chladenie?",
-				"a": "Áno. Zabezpečuje inteligentné riadenie klímy v celej nehnuteľnosti."
+				"a": "Áno. Loxone reguluje teplotu v každej miestnosti, spolupracuje s tepelnými čerpadlami, podlahovým kúrením aj klimatizáciou a zlaďuje kúrenie s tienením."
 			},
 			{
-				"q": "Hodí sa Loxone do luxusných domov?",
-				"a": "Áno. Loxone sa bežne používa v prémiových rezidenčných projektoch po celej Európe."
+				"q": "Funguje Loxone bez internetu?",
+				"a": "Áno. Miniserver beží priamo v dome, takže osvetlenie, kúrenie aj automatiky fungujú aj bez internetu. Internet potrebujete len na ovládanie na diaľku."
+			},
+			{
+				"q": "Koľko stojí inteligentná domácnosť Loxone?",
+				"a": "Závisí od veľkosti domu a od toho, čo chcete ovládať. Rodinný dom s osvetlením, kúrením a tienením je úplne iný rozpočet ako kompletný systém s audiom, zabezpečením a riadením energie. Po úvodnej bezplatnej konzultácii pripravíme návrh a orientačný rozpočet."
 			}
 		]
 	},
