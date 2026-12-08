@@ -14,7 +14,7 @@ const services = [
 		img: "/services-loxone.jpg",
 		imgAlt: "Loxone service",
 		path: "/loxone-smart-home",
-		partnerImg: "/loxone-partner-logo.svg",
+		partnerImg: "/loxone-partner-logo-1.webp",
 	},
 	{
 		label: "Lutron",
@@ -41,10 +41,10 @@ export default async function ProgrammingServices() {
 						<TransitionLink href={s.path} className="service" key={i}>
 							{s.partnerImg && (
 								<img
-									style={{ position: "absolute", top: "10px" }}
+									style={{ position: "absolute", top: "10px", left: "10px" }}
 									src={s.partnerImg}
-									width={300}
-									alt="P&A Vision s.r.o. - certified Loxone partner"
+									width={200}
+									alt=""
 								/>
 							)}
 							<p className="service__label">{s.label}</p>

@@ -1,10 +1,10 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-
 import { useState } from "react";
+import "./styles.scss";
 
-export default function LightingClient() {
+export default function LightingScenes() {
 	const t = useTranslations();
 
 	const data = [
@@ -37,23 +37,28 @@ export default function LightingClient() {
 	const [interiorState, setInteriorState] = useState(data[0]);
 
 	return (
-		<div className="lightning-section-container">
+		<div
+			style={{
+				width: "100%",
+				display: "flex",
+				flexDirection: "column",
+				gap: "10px",
+			}}
+		>
 			<div>
-				<p>
-					Your body runs on a 24-hour cycle called a circadian rhythm. Lighting
-					affects one major aspect of it: your sleep-wake cycle. Replicating
-					natural light provided by the cycles of the sun with artificial light
-					can improve your mood, concentration, creativity, and energy levels,
-					as well as promote better sleep. This can be accomplished using
-					tunable LED light fixtures and technology such as the Crestron
-					SolarSync® photosensor.
+				<p
+					style={{
+						marginBottom: "10px",
+						fontSize: "18px",
+					}}
+				>
+					{t("home.whatWeDo.lightingScenes")}
 				</p>
 				<div
 					style={{
 						display: "flex",
 						gap: 5,
 						flexWrap: "wrap",
-						marginTop: 10,
 					}}
 				>
 					{data.map((el, i) => {
@@ -61,7 +66,7 @@ export default function LightingClient() {
 							<button
 								key={i}
 								onClick={() => setInteriorState(el)}
-								className={`btn ${interiorState.state === el.state ? "btn--active" : ""}`}
+								className={`what-we-do__scene-btn ${interiorState.state === el.state ? "what-we-do__scene-btn--active" : ""}`}
 							>
 								{el.state}
 							</button>
@@ -69,13 +74,37 @@ export default function LightingClient() {
 					})}
 				</div>
 			</div>
-			<img
+			<div
 				style={{
+					position: "relative",
+					width: "100%",
+					aspectRatio: "16 / 9",
+					overflow: "hidden",
 					borderRadius: 10,
 				}}
-				src={interiorState.imgSrc}
-				alt=""
-			/>
+			>
+				{data.map((item) => {
+					const isActive = item.imgSrc === interiorState.imgSrc;
+
+					return (
+						<img
+							key={item.imgSrc}
+							style={{
+								position: "absolute",
+								inset: 0,
+								width: "100%",
+								height: "100%",
+								objectFit: "cover",
+								objectPosition: "center",
+								opacity: isActive ? 1 : 0,
+								transition: "opacity 0.5s ease-in-out",
+							}}
+							src={item.imgSrc}
+							alt=""
+						/>
+					);
+				})}
+			</div>
 		</div>
 	);
 }

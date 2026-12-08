@@ -1,5 +1,5 @@
 .programming-services {
-	padding: 150px 20px 20px;
+	padding: 360px 20px 20px;
 	width: min(100%, 2560px);
 	margin: 0 auto;
 }
@@ -20,7 +20,6 @@
 	border-radius: 10px;
 	padding: 10px;
 	overflow: hidden;
-	background: #000;
 
 	&:hover {
 		.service__label {
@@ -57,7 +56,7 @@
 
 .programming-services__link-btn {
 	border-radius: 10px;
-	background: var(--primary-clr);
+	background: var(--secondary-clr);
 	padding: 10px;
 	margin-top: 10px;
 	width: max-content;
@@ -65,12 +64,6 @@
 }
 
 @media screen and (width < 1200px) {
-	.services {
-		grid-template-columns: repeat(3, 1fr);
-	}
-}
-
-@media screen and (width < 900px) {
 	.services {
 		grid-template-columns: repeat(2, 1fr);
 	}

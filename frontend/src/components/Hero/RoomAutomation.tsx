@@ -2927,31 +2927,28 @@ export default function RoomAutomation() {
 							justifyContent: "space-between",
 							fontSize: "1.125rem",
 							fontWeight: 500,
+							lineHeight: "1",
 						}}
 					>
-						<p>{t("livingRoom")}</p>
+						<span>{t("livingRoom")}</span>
 						<div
 							style={{
 								display: "flex",
 								flexDirection: "column",
-								gap: "5px",
+								gap: "10px",
+								alignItems: "flex-end",
 							}}
 						>
-							<p style={{ textAlign: "right" }}>
-								{formattedHours}:{formattedMinutes} {period}
-							</p>
-							<p
+							<span
 								style={{
 									display: "flex",
 									justifyContent: "center",
 									alignItems: "center",
 								}}
 							>
-								<span>
-									<TemperatureHalfIcon size={20} />
-								</span>
-								<span>21.5°C</span>
-							</p>
+								{formattedHours}:{formattedMinutes} {period}
+							</span>
+							<span>21.5°C</span>
 						</div>
 					</div>
 					<p style={{ marginBottom: "5px" }}>{t("lightingScenes")}</p>

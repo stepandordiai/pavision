@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import LightingClient from "./LightingClient";
 import HeroParallax from "@/components/HeroParallax/HeroParallax";
 import ContactUsBanner from "@/components/ContactUsBanner/ContactUsBanner";
 import Faqs from "@/components/Faqs/Faqs";
+import LightingScenes from "@/components/LightingScenes/LightingScenes";
 import "./styles.scss";
 
 const PAGE = "lighting";
@@ -69,7 +69,20 @@ export default async function Lighting({
 			</section>
 			<section className="section">
 				<h2 className="section__title">{t("lighting.section1.heading")}</h2>
-				<LightingClient />
+				<div className="lightning-section-container">
+					<div>
+						<p>
+							Your body runs on a 24-hour cycle called a circadian rhythm.
+							Lighting affects one major aspect of it: your sleep-wake cycle.
+							Replicating natural light provided by the cycles of the sun with
+							artificial light can improve your mood, concentration, creativity,
+							and energy levels, as well as promote better sleep. This can be
+							accomplished using tunable LED light fixtures and technology such
+							as the Crestron SolarSync® photosensor.
+						</p>
+					</div>
+					<LightingScenes />
+				</div>
 				<div style={{ marginTop: "10px" }}>
 					{t.raw("lighting.section1.paragraphs").map((p: string, i: number) => (
 						<p key={i}>{p}</p>

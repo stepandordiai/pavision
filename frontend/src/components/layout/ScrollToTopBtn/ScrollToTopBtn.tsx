@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import ArrowUpIcon from "../icons/ArrowUpIcon";
+import ArrowUpIcon from "@/components/icons/ArrowUpIcon";
 import "./styles.scss";
 
 export default function ScrollToTopBtn() {

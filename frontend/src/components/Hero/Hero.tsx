@@ -16,11 +16,6 @@ export default async function Hero() {
 			<div className="hero-container">
 				<h1 className="hero__title">{t("hero.title")}</h1>
 				<p className="hero__desc">{t("hero.subtitle")}</p>
-				{/* <img
-					src="/loxone-partner.svg"
-					width={300}
-					alt="Loxone Silver Partner"
-				/> */}
 				<div
 					style={{
 						display: "flex",

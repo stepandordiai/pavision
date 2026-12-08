@@ -1,6 +1,6 @@
 # P&A Vision
 
-![P&A Vision hero screenshot](./docs/screenshots/pavision-ss-v1.png)
+![P&A Vision hero screenshot](./docs/screenshots/pavision-ss-hero-v4.png)
 
 ## Tech stack
 

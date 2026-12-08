@@ -7,6 +7,7 @@ import PauseIcon from "@/components/icons/PauseIcon";
 import SoundwaveIcon from "../icons/SoundwaveIcon";
 import LightingIcon from "../icons/LightingIcon";
 import WifiIcon from "../icons/WifiIcon";
+import LightingScenes from "../LightingScenes/LightingScenes";
 import "./styles.scss";
 
 const whatWeDo = [
@@ -71,35 +72,6 @@ const WhatWeDo = () => {
 			.catch(() => setIntroDone(true));
 	};
 
-	const data = [
-		{
-			state: t("home.whatWeDo.scenes.relax"),
-			imgSrc: "/what-we-do/scenes/relax-scene.png",
-		},
-		{
-			state: t("home.whatWeDo.scenes.cooking"),
-
-			imgSrc: "/what-we-do/scenes/cooking-scene.png",
-		},
-		{
-			state: t("home.whatWeDo.scenes.dinner"),
-
-			imgSrc: "/what-we-do/scenes/dinner-scene.png",
-		},
-		{
-			state: t("home.whatWeDo.scenes.party"),
-
-			imgSrc: "/what-we-do/scenes/party-scene.png",
-		},
-		{
-			state: t("home.whatWeDo.scenes.night"),
-
-			imgSrc: "/what-we-do/scenes/night-scene.png",
-		},
-	];
-
-	const [interiorState, setInteriorState] = useState(data[0]);
-
 	return (
 		<section className="section">
 			<h2 className="section__title what-we-do__heading">
@@ -149,66 +121,7 @@ const WhatWeDo = () => {
 									))}
 								</div>
 							</div>
-							{item.lightning && (
-								<div
-									style={{
-										width: "100%",
-										display: "flex",
-										flexDirection: "column",
-										gap: "10px",
-									}}
-								>
-									<div
-										style={{
-											flex: "1",
-										}}
-									>
-										<p
-											style={{
-												marginBottom: "10px",
-											}}
-										>
-											{t("home.whatWeDo.lightingScenes")}
-										</p>
-										<div
-											style={{
-												display: "flex",
-												gap: 5,
-												flexWrap: "wrap",
-											}}
-										>
-											{data.map((el, i) => {
-												return (
-													<button
-														key={i}
-														onClick={() => setInteriorState(el)}
-														className={`what-we-do__scene-btn ${interiorState.state === el.state ? "what-we-do__scene-btn--active" : ""}`}
-													>
-														{el.state}
-													</button>
-												);
-											})}
-										</div>
-									</div>
-									<div
-										style={{
-											overflow: "hidden",
-											borderRadius: 10,
-										}}
-									>
-										<img
-											style={{
-												width: "100%",
-												height: "100%",
-												objectFit: "cover",
-												objectPosition: "center",
-											}}
-											src={interiorState.imgSrc}
-											alt=""
-										/>
-									</div>
-								</div>
-							)}
+							{item.lightning && <LightingScenes />}
 							{item.audio && (
 								<div
 									style={{
