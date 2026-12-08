@@ -50,8 +50,7 @@
 	border-radius: 10px;
 
 	&--selected {
-		background: #00d9ff;
-		color: #000;
+		background: var(--secondary-clr);
 	}
 
 	&--past,
@@ -74,8 +73,7 @@
 	padding: 10px;
 
 	&--selected {
-		background: var(--primary-clr);
-		color: #000;
+		background: var(--secondary-clr);
 	}
 
 	&--booked {
@@ -102,8 +100,6 @@
 	align-items: center;
 	gap: 5px;
 }
-
-//
 
 .input-container {
 	display: flex;
@@ -167,17 +163,17 @@
 			opacity: 1;
 		}
 	}
-}
 
-.input-container--active {
-	&::after {
-		transform: scaleX(1);
-	}
+	&--active {
+		&::after {
+			transform: scaleX(1);
+		}
 
-	label {
-		transform: translateY(-20px);
-		color: rgba(255, 255, 255, 0.5);
-		font-size: 14px;
+		label {
+			transform: translateY(-20px);
+			color: rgba(255, 255, 255, 0.5);
+			font-size: 14px;
+		}
 	}
 }
 

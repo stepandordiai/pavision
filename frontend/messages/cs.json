@@ -1868,7 +1868,9 @@
 		},
 		"selected": "vybráno",
 		"pickADateHint": "Vyberte datum v kalendáři a zobrazte dostupné časy",
-		"availableHours": "Dostupné časy"
+		"availableHours": "Dostupné časy",
+		"successTitle": "Žádost o konzultaci odeslána",
+		"success": "Děkujeme! Vaši žádost o schůzku jsme přijali a brzy se vám ozveme, abychom potvrdili termín."
 	},
 
 	"footer": {

@@ -8,6 +8,7 @@ import { useLocale } from "next-intl";
 import CalendarIcon from "@/components/icons/CalendarIcon";
 import Breadcrumbs from "@/components/common/Breadcrumbs/Breadcrumbs";
 import { useTranslations } from "next-intl";
+import classNames from "classnames";
 
 const WEEKDAY_SLOTS = [
 	"8:00",
@@ -114,7 +115,9 @@ export default function AppointmentClient() {
 		setError(null);
 	};
 
-	const handleSubmit = async () => {
+	const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+		e.preventDefault();
+
 		if (!selectedDate || !selectedSlot) return;
 		if (!form.name.trim() || !form.tel.trim()) {
 			setError("Please fill in your name and phone number.");
@@ -169,7 +172,6 @@ export default function AppointmentClient() {
 		setSuccess(true);
 	};
 
-	// calendar grid
 	const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
 	const firstDay = new Date(viewYear, viewMonth, 1).getDay();
 	const startOffset = firstDay === 0 ? 6 : firstDay - 1;
@@ -186,15 +188,6 @@ export default function AppointmentClient() {
 		: null;
 
 	const slots = selectedDate ? getSlots(selectedDate) : WEEKDAY_SLOTS;
-
-	// const pathRef = useRef<SVGPathElement>(null);
-
-	// useEffect(() => {
-	// 	if (!pathRef) return;
-	// 	const len = pathRef.current?.getTotalLength();
-
-	// 	console.log(len);
-	// }, [success]);
 
 	return (
 		<>
@@ -224,7 +217,6 @@ export default function AppointmentClient() {
 								}
 							`}</style>
 								<path
-									// ref={pathRef}
 									className="check"
 									d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425z"
 									stroke="#fff"
@@ -232,7 +224,9 @@ export default function AppointmentClient() {
 								/>
 							</svg>
 						</div>
-						<h2 className="apt-success__title">Consultation booked</h2>
+						<h2 className="apt-success__title">
+							{t("appointment.successTitle")}
+						</h2>
 						<strong className="appointment-success-date">
 							{selectedDate?.toLocaleDateString(locale, {
 								weekday: "long",
@@ -242,9 +236,7 @@ export default function AppointmentClient() {
 							})}{" "}
 							at {selectedSlot}
 						</strong>
-						<p className="apt-success__sub">
-							We will contact you as soon as possible!
-						</p>
+						<p className="apt-success__sub">{t("appointment.success")}</p>
 						<button
 							className="appointment__close-btn"
 							onClick={() => {
@@ -254,11 +246,13 @@ export default function AppointmentClient() {
 								setForm(EMPTY_FORM);
 							}}
 						>
-							Close
+							✕
 						</button>
 					</div>
 					<div
-						className={`appointment-success-curtain ${success ? "appointment-success-curtain--active" : ""}`}
+						className={classNames("appointment-success-curtain", {
+							"appointment-success-curtain--active": success,
+						})}
 					></div>
 				</>
 			)}
@@ -325,6 +319,7 @@ export default function AppointmentClient() {
 												month: "long",
 											})}
 											aria-pressed={isSelected}
+											type="button"
 										>
 											{day}
 										</button>
@@ -350,7 +345,7 @@ export default function AppointmentClient() {
 										style={{
 											width: "20px",
 											height: "20px",
-											background: "#00d9ff",
+											background: "var(--secondary-clr)",
 											display: "inline-block",
 											borderRadius: "50%",
 										}}
@@ -393,6 +388,7 @@ export default function AppointmentClient() {
 														setError(null);
 													}}
 													aria-pressed={isSelected}
+													type="button"
 												>
 													{slot}
 												</button>
@@ -401,10 +397,8 @@ export default function AppointmentClient() {
 									</div>
 								)}
 							</div>
-
-							{/* Form */}
 							{selectedSlot && (
-								<div className="calendar-form">
+								<form onSubmit={handleSubmit} className="calendar-form">
 									<p className="calendar-form-summary">
 										<CalendarIcon />
 										{dateLabel} at {selectedSlot}
@@ -417,51 +411,65 @@ export default function AppointmentClient() {
 										}}
 									>
 										<div
-											className={`input-container ${form.name != "" ? "input-container--active" : ""}`}
+											className={classNames("input-container", {
+												"input-container--active": form.name,
+											})}
 										>
-											<label className="apt-form__label" htmlFor="apt-name">
+											<label
+												className="apt-form__label"
+												htmlFor="appointmentName"
+											>
 												{t("contacts.name")}
 											</label>
 											<input
-												id="apt-name"
+												id="appointmentName"
 												type="text"
-												placeholder="Jan Novák"
 												value={form.name}
 												onChange={(e) =>
 													setForm((p) => ({ ...p, name: e.target.value }))
 												}
 												disabled={success}
+												required
 											/>
 										</div>
 										<div
-											className={`input-container ${form.tel != "" ? "input-container--active" : ""}`}
+											className={classNames("input-container", {
+												"input-container--active": form.tel,
+											})}
 										>
-											<label className="apt-form__label" htmlFor="apt-phone">
+											<label
+												className="apt-form__label"
+												htmlFor="appointmentTel"
+											>
 												{t("contacts.tel")}
 											</label>
 											<input
-												id="apt-phone"
+												id="appointmentTel"
 												className="apt-form__input"
 												type="tel"
-												placeholder="+420 123 456 789"
 												value={form.tel}
 												onChange={(e) =>
 													setForm((p) => ({ ...p, tel: e.target.value }))
 												}
 												disabled={success}
+												required
 											/>
 										</div>
 										<div
-											className={`input-container ${form.email != "" ? "input-container--active" : ""}`}
+											className={classNames("input-container", {
+												"input-container--active": form.email,
+											})}
 										>
-											<label className="apt-form__label" htmlFor="apt-phone">
-												Email
+											<label
+												className="apt-form__label"
+												htmlFor="appointmentEmail"
+											>
+												Email ({t("contacts.optional")})
 											</label>
 											<input
-												id="apt-phone"
+												id="appointmentEmail"
 												className="apt-form__input"
 												type="email"
-												placeholder="+420 123 456 789"
 												value={form.email}
 												onChange={(e) =>
 													setForm((p) => ({ ...p, email: e.target.value }))
@@ -470,15 +478,19 @@ export default function AppointmentClient() {
 											/>
 										</div>
 										<div
-											className={`input-container ${form.message != "" ? "input-container--active" : ""}`}
+											className={classNames("input-container", {
+												"input-container--active": form.message,
+											})}
 										>
-											<label className="apt-form__label" htmlFor="apt-msg">
-												{t("contacts.message")}
+											<label
+												className="apt-form__label"
+												htmlFor="appointmentMessage"
+											>
+												{t("contacts.message")} ({t("contacts.optional")})
 											</label>
 											<textarea
-												id="apt-msg"
+												id="appointmentMessage"
 												className="textarea"
-												placeholder="Tell us about your project..."
 												rows={3}
 												value={form.message}
 												onChange={(e) =>
@@ -491,14 +503,14 @@ export default function AppointmentClient() {
 									{error && <p className="apt-form__error">{error}</p>}
 									<button
 										className="calendar-submit-btn"
-										onClick={handleSubmit}
+										type="submit"
 										disabled={loading}
 									>
 										{loading
 											? `${t("contacts.loading")}...`
 											: t("contacts.submit")}
 									</button>
-								</div>
+								</form>
 							)}
 						</div>
 					</div>

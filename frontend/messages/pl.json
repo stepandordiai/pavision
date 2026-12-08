@@ -1868,7 +1868,9 @@
 
 		"selected": "wybrano",
 		"pickADateHint": "Wybierz datę w kalendarzu, aby zobaczyć wolne godziny",
-		"availableHours": "Wolne godziny"
+		"availableHours": "Wolne godziny",
+		"successTitle": "Prośba o konsultację wysłana",
+		"success": "Dziękujemy! Otrzymaliśmy Twoją prośbę o spotkanie i wkrótce skontaktujemy się z Tobą, aby potwierdzić termin."
 	},
 	"footer": {
 		"allRightsReserved": "Wszelkie prawa zastrzeżone.",

@@ -1864,7 +1864,9 @@
 
 		"selected": "selected",
 		"pickADateHint": "Pick a date on the calendar to see available hours",
-		"availableHours": "Available hours"
+		"availableHours": "Available hours",
+		"successTitle": "Consultation request sent",
+		"success": "Thank you! We've received your appointment request and will contact you shortly to confirm the time."
 	},
 	"footer": {
 		"allRightsReserved": "All rights reserved.",

@@ -1868,7 +1868,9 @@
 
 		"selected": "ausgewählt",
 		"pickADateHint": "Wählen Sie ein Datum im Kalender, um verfügbare Zeiten zu sehen",
-		"availableHours": "Verfügbare Zeiten"
+		"availableHours": "Verfügbare Zeiten",
+		"successTitle": "Beratungsanfrage gesendet",
+		"success": "Vielen Dank! Wir haben Ihre Terminanfrage erhalten und melden uns in Kürze, um den Termin zu bestätigen."
 	},
 	"footer": {
 		"allRightsReserved": "Alle Rechte vorbehalten.",

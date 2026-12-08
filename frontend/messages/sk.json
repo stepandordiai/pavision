@@ -1867,7 +1867,9 @@
 
 		"selected": "vybrané",
 		"pickADateHint": "Vyberte dátum v kalendári a zobrazia sa voľné hodiny",
-		"availableHours": "Voľné hodiny"
+		"availableHours": "Voľné hodiny",
+		"successTitle": "Žiadosť o konzultáciu odoslaná",
+		"success": "Ďakujeme! Vašu žiadosť o stretnutie sme prijali a čoskoro sa vám ozveme, aby sme potvrdili termín."
 	},
 	"footer": {
 		"allRightsReserved": "Všetky práva vyhradené.",
