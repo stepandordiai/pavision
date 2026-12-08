@@ -134,9 +134,9 @@ export default async function Home({
 				<ProgrammingServices />
 				<OurSolutions />
 				<WhatWeDo />
-				<Testimonials />
 				<Technologies />
 				<Brands />
+				<Testimonials />
 				<ContactUsBanner />
 			</main>
 		</>

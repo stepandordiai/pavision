@@ -2938,9 +2938,7 @@ export default function RoomAutomation() {
 							}}
 						>
 							<p style={{ textAlign: "right" }}>
-								{formattedHours}
-								<span className={styles["panel-time-colon"]}>:</span>
-								{formattedMinutes} {period}
+								{formattedHours}:{formattedMinutes} {period}
 							</p>
 							<p
 								style={{
