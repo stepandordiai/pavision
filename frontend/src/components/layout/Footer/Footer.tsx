@@ -201,7 +201,7 @@ const Footer = () => {
 						className={`footer-nav__link ${pathname === "/privacy-policy" ? "footer-nav__link--active" : ""}`}
 						href="/privacy-policy"
 					>
-						{t("footer.privacyPolicy")}
+						{t("nav.privacyPolicy")}
 					</TransitionLink>
 					<p style={{ marginLeft: "auto" }}>
 						Website created by{" "}

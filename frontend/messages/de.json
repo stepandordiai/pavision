@@ -13,9 +13,11 @@
 		"lighting": "Beleuchtung",
 		"climate": "Klima",
 		"cinemaAndVideo": "Video & Heimkino",
-		"loxonePartnerAlt": "P&A Vision – zertifizierter Loxone Silver Partner"
+		"loxonePartnerAlt": "P&A Vision – zertifizierter Loxone Silver Partner",
+		"privacyPolicy": "Datenschutzerklärung"
 	},
 
+	"privacyConsent": "Mit dem Absenden dieses Formulars stimmen Sie der Verarbeitung der von Ihnen angegebenen personenbezogenen Daten gemäß unserer <link>Datenschutzerklärung</link> zu.",
 	"homeTitle": "Startseite",
 	"aboutUsTitle": "Über uns",
 	"productsTitle": "Produkte",
@@ -1874,8 +1876,7 @@
 	},
 	"footer": {
 		"allRightsReserved": "Alle Rechte vorbehalten.",
-		"followUs": "Folgen Sie uns",
-		"privacyPolicy": "Datenschutzerklärung"
+		"followUs": "Folgen Sie uns"
 	},
 
 	"notFound": {

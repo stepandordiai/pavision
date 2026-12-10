@@ -13,9 +13,11 @@
 		"lighting": "Osvetlenie",
 		"climate": "Klíma",
 		"cinemaAndVideo": "Video a kino",
-		"loxonePartnerAlt": "P&A Vision – certifikovaný Loxone Silver Partner"
+		"loxonePartnerAlt": "P&A Vision – certifikovaný Loxone Silver Partner",
+		"privacyPolicy": "Ochrana osobných údajov"
 	},
 
+	"privacyConsent": "Odoslaním tohto formulára súhlasíte so spracovaním osobných údajov, ktoré poskytnete, v súlade s našimi <link>Zásadami ochrany osobných údajov</link>.",
 	"homeTitle": "Domov",
 	"aboutUsTitle": "O nás",
 	"productsTitle": "Produkty",
@@ -1873,8 +1875,7 @@
 	},
 	"footer": {
 		"allRightsReserved": "Všetky práva vyhradené.",
-		"followUs": "Sledujte nás",
-		"privacyPolicy": "Ochrana osobných údajov"
+		"followUs": "Sledujte nás"
 	},
 
 	"notFound": {

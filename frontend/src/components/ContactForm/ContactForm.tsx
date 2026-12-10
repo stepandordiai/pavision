@@ -14,7 +14,7 @@ const INIT_FORM = {
 };
 
 export default function ContactForm() {
-	const t = useTranslations("contacts");
+	const t = useTranslations();
 
 	const [formError, setFormError] = useState<string | null>(null);
 	const [loading, setLoading] = useState(false);
@@ -61,12 +61,14 @@ export default function ContactForm() {
 
 	return (
 		<form onSubmit={createClient} className="form">
-			<h2 style={{ fontSize: "22px", fontWeight: 500 }}>{t("title")}</h2>
+			<h2 style={{ fontSize: "22px", fontWeight: 500 }}>
+				{t("contacts.title")}
+			</h2>
 			{formError && <span style={{ color: "red" }}>{formError}</span>}
 			<div
 				className={`input-container ${form.name !== "" ? "input-container--active" : ""}`}
 			>
-				<label htmlFor="name">{t("name")}</label>
+				<label htmlFor="name">{t("contacts.name")}</label>
 				<input
 					onChange={(e) => handleForm(e.target.name, e.target.value)}
 					value={form.name}
@@ -81,7 +83,7 @@ export default function ContactForm() {
 			<div
 				className={`input-container ${form.tel !== "" ? "input-container--active" : ""}`}
 			>
-				<label htmlFor="tel">{t("tel")}</label>
+				<label htmlFor="tel">{t("contacts.tel")}</label>
 				<input
 					onChange={(e) => handleForm(e.target.name, e.target.value)}
 					value={form.tel}
@@ -96,7 +98,7 @@ export default function ContactForm() {
 			<div
 				className={`input-container ${form.email !== "" ? "input-container--active" : ""}`}
 			>
-				<label htmlFor="email">Email ({t("optional")})</label>
+				<label htmlFor="email">Email ({t("contacts.optional")})</label>
 				<input
 					onChange={(e) => handleForm(e.target.name, e.target.value)}
 					value={form.email}
@@ -112,7 +114,7 @@ export default function ContactForm() {
 				className={`input-container ${form.message !== "" ? "input-container--active" : ""}`}
 			>
 				<label htmlFor="message">
-					{t("message")} ({t("optional")})
+					{t("contacts.message")} ({t("contacts.optional")})
 				</label>
 				<textarea
 					onChange={(e) => handleForm(e.target.name, e.target.value)}
@@ -127,15 +129,20 @@ export default function ContactForm() {
 				<span className="input-indicator">{form.message.length} / 600</span>
 			</div>
 			<button className="form__btn" type="submit" disabled={success}>
-				{loading ? t("loading") : success ? t("success") : t("submit")}
+				{loading
+					? t("contacts.loading")
+					: success
+						? t("contacts.success")
+						: t("contacts.submit")}
 			</button>
 			<p>
-				By submitting this form, you agree to the processing of the personal
-				data you provide in accordance with our{" "}
-				<Link className="link" href="/privacy-policy">
-					Privacy Policy
-				</Link>
-				.
+				{t.rich("privacyConsent", {
+					link: (chunks) => (
+						<Link className="link" href="/privacy-policy">
+							{chunks}
+						</Link>
+					),
+				})}
 			</p>
 		</form>
 	);
