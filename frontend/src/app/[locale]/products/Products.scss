@@ -168,6 +168,10 @@
 	background: var(--secondary-clr);
 	padding: 10px;
 	border-radius: 10px;
+
+	&:disabled {
+		opacity: 0.5;
+	}
 }
 
 .filter__close-btn {

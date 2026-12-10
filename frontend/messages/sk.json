@@ -126,7 +126,16 @@
 		},
 		"relatedProducts": "Mohlo by vás zaujímať",
 		"askForPricing": "Zistiť cenu",
-		"findOutMore": "Zistiť viac"
+		"findOutMore": "Zistiť viac",
+		"filter": "Filter",
+		"brand": "Značka",
+		"category": "Kategória",
+		"resetFilters": "Zrušiť filtre",
+		"close": "Zavrieť",
+		"bundles": "Sady",
+		"crestronModules": "Moduly Crestron",
+		"all": "Všetko",
+		"noResults": "Žiadne produkty nezodpovedajú zvoleným filtrom."
 	},
 
 	"lighting": {

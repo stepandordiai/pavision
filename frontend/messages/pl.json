@@ -126,7 +126,16 @@
 		},
 		"relatedProducts": "Może Cię zainteresować",
 		"askForPricing": "Zapytaj o cenę",
-		"findOutMore": "Dowiedz się więcej"
+		"findOutMore": "Dowiedz się więcej",
+		"filter": "Filtr",
+		"brand": "Marka",
+		"category": "Kategoria",
+		"resetFilters": "Resetuj filtry",
+		"close": "Zamknij",
+		"bundles": "Zestawy",
+		"crestronModules": "Moduły Crestron",
+		"all": "Wszystkie",
+		"noResults": "Żadne produkty nie pasują do wybranych filtrów."
 	},
 
 	"lighting": {
