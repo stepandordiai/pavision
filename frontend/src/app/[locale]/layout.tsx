@@ -3,7 +3,6 @@ import { type Metadata } from "next";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import Header from "@/components/layout/Header/Header";
 import Footer from "@/components/layout/Footer/Footer";
-// import Banner from "@/components/Banner/Banner";
 import ScrollToTop from "@/utils/ScrollToTop";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
@@ -12,6 +11,7 @@ import { TransitionProvider } from "@/providers/TransitionProvider";
 import ScrollToTopBtn from "@/components/layout/ScrollToTopBtn/ScrollToTopBtn";
 import FloatContact from "@/components/FloatContact/FloatContact";
 import { setRequestLocale } from "next-intl/server";
+import CookiesBanner from "@/components/CookiesBanner/CookiesBanner";
 import "@/scss/globals.scss";
 
 const poppins = Poppins({
@@ -146,7 +146,7 @@ export default async function LocaleLayout({
 				<ScrollToTopBtn />
 				<FloatContact />
 				<NextIntlClientProvider locale={locale}>
-					{/* <Banner /> */}
+					<CookiesBanner />
 					<TransitionProvider>
 						<Header />
 						{children}

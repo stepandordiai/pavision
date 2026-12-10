@@ -32,13 +32,13 @@ const pages = [
 		path: "/products",
 		changeFrequency: "monthly",
 		priority: 0.6,
-		lastModified: "2026-12-08",
+		lastModified: "2026-12-10",
 	},
 	{
 		path: "/contacts",
 		changeFrequency: "monthly",
 		priority: 0.6,
-		lastModified: "2026-12-08",
+		lastModified: "2026-12-10",
 	},
 	{
 		path: "/appointment",

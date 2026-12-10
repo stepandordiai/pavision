@@ -1891,5 +1891,12 @@
 	"notFound": {
 		"heading": "Nie znaleziono strony",
 		"backHome": "Wróć na stronę główną"
+	},
+
+	"cookiesBanner": {
+		"heading": "Używamy plików cookie",
+		"description": "Używamy plików cookie, aby zapewnić prawidłowe działanie strony i zrozumieć, w jaki sposób odwiedzający z niej korzystają, dzięki czemu możemy ją ulepszać. Możesz zaakceptować wszystkie pliki cookie lub kontynuować korzystanie wyłącznie z niezbędnych plików cookie.",
+		"reject": "Odrzuć",
+		"accept": "Akceptuj"
 	}
 }

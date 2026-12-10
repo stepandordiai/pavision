@@ -1887,5 +1887,12 @@
 	"notFound": {
 		"heading": "Page not found",
 		"backHome": "Return to home"
+	},
+
+	"cookiesBanner": {
+		"heading": "We use cookies",
+		"description": "We use cookies to keep this website running and to understand how visitors use it, so we can improve it. You can accept all cookies or continue with only the essential ones.",
+		"reject": "Reject",
+		"accept": "Accept"
 	}
 }

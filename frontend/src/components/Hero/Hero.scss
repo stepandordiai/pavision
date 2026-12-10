@@ -18,16 +18,16 @@
 .hero__title {
 	font-size: clamp(2rem, 6vw, 5rem);
 	font-weight: 700;
-	opacity: 0;
-	animation: animateHeader 1s forwards;
+	// opacity: 0;
+	// animation: animateHeader 1s forwards;
 	text-align: center;
 }
 
 .hero__desc {
 	font-size: clamp(1.125rem, 2vw, 1.5rem);
 	font-weight: 500;
-	opacity: 0;
-	animation: animateHeader 1s forwards;
+	// opacity: 0;
+	// animation: animateHeader 1s forwards;
 	text-align: center;
 	width: min(100%, 1000px);
 	background: rgba(0, 0, 0, 0.2);
@@ -93,9 +93,9 @@
 	align-items: center;
 	align-self: flex-start;
 	gap: 10px;
-	opacity: 0;
+	// opacity: 0;
 	margin-top: 0;
-	animation: animateHeader 1s forwards;
+	// animation: animateHeader 1s forwards;
 
 	&::before {
 		content: "";
@@ -141,8 +141,8 @@
 	background: rgba(0, 0, 0, 0.2);
 	border-radius: 10px;
 	padding: 10px;
-	opacity: 0;
-	animation: animateHeader 1s forwards;
+	// opacity: 0;
+	// animation: animateHeader 1s forwards;
 
 	&::before {
 		position: absolute;
@@ -162,11 +162,11 @@
 	}
 }
 
-@keyframes animateHeader {
-	to {
-		opacity: 1;
-	}
-}
+// @keyframes animateHeader {
+// 	to {
+// 		opacity: 1;
+// 	}
+// }
 
 .hero-scroll {
 	position: absolute;

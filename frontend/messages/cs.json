@@ -1892,5 +1892,12 @@
 	"notFound": {
 		"heading": "Stránka nenalezena",
 		"backHome": "Zpět na úvod"
+	},
+
+	"cookiesBanner": {
+		"heading": "Používáme cookies",
+		"description": "Používáme cookies, aby tento web správně fungoval a abychom porozuměli tomu, jak jej návštěvníci používají, a mohli jej tak vylepšovat. Můžete přijmout všechny cookies nebo pokračovat pouze s nezbytnými cookies.",
+		"reject": "Odmítnout",
+		"accept": "Přijmout"
 	}
 }

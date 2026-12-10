@@ -116,8 +116,8 @@ main {
 	align-self: flex-start;
 	gap: 10px;
 	margin-top: 10px;
-	opacity: 0;
-	animation: animateHeader 1s forwards;
+	// opacity: 0;
+	// animation: animateHeader 1s forwards;
 
 	&::before {
 		content: "";
