@@ -9,7 +9,7 @@ import { routing } from "@/i18n/routing";
 import { BASE_URL } from "@/lib/constants";
 import { TransitionProvider } from "@/providers/TransitionProvider";
 import ScrollToTopBtn from "@/components/layout/ScrollToTopBtn/ScrollToTopBtn";
-import FloatContact from "@/components/FloatContact/FloatContact";
+import FloatContact from "@/components/layout/FloatContact/FloatContact";
 import { setRequestLocale } from "next-intl/server";
 import CookiesBanner from "@/components/CookiesBanner/CookiesBanner";
 import "@/scss/globals.scss";

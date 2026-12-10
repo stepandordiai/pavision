@@ -1,3 +1,5 @@
+@use "@/scss/mixins" as *;
+
 .hero {
 	position: relative;
 	z-index: 1;
@@ -18,21 +20,16 @@
 .hero__title {
 	font-size: clamp(2rem, 6vw, 5rem);
 	font-weight: 700;
-	// opacity: 0;
-	// animation: animateHeader 1s forwards;
 	text-align: center;
 }
 
 .hero__desc {
 	font-size: clamp(1.125rem, 2vw, 1.5rem);
 	font-weight: 500;
-	// opacity: 0;
-	// animation: animateHeader 1s forwards;
 	text-align: center;
 	width: min(100%, 1000px);
-	background: rgba(0, 0, 0, 0.2);
-	-webkit-backdrop-filter: blur(10px);
-	backdrop-filter: blur(10px);
+	background: var(--dark-tp-clr);
+	@include glass-effect;
 	padding: 10px;
 	border-radius: 10px;
 }
@@ -43,7 +40,7 @@
 	inset: 0;
 	width: 100%;
 	height: 100%;
-	background: rgba(0, 0, 0, 0.2);
+	background: var(--dark-tp-clr);
 	pointer-events: none;
 }
 
@@ -69,9 +66,8 @@
 }
 
 .hero-sec-btn {
-	-webkit-backdrop-filter: blur(25px);
-	backdrop-filter: blur(25px);
-	background: rgba(0, 0, 0, 0.2);
+	background: var(--dark-tp-clr);
+	@include glass-effect;
 	border-radius: 10px;
 	padding: 10px;
 
@@ -93,9 +89,7 @@
 	align-items: center;
 	align-self: flex-start;
 	gap: 10px;
-	// opacity: 0;
 	margin-top: 0;
-	// animation: animateHeader 1s forwards;
 
 	&::before {
 		content: "";
@@ -131,48 +125,4 @@
 	.hero-container {
 		margin-bottom: 200px;
 	}
-}
-
-.hero-technology-btn {
-	position: relative;
-	display: flex;
-	-webkit-backdrop-filter: blur(25px);
-	backdrop-filter: blur(25px);
-	background: rgba(0, 0, 0, 0.2);
-	border-radius: 10px;
-	padding: 10px;
-	// opacity: 0;
-	// animation: animateHeader 1s forwards;
-
-	&::before {
-		position: absolute;
-		top: 0;
-		left: 0;
-		z-index: -1;
-		content: "";
-		width: 100%;
-		height: 100%;
-		background: #000;
-		transform: scaleX(0);
-		transform-origin: left;
-	}
-
-	&--active {
-		background: rgb(0, 0, 0);
-	}
-}
-
-// @keyframes animateHeader {
-// 	to {
-// 		opacity: 1;
-// 	}
-// }
-
-.hero-scroll {
-	position: absolute;
-	left: 50%;
-	bottom: 20px;
-	color: #fff;
-	font-weight: 200;
-	transform: translateX(-50%);
 }

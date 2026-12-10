@@ -1898,5 +1898,227 @@
 		"description": "Wir verwenden Cookies, damit diese Website ordnungsgemäß funktioniert und um zu verstehen, wie Besucher sie nutzen, damit wir sie verbessern können. Sie können alle Cookies akzeptieren oder nur mit den erforderlichen Cookies fortfahren.",
 		"reject": "Ablehnen",
 		"accept": "Akzeptieren"
+	},
+
+	"privacyPolicy": {
+		"meta": {
+			"title": "Datenschutzerklärung",
+			"description": "So erhebt, nutzt und schützt P&A Vision s.r.o. personenbezogene Daten auf pavision.cz und bei Smart-Home-Leistungen, und Ihre Rechte nach der DSGVO."
+		},
+		"title": "Datenschutzerklärung",
+		"updated": "Zuletzt aktualisiert: 10. Dezember 2026",
+		"labels": {
+			"name": "Unternehmen",
+			"address": "Adresse",
+			"companyId": "Firmen-ID (IČO)",
+			"email": "E-Mail",
+			"phone": "Telefon"
+		},
+		"sections": [
+			{
+				"id": "introduction",
+				"title": "Einleitung",
+				"intro": [
+					"P&A Vision s.r.o. („wir“, „uns“, „unser“) plant, installiert und programmiert Smart-Home- sowie Audio-Video-Systeme, darunter Automatisierung, Beleuchtung, Klima, Sicherheit und Kamerasysteme. Diese Datenschutzerklärung erläutert, welche personenbezogenen Daten wir verarbeiten, wenn Sie pavision.cz besuchen, uns kontaktieren, eine Beratung anfragen oder unsere Leistungen nutzen, warum wir sie verarbeiten und welche Rechte Sie haben.",
+					"Wir verarbeiten personenbezogene Daten gemäß der Verordnung (EU) 2016/679 (DSGVO) und dem tschechischen Gesetz Nr. 110/2019 Slg. über die Verarbeitung personenbezogener Daten."
+				]
+			},
+			{
+				"id": "controller",
+				"title": "Verantwortlicher",
+				"intro": [
+					"Verantwortlicher für Ihre personenbezogenen Daten ist das folgende Unternehmen. Bei Fragen zum Umgang mit personenbezogenen Daten erreichen Sie uns über diese Kontaktdaten."
+				]
+			},
+			{
+				"id": "data",
+				"title": "Welche Daten wir erheben",
+				"intro": [
+					"Je nachdem, wie Sie unsere Website und unsere Leistungen nutzen, verarbeiten wir folgende personenbezogene Daten:"
+				],
+				"groups": [
+					{
+						"title": "Kontakt- und Anfragedaten",
+						"items": [
+							"Vollständiger Name und Telefonnummer, die Sie in unserem Kontaktformular angeben (Pflichtfelder)",
+							"E-Mail-Adresse und Inhalt Ihrer Nachricht, die im Formular optional sind",
+							"Weitere Angaben, die Sie uns bei der weiteren Kommunikation mitteilen, zum Beispiel zu Ihrer Immobilie oder Ihrem Projekt"
+						]
+					},
+					{
+						"title": "Projekt- und Servicedaten",
+						"items": [
+							"Angaben zur Immobilie, die für Planung und Installation relevant sind (Grundrisse, Räume, vorhandene Elektroinstallation und Geräte)",
+							"Konfigurationen von Smart-Home-Geräten und Servicehistorie",
+							"Diagnose- und Systemnutzungsdaten bei Fernwartung, nur soweit zutreffend",
+							"Rechnungsdaten wie Firmenname, Rechnungsadresse sowie Firmen- oder USt-ID"
+						]
+					},
+					{
+						"title": "Technische Daten",
+						"items": [
+							"IP-Adresse, Browsertyp und -version, Betriebssystem und Geräteinformationen",
+							"Besuchte Seiten, verweisende Seite sowie Datum und Uhrzeit des Zugriffs",
+							"Daten aus Cookies und ähnlichen Technologien (siehe Abschnitt Cookies)"
+						]
+					},
+					{
+						"title": "Daten von Sicherheitssystemen (falls zutreffend)",
+						"items": [
+							"Konfiguration von Kamera- und Zutrittssystemen",
+							"Zugriffsprotokolle und Systemdiagnose",
+							"Auf Videoaufzeichnungen greifen wir nicht zu, es sei denn, Sie stimmen ausdrücklich zu, zum Beispiel zur Lösung eines Supportfalls"
+						]
+					}
+				],
+				"outro": [
+					"Wir erheben nicht absichtlich besondere Kategorien personenbezogener Daten (z. B. Gesundheitsdaten), und unsere Leistungen richten sich nicht an Kinder."
+				]
+			},
+			{
+				"id": "purposes",
+				"title": "Wie wir Ihre Daten nutzen und Rechtsgrundlagen",
+				"intro": [
+					"Wir verarbeiten personenbezogene Daten nur für bestimmte Zwecke und nur, wenn eine Rechtsgrundlage nach Art. 6 DSGVO besteht:"
+				],
+				"items": [
+					"Beantwortung von Anfragen, Vereinbarung von Beratungsterminen und Erstellung von Angeboten: Maßnahmen auf Ihre Anfrage vor Vertragsschluss oder unser berechtigtes Interesse, Ihnen zu antworten (Art. 6 Abs. 1 lit. b und f).",
+					"Planung, Installation, Programmierung und Betreuung Ihres Systems einschließlich Gewährleistung und Service: Vertragserfüllung (Art. 6 Abs. 1 lit. b).",
+					"Rechnungsstellung, Buchhaltung und steuerliche Pflichten: rechtliche Verpflichtung (Art. 6 Abs. 1 lit. c).",
+					"Sicherheit unserer Website und Systeme, Missbrauchs- und Betrugsprävention sowie Verbesserung unserer Leistungen: berechtigte Interessen (Art. 6 Abs. 1 lit. f).",
+					"Analyse- und Marketing-Cookies sowie Marketingnachrichten, die eine Einwilligung erfordern: Ihre Einwilligung (Art. 6 Abs. 1 lit. a), die Sie jederzeit widerrufen können.",
+					"Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen: berechtigte Interessen (Art. 6 Abs. 1 lit. f)."
+				],
+				"outro": [
+					"Felder in unseren Formularen, die nicht als optional gekennzeichnet sind, benötigen wir zur Bearbeitung Ihrer Anfrage. Ohne diese Angaben können wir Ihnen unter Umständen nicht antworten."
+				]
+			},
+			{
+				"id": "cookies",
+				"title": "Cookies und ähnliche Technologien",
+				"intro": [
+					"Unsere Website verwendet Cookies und ähnliche Technologien. Sie lassen sich in folgende Kategorien einteilen:"
+				],
+				"items": [
+					"Unbedingt erforderlich: notwendig für den Betrieb der Website und um Ihre Sprachauswahl zu speichern. Hierfür ist keine Einwilligung erforderlich.",
+					"Analyse: helfen uns zu verstehen, wie die Website genutzt wird, damit wir sie verbessern können. Nur mit Ihrer Einwilligung.",
+					"Marketing: dienen der Messung und Personalisierung von Werbung, zum Beispiel in sozialen Netzwerken. Nur mit Ihrer Einwilligung."
+				],
+				"outro": [
+					"Ihre Einwilligung können Sie jederzeit in den Cookie-Einstellungen unserer Website ändern oder widerrufen, und Cookies können Sie in den Einstellungen Ihres Browsers blockieren oder löschen. Das Blockieren einiger Cookies kann die Funktion der Website beeinträchtigen."
+				]
+			},
+			{
+				"id": "sharing",
+				"title": "An wen wir Daten weitergeben",
+				"intro": [
+					"Wir verkaufen keine personenbezogenen Daten. Wir geben sie nur weiter, wenn es notwendig ist, und ausschließlich an:"
+				],
+				"items": [
+					"Installationspartner, Subunternehmer und Techniker, die an Ihrem Projekt arbeiten",
+					"IT-Dienstleister, etwa für Website-Hosting, Datenbank, E-Mail und Cloud-Dienste, die als unsere Auftragsverarbeiter tätig sind",
+					"Buchhalter sowie Steuer- und Rechtsberater",
+					"Hersteller und Distributoren der von uns installierten Systeme, soweit für Gewährleistung, Registrierung oder technischen Support erforderlich",
+					"Behörden, Gerichte und sonstige Stellen, wenn das Gesetz es verlangt"
+				],
+				"outro": [
+					"Unsere Auftragsverarbeiter sind durch Auftragsverarbeitungsverträge nach Art. 28 DSGVO gebunden und dürfen Daten nur auf unsere Weisung verarbeiten."
+				]
+			},
+			{
+				"id": "transfers",
+				"title": "Datenübermittlung in Drittländer",
+				"intro": [
+					"Einige unserer Dienstleister verarbeiten Daten möglicherweise außerhalb des Europäischen Wirtschaftsraums (EWR), zum Beispiel in den USA. In diesem Fall stellen wir sicher, dass die Übermittlung geschützt ist durch:"
+				],
+				"items": [
+					"einen Angemessenheitsbeschluss der Europäischen Kommission, einschließlich des EU-US Data Privacy Framework für zertifizierte Anbieter",
+					"von der Europäischen Kommission genehmigte Standardvertragsklauseln, gegebenenfalls ergänzt durch zusätzliche Garantien"
+				]
+			},
+			{
+				"id": "retention",
+				"title": "Speicherdauer",
+				"intro": [
+					"Wir speichern personenbezogene Daten nur so lange, wie es für den jeweiligen Zweck erforderlich ist:"
+				],
+				"items": [
+					"Anfragen und Angebote ohne Vertragsabschluss: bis zu 12 Monate nach unserem letzten Kontakt.",
+					"Verträge und Projektdokumentation: für die Vertragslaufzeit und die Gewährleistungsfrist sowie danach für den Zeitraum, der zur Abwehr von Rechtsansprüchen erforderlich ist.",
+					"Buchhaltungs- und Steuerunterlagen: für den nach tschechischem Recht vorgeschriebenen Zeitraum, in der Regel bis zu 10 Jahre.",
+					"Technische Protokolle: in der Regel bis zu 12 Monate.",
+					"Auf Grundlage einer Einwilligung verarbeitete Daten: bis zum Widerruf der Einwilligung.",
+					"Cookies: für die in den Cookie-Einstellungen angegebene Dauer."
+				]
+			},
+			{
+				"id": "rights",
+				"title": "Ihre Rechte",
+				"intro": ["Nach der DSGVO haben Sie das Recht auf:"],
+				"items": [
+					"Auskunft über Ihre personenbezogenen Daten und Erhalt einer Kopie (Art. 15)",
+					"Berichtigung unrichtiger Daten (Art. 16)",
+					"Löschung Ihrer Daten, das „Recht auf Vergessenwerden“ (Art. 17)",
+					"Einschränkung der Verarbeitung (Art. 18)",
+					"Datenübertragbarkeit (Art. 20)",
+					"Widerspruch gegen die Verarbeitung auf Grundlage unseres berechtigten Interesses, einschließlich Direktwerbung (Art. 21)",
+					"Widerruf Ihrer Einwilligung jederzeit, ohne dass die Rechtmäßigkeit der bisherigen Verarbeitung berührt wird (Art. 7 Abs. 3)",
+					"Beschwerde bei einer Aufsichtsbehörde"
+				],
+				"outro": [
+					"Wir treffen keine Entscheidungen, die ausschließlich auf automatisierter Verarbeitung einschließlich Profiling beruhen und Ihnen gegenüber rechtliche oder ähnlich erhebliche Wirkung entfalten.",
+					"Zur Ausübung Ihrer Rechte wenden Sie sich an die unten genannte E-Mail-Adresse. Wir antworten innerhalb eines Monats. In der Tschechischen Republik können Sie sich beim Amt für den Schutz personenbezogener Daten (Úřad pro ochranu osobních údajů), Pplk. Sochora 27, 170 00 Praha 7, www.uoou.gov.cz, beschweren."
+				]
+			},
+			{
+				"id": "security",
+				"title": "Sicherheitsmaßnahmen",
+				"intro": [
+					"Wir setzen geeignete technische und organisatorische Maßnahmen zum Schutz personenbezogener Daten ein, darunter:"
+				],
+				"items": [
+					"Verschlüsselung der Datenübertragung (HTTPS)",
+					"sichere Authentifizierung und Zugriffskontrolle, wobei nur Personen Zugriff haben, die ihn benötigen",
+					"Überwachung unserer Systeme und regelmäßige Updates",
+					"sorgfältige Auswahl von Dienstleistern und vertragliche Datenschutzverpflichtungen"
+				],
+				"outro": [
+					"Keine Methode der Übertragung oder Speicherung ist völlig sicher, wir bemühen uns jedoch um den Schutz Ihrer Daten. Bei einer Verletzung des Schutzes personenbezogener Daten informieren wir Sie und die Behörden, soweit das Gesetz es vorschreibt."
+				]
+			},
+			{
+				"id": "devices",
+				"title": "Smarte Geräte und Kameras",
+				"intro": [
+					"Wenn Sie von uns installierte Smart-Home-, Sicherheits- oder Kamerasysteme nutzen:"
+				],
+				"items": [
+					"Für die Nutzung der Geräte auf Ihrem Grundstück sind Sie verantwortlich, einschließlich des rechtmäßigen Einsatzes von Kameras und Aufzeichnungen.",
+					"Auf Live-Bilder oder Aufzeichnungen von Kameras greifen wir nicht zu, es sei denn, Sie stimmen ausdrücklich zu, zum Beispiel für Supportleistungen.",
+					"Kameras sollten so eingerichtet werden, dass sie öffentliche Bereiche oder Nachbargrundstücke nicht rechtswidrig erfassen, und Besucher sollten über den Kameraeinsatz informiert werden, wenn das Gesetz es verlangt."
+				]
+			},
+			{
+				"id": "links",
+				"title": "Links zu anderen Websites",
+				"intro": [
+					"Unsere Website kann auf externe Websites verweisen, zum Beispiel von Herstellern oder sozialen Netzwerken. Für deren Datenschutzpraktiken sind wir nicht verantwortlich; bitte lesen Sie deren Datenschutzerklärungen."
+				]
+			},
+			{
+				"id": "changes",
+				"title": "Änderungen dieser Erklärung",
+				"intro": [
+					"Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Die aktuelle Fassung ist stets auf dieser Seite abrufbar, das Datum der letzten Aktualisierung steht oben."
+				]
+			},
+			{
+				"id": "contact",
+				"title": "Kontakt",
+				"intro": [
+					"Bei Fragen zu dieser Datenschutzerklärung oder zum Umgang mit Ihren personenbezogenen Daten erreichen Sie uns hier:"
+				]
+			}
+		]
 	}
 }

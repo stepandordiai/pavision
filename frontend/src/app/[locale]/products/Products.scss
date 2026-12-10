@@ -1,3 +1,5 @@
+@use "@/scss/mixins" as *;
+
 .products {
 	background: var(--bg-clr);
 }
@@ -93,10 +95,8 @@
 	top: 70px;
 	z-index: 100;
 	background: rgba(0, 0, 0, 0.2);
-	// padding: 20px;
+	@include glass-effect;
 	border-radius: 10px;
-	-webkit-backdrop-filter: blur(10px);
-	backdrop-filter: blur(10px);
 	max-height: calc(100dvh - 90px);
 	overflow: auto;
 	transition: all 0.3s;

@@ -1897,5 +1897,227 @@
 		"description": "Používame súbory cookie, aby táto webová stránka správne fungovala a aby sme pochopili, ako ju návštevníci používajú, a mohli ju tak vylepšovať. Môžete prijať všetky súbory cookie alebo pokračovať iba s nevyhnutnými súbormi cookie.",
 		"reject": "Odmietnuť",
 		"accept": "Prijať"
+	},
+
+	"privacyPolicy": {
+		"meta": {
+			"title": "Zásady ochrany osobných údajov",
+			"description": "Ako P&A Vision s.r.o. zhromažďuje, používa a chráni osobné údaje na pavision.cz a pri službách inteligentnej domácnosti a aké máte práva podľa GDPR."
+		},
+		"title": "Zásady ochrany osobných údajov",
+		"updated": "Posledná aktualizácia: 10. decembra 2026",
+		"labels": {
+			"name": "Spoločnosť",
+			"address": "Adresa",
+			"companyId": "IČO",
+			"email": "E-mail",
+			"phone": "Telefón"
+		},
+		"sections": [
+			{
+				"id": "introduction",
+				"title": "Úvod",
+				"intro": [
+					"Spoločnosť P&A Vision s.r.o. („my“, „nás“, „naše“) navrhuje, inštaluje a programuje systémy inteligentnej domácnosti a audio-video techniky vrátane automatizácie, osvetlenia, klimatizácie, zabezpečenia a kamerových systémov. Tieto zásady vysvetľujú, aké osobné údaje spracúvame, keď navštívite web pavision.cz, kontaktujete nás, požiadate o konzultáciu alebo využijete naše služby, prečo ich spracúvame a aké máte práva.",
+					"Osobné údaje spracúvame v súlade s nariadením (EÚ) 2016/679 (GDPR) a českým zákonom č. 110/2019 Sb. o spracovaní osobných údajov."
+				]
+			},
+			{
+				"id": "controller",
+				"title": "Prevádzkovateľ",
+				"intro": [
+					"Prevádzkovateľom vašich osobných údajov je nižšie uvedená spoločnosť. S akoukoľvek otázkou k spracúvaniu osobných údajov sa na nás môžete obrátiť na uvedených kontaktoch."
+				]
+			},
+			{
+				"id": "data",
+				"title": "Aké údaje spracúvame",
+				"intro": [
+					"V závislosti od toho, ako využívate náš web a služby, môžeme spracúvať tieto osobné údaje:"
+				],
+				"groups": [
+					{
+						"title": "Kontaktné údaje a dopyty",
+						"items": [
+							"Celé meno a telefónne číslo, ktoré zadávate v kontaktnom formulári (povinné)",
+							"E-mailová adresa a obsah vašej správy, ktoré sú vo formulári nepovinné",
+							"Ďalšie údaje, ktoré sa rozhodnete poskytnúť pri našej komunikácii, napríklad o vašej nehnuteľnosti alebo projekte"
+						]
+					},
+					{
+						"title": "Údaje o projekte a službách",
+						"items": [
+							"Informácie o nehnuteľnosti dôležité pre návrh a inštaláciu (dispozície, miestnosti, existujúca elektroinštalácia a zariadenia)",
+							"Konfigurácie zariadení inteligentnej domácnosti a história servisu",
+							"Diagnostické údaje a údaje o používaní systému pri vzdialenej podpore, iba ak sa týkajú vášho prípadu",
+							"Fakturačné údaje, napríklad názov firmy, fakturačná adresa a IČO alebo IČ DPH"
+						]
+					},
+					{
+						"title": "Technické údaje",
+						"items": [
+							"IP adresa, typ a verzia prehliadača, operačný systém a informácie o zariadení",
+							"Navštívené stránky, odkazujúca stránka, dátum a čas prístupu",
+							"Údaje z cookies a podobných technológií (pozri časť Cookies)"
+						]
+					},
+					{
+						"title": "Údaje bezpečnostných systémov (ak sa týka)",
+						"items": [
+							"Konfigurácia kamerového a prístupového systému",
+							"Prístupové logy a diagnostika systému",
+							"K videozáznamom nepristupujeme, pokiaľ s tým výslovne nesúhlasíte, napríklad pri riešení servisného požiadavku"
+						]
+					}
+				],
+				"outro": [
+					"Zámerne nezhromažďujeme osobitné kategórie osobných údajov (napríklad údaje o zdraví) a naše služby nie sú určené deťom."
+				]
+			},
+			{
+				"id": "purposes",
+				"title": "Ako údaje používame a právny základ",
+				"intro": [
+					"Osobné údaje spracúvame len na konkrétne účely a iba vtedy, ak máme právny základ podľa čl. 6 GDPR:"
+				],
+				"items": [
+					"Vybavenie dopytov, dohodnutie konzultácií a príprava ponúk: kroky vykonávané na vašu žiadosť pred uzavretím zmluvy alebo náš oprávnený záujem odpovedať vám (čl. 6 ods. 1 písm. b) a f)).",
+					"Návrh, inštalácia, programovanie a podpora vášho systému vrátane záruky a servisu: plnenie zmluvy (čl. 6 ods. 1 písm. b)).",
+					"Fakturácia, účtovníctvo a daňové povinnosti: plnenie zákonnej povinnosti (čl. 6 ods. 1 písm. c)).",
+					"Zabezpečenie webu a našich systémov, prevencia zneužitia a podvodov a zlepšovanie služieb: náš oprávnený záujem (čl. 6 ods. 1 písm. f)).",
+					"Analytické a marketingové cookies a marketingové oznámenia vyžadujúce súhlas: váš súhlas (čl. 6 ods. 1 písm. a)), ktorý môžete kedykoľvek odvolať.",
+					"Určenie, uplatnenie alebo obhajoba právnych nárokov: náš oprávnený záujem (čl. 6 ods. 1 písm. f))."
+				],
+				"outro": [
+					"Údaje vo formulároch, ktoré nie sú označené ako nepovinné, potrebujeme na spracovanie vašej požiadavky. Bez nich vám nemusíme vedieť odpovedať."
+				]
+			},
+			{
+				"id": "cookies",
+				"title": "Cookies a podobné technológie",
+				"intro": [
+					"Náš web používa cookies a podobné technológie. Delia sa do týchto kategórií:"
+				],
+				"items": [
+					"Nevyhnutné: potrebné na fungovanie webu a zapamätanie vášho jazyka. Na ich použitie nie je potrebný súhlas.",
+					"Analytické: pomáhajú nám pochopiť, ako sa web používa, aby sme ho mohli zlepšovať. Používame ich iba s vaším súhlasom.",
+					"Marketingové: slúžia na meranie a personalizáciu reklamy, napríklad na sociálnych sieťach. Používame ich iba s vaším súhlasom."
+				],
+				"outro": [
+					"Súhlas môžete kedykoľvek zmeniť alebo odvolať v nastaveniach cookies na našom webe a cookies môžete blokovať alebo vymazať v nastaveniach prehliadača. Zablokovanie niektorých cookies môže ovplyvniť fungovanie webu."
+				]
+			},
+			{
+				"id": "sharing",
+				"title": "S kým údaje zdieľame",
+				"intro": [
+					"Osobné údaje nepredávame. Zdieľame ich len vtedy, keď je to nevyhnutné, a iba s týmito subjektmi:"
+				],
+				"items": [
+					"inštalační partneri, subdodávatelia a technici pracujúci na vašom projekte",
+					"poskytovatelia IT služieb, napríklad hostingu webu, databázy, e-mailu a cloudových služieb, ktorí pre nás vystupujú ako sprostredkovatelia",
+					"účtovníci, daňoví a právni poradcovia",
+					"výrobcovia a distribútori systémov, ktoré inštalujeme, ak je to potrebné na záruku, registráciu alebo technickú podporu",
+					"orgány verejnej moci, súdy a ďalšie osoby, ak to vyžaduje zákon"
+				],
+				"outro": [
+					"Naši sprostredkovatelia sú viazaní zmluvou o spracúvaní osobných údajov podľa čl. 28 GDPR a môžu údaje spracúvať iba podľa našich pokynov."
+				]
+			},
+			{
+				"id": "transfers",
+				"title": "Prenos údajov do zahraničia",
+				"intro": [
+					"Niektorí naši poskytovatelia služieb môžu spracúvať údaje mimo Európskeho hospodárskeho priestoru (EHP), napríklad v Spojených štátoch. V takom prípade zabezpečujeme, aby bol prenos chránený:"
+				],
+				"items": [
+					"rozhodnutím Európskej komisie o primeranosti ochrany vrátane rámca EÚ–USA na ochranu údajov (EU–U.S. Data Privacy Framework) pri certifikovaných poskytovateľoch",
+					"štandardnými zmluvnými doložkami schválenými Európskou komisiou, prípadne doplnenými o ďalšie záruky"
+				]
+			},
+			{
+				"id": "retention",
+				"title": "Ako dlho údaje uchovávame",
+				"intro": [
+					"Osobné údaje uchovávame iba po dobu nevyhnutnú na účel, na ktorý boli získané:"
+				],
+				"items": [
+					"Dopyty a ponuky, ktoré nepriniesli uzavretie zmluvy: najviac 12 mesiacov od posledného kontaktu.",
+					"Zmluvy a projektová dokumentácia: počas trvania zmluvy a záručnej doby a potom po dobu potrebnú na ochranu pred právnymi nárokmi.",
+					"Účtovné a daňové doklady: po dobu stanovenú českými právnymi predpismi, spravidla najviac 10 rokov.",
+					"Technické logy: spravidla najviac 12 mesiacov.",
+					"Údaje spracúvané na základe súhlasu: do odvolania súhlasu.",
+					"Cookies: po dobu uvedenú v nastaveniach cookies."
+				]
+			},
+			{
+				"id": "rights",
+				"title": "Vaše práva",
+				"intro": ["Podľa GDPR máte právo:"],
+				"items": [
+					"na prístup k svojim osobným údajom a získanie ich kópie (čl. 15)",
+					"na opravu nesprávnych údajov (čl. 16)",
+					"na vymazanie údajov, tzv. právo byť zabudnutý (čl. 17)",
+					"na obmedzenie spracúvania (čl. 18)",
+					"na prenosnosť údajov (čl. 20)",
+					"namietať proti spracúvaniu založenému na našom oprávnenom záujme vrátane priameho marketingu (čl. 21)",
+					"kedykoľvek odvolať súhlas bez vplyvu na zákonnosť spracúvania pred jeho odvolaním (čl. 7 ods. 3)",
+					"podať sťažnosť dozornému orgánu"
+				],
+				"outro": [
+					"Neprijímame rozhodnutia založené výlučne na automatizovanom spracúvaní vrátane profilovania, ktoré by pre vás mali právne alebo podobne významné účinky.",
+					"Ak chcete svoje práva uplatniť, kontaktujte nás na nižšie uvedenej e-mailovej adrese. Odpovieme do jedného mesiaca. V Českej republike môžete podať sťažnosť na Úrad pre ochranu osobných údajov (Úřad pro ochranu osobních údajů), Pplk. Sochora 27, 170 00 Praha 7, www.uoou.gov.cz."
+				]
+			},
+			{
+				"id": "security",
+				"title": "Zabezpečenie údajov",
+				"intro": [
+					"Používame vhodné technické a organizačné opatrenia na ochranu osobných údajov, napríklad:"
+				],
+				"items": [
+					"šifrovanie dát pri prenose (HTTPS)",
+					"zabezpečené overovanie a riadenie prístupu, pričom prístup majú iba osoby, ktoré ho potrebujú",
+					"monitoring našich systémov a pravidelné aktualizácie",
+					"starostlivý výber poskytovateľov a zmluvné záväzky v oblasti ochrany údajov"
+				],
+				"outro": [
+					"Žiadny spôsob prenosu ani uloženia dát nie je celkom bezpečný, o ochranu vašich údajov sa však snažíme. V prípade porušenia ochrany osobných údajov vás a príslušné orgány budeme informovať tam, kde to ukladá zákon."
+				]
+			},
+			{
+				"id": "devices",
+				"title": "Inteligentné zariadenia a kamery",
+				"intro": [
+					"Ak používate systémy inteligentnej domácnosti, zabezpečenia alebo kamery, ktoré sme nainštalovali:"
+				],
+				"items": [
+					"Za spôsob používania zariadení vo svojom objekte zodpovedáte vy, vrátane zákonného používania kamier a záznamov.",
+					"K živému prenosu z kamier ani k záznamom nepristupujeme, pokiaľ s tým výslovne nesúhlasíte, napríklad pri poskytovaní podpory.",
+					"Kamery by mali byť nastavené tak, aby protiprávne nezaznamenávali verejný priestor ani susedné pozemky, a návštevníkov je potrebné o používaní kamier informovať, ak to vyžaduje zákon."
+				]
+			},
+			{
+				"id": "links",
+				"title": "Odkazy na iné weby",
+				"intro": [
+					"Náš web môže odkazovať na externé weby, napríklad výrobcov alebo sociálnych sietí. Za ich zásady ochrany osobných údajov nenesieme zodpovednosť, preto si ich, prosím, prečítajte."
+				]
+			},
+			{
+				"id": "changes",
+				"title": "Zmeny týchto zásad",
+				"intro": [
+					"Tieto zásady môžeme z času na čas aktualizovať. Aktuálne znenie je vždy dostupné na tejto stránke a dátum poslednej aktualizácie je uvedený hore."
+				]
+			},
+			{
+				"id": "contact",
+				"title": "Kontakt",
+				"intro": [
+					"S otázkami k týmto zásadám alebo k spracúvaniu vašich osobných údajov sa na nás môžete obrátiť:"
+				]
+			}
+		]
 	}
 }

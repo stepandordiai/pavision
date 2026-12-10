@@ -1,4 +1,4 @@
-import WhatsappIcon from "../icons/WhatsappIcon";
+import ChatFillIcon from "../../icons/ChatFillIcon";
 import "./styles.scss";
 
 export default function FloatContact() {
@@ -9,7 +9,7 @@ export default function FloatContact() {
 			target="_blank"
 			rel="noopener noreferrer"
 		>
-			<WhatsappIcon size={20} />
+			<ChatFillIcon size={20} />
 		</a>
 	);
 }

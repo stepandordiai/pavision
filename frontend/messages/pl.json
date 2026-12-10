@@ -1898,5 +1898,226 @@
 		"description": "Używamy plików cookie, aby zapewnić prawidłowe działanie strony i zrozumieć, w jaki sposób odwiedzający z niej korzystają, dzięki czemu możemy ją ulepszać. Możesz zaakceptować wszystkie pliki cookie lub kontynuować korzystanie wyłącznie z niezbędnych plików cookie.",
 		"reject": "Odrzuć",
 		"accept": "Akceptuj"
+	},
+	"privacyPolicy": {
+		"meta": {
+			"title": "Polityka prywatności",
+			"description": "Jak P&A Vision s.r.o. zbiera, wykorzystuje i chroni dane osobowe na pavision.cz i w usługach smart home oraz jakie masz prawa na mocy RODO."
+		},
+		"title": "Polityka prywatności",
+		"updated": "Ostatnia aktualizacja: 10 grudnia 2026",
+		"labels": {
+			"name": "Firma",
+			"address": "Adres",
+			"companyId": "IČO (numer firmy)",
+			"email": "E-mail",
+			"phone": "Telefon"
+		},
+		"sections": [
+			{
+				"id": "introduction",
+				"title": "Wprowadzenie",
+				"intro": [
+					"P&A Vision s.r.o. („my”, „nas”, „nasz”) projektuje, instaluje i programuje systemy inteligentnego domu oraz audio-wideo, w tym automatykę, oświetlenie, klimatyzację, zabezpieczenia i systemy kamer. Niniejsza polityka wyjaśnia, jakie dane osobowe przetwarzamy, gdy odwiedzasz stronę pavision.cz, kontaktujesz się z nami, prosisz o konsultację lub korzystasz z naszych usług, dlaczego je przetwarzamy i jakie przysługują Ci prawa.",
+					"Dane osobowe przetwarzamy zgodnie z rozporządzeniem (UE) 2016/679 (RODO) oraz czeską ustawą nr 110/2019 Sb. o przetwarzaniu danych osobowych."
+				]
+			},
+			{
+				"id": "controller",
+				"title": "Administrator danych",
+				"intro": [
+					"Administratorem Twoich danych osobowych jest poniższa firma. W razie pytań dotyczących przetwarzania danych osobowych skontaktuj się z nami, korzystając z podanych danych kontaktowych."
+				]
+			},
+			{
+				"id": "data",
+				"title": "Jakie dane zbieramy",
+				"intro": [
+					"W zależności od tego, jak korzystasz z naszej strony i usług, możemy przetwarzać następujące dane osobowe:"
+				],
+				"groups": [
+					{
+						"title": "Dane kontaktowe i zapytania",
+						"items": [
+							"Imię i nazwisko oraz numer telefonu podawane w formularzu kontaktowym (wymagane)",
+							"Adres e-mail i treść wiadomości, które w formularzu są opcjonalne",
+							"Inne informacje, którymi zdecydujesz się podzielić podczas naszej komunikacji, na przykład o Twojej nieruchomości lub projekcie"
+						]
+					},
+					{
+						"title": "Dane projektu i usług",
+						"items": [
+							"Informacje o nieruchomości istotne dla projektu i instalacji (układ, pomieszczenia, istniejąca instalacja elektryczna i urządzenia)",
+							"Konfiguracje urządzeń smart home i historia serwisowa",
+							"Dane diagnostyczne i dane o użytkowaniu systemu podczas zdalnego wsparcia, tylko jeśli dotyczą Twojej sprawy",
+							"Dane do faktury, takie jak nazwa firmy, adres rozliczeniowy oraz numer identyfikacyjny firmy lub VAT"
+						]
+					},
+					{
+						"title": "Dane techniczne",
+						"items": [
+							"Adres IP, typ i wersja przeglądarki, system operacyjny i informacje o urządzeniu",
+							"Odwiedzone strony, strona odsyłająca oraz data i godzina dostępu",
+							"Dane z plików cookies i podobnych technologii (zob. sekcja Pliki cookies)"
+						]
+					},
+					{
+						"title": "Dane systemów bezpieczeństwa (jeśli dotyczy)",
+						"items": [
+							"Konfiguracja systemu kamer i kontroli dostępu",
+							"Logi dostępu i diagnostyka systemu",
+							"Nie uzyskujemy dostępu do nagrań wideo, chyba że wyraźnie się na to zgodzisz, na przykład w celu rozwiązania problemu serwisowego"
+						]
+					}
+				],
+				"outro": [
+					"Nie zbieramy celowo szczególnych kategorii danych osobowych (np. danych o zdrowiu), a nasze usługi nie są kierowane do dzieci."
+				]
+			},
+			{
+				"id": "purposes",
+				"title": "Jak wykorzystujemy dane i podstawy prawne",
+				"intro": [
+					"Dane osobowe przetwarzamy wyłącznie w określonych celach i tylko wtedy, gdy mamy podstawę prawną zgodnie z art. 6 RODO:"
+				],
+				"items": [
+					"Odpowiadanie na zapytania, umawianie konsultacji i przygotowywanie ofert: działania podejmowane na Twoje żądanie przed zawarciem umowy lub nasz prawnie uzasadniony interes w udzieleniu odpowiedzi (art. 6 ust. 1 lit. b i f).",
+					"Projektowanie, instalacja, programowanie i obsługa Twojego systemu, w tym gwarancja i serwis: wykonanie umowy (art. 6 ust. 1 lit. b).",
+					"Fakturowanie, księgowość i obowiązki podatkowe: wypełnienie obowiązku prawnego (art. 6 ust. 1 lit. c).",
+					"Bezpieczeństwo strony i systemów, zapobieganie nadużyciom i oszustwom oraz ulepszanie usług: prawnie uzasadnione interesy (art. 6 ust. 1 lit. f).",
+					"Analityczne i marketingowe pliki cookies oraz komunikaty marketingowe wymagające zgody: Twoja zgoda (art. 6 ust. 1 lit. a), którą możesz w każdej chwili wycofać.",
+					"Ustalenie, dochodzenie lub obrona roszczeń: prawnie uzasadnione interesy (art. 6 ust. 1 lit. f)."
+				],
+				"outro": [
+					"Pola w naszych formularzach, które nie są oznaczone jako opcjonalne, są potrzebne do obsługi Twojego zgłoszenia. Bez nich możemy nie być w stanie odpowiedzieć."
+				]
+			},
+			{
+				"id": "cookies",
+				"title": "Pliki cookies i podobne technologie",
+				"intro": [
+					"Nasza strona korzysta z plików cookies i podobnych technologii. Dzielą się na następujące kategorie:"
+				],
+				"items": [
+					"Niezbędne: potrzebne do działania strony i zapamiętania wybranego języka. Nie wymagają zgody.",
+					"Analityczne: pomagają nam zrozumieć, jak strona jest używana, abyśmy mogli ją ulepszać. Stosowane wyłącznie za Twoją zgodą.",
+					"Marketingowe: służą do pomiaru i personalizacji reklam, na przykład w mediach społecznościowych. Stosowane wyłącznie za Twoją zgodą."
+				],
+				"outro": [
+					"Zgodę możesz w każdej chwili zmienić lub wycofać w ustawieniach cookies na naszej stronie, a pliki cookies możesz blokować lub usuwać w ustawieniach przeglądarki. Zablokowanie niektórych plików cookies może wpłynąć na działanie strony."
+				]
+			},
+			{
+				"id": "sharing",
+				"title": "Komu udostępniamy dane",
+				"intro": [
+					"Nie sprzedajemy danych osobowych. Udostępniamy je tylko wtedy, gdy jest to konieczne, i wyłącznie:"
+				],
+				"items": [
+					"partnerom instalacyjnym, podwykonawcom i technikom pracującym przy Twoim projekcie",
+					"dostawcom usług IT, na przykład hostingu strony, bazy danych, poczty e-mail i usług chmurowych, którzy działają jako nasze podmioty przetwarzające",
+					"księgowym oraz doradcom podatkowym i prawnym",
+					"producentom i dystrybutorom instalowanych systemów, jeśli jest to potrzebne do gwarancji, rejestracji lub wsparcia technicznego",
+					"organom publicznym, sądom i innym podmiotom, gdy wymaga tego prawo"
+				],
+				"outro": [
+					"Nasze podmioty przetwarzające są związane umowami powierzenia przetwarzania danych na podstawie art. 28 RODO i mogą przetwarzać dane wyłącznie na nasze polecenie."
+				]
+			},
+			{
+				"id": "transfers",
+				"title": "Przekazywanie danych za granicę",
+				"intro": [
+					"Niektórzy dostawcy naszych usług mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym (EOG), na przykład w Stanach Zjednoczonych. W takim przypadku zapewniamy, że przekazanie jest chronione przez:"
+				],
+				"items": [
+					"decyzję Komisji Europejskiej stwierdzającą odpowiedni stopień ochrony, w tym unijno-amerykańskie Ramy Ochrony Danych (EU–U.S. Data Privacy Framework) w przypadku certyfikowanych dostawców",
+					"standardowe klauzule umowne zatwierdzone przez Komisję Europejską, w razie potrzeby uzupełnione dodatkowymi zabezpieczeniami"
+				]
+			},
+			{
+				"id": "retention",
+				"title": "Jak długo przechowujemy dane",
+				"intro": [
+					"Dane osobowe przechowujemy tylko tak długo, jak jest to konieczne do celu, w którym zostały zebrane:"
+				],
+				"items": [
+					"Zapytania i oferty, które nie doprowadziły do zawarcia umowy: do 12 miesięcy od ostatniego kontaktu.",
+					"Umowy i dokumentacja projektowa: przez okres obowiązywania umowy i gwarancji, a następnie przez okres potrzebny do ochrony przed roszczeniami.",
+					"Dokumenty księgowe i podatkowe: przez okres wymagany przez prawo czeskie, zazwyczaj do 10 lat.",
+					"Logi techniczne: zazwyczaj do 12 miesięcy.",
+					"Dane przetwarzane na podstawie zgody: do czasu jej wycofania.",
+					"Pliki cookies: przez okres podany w ustawieniach cookies."
+				]
+			},
+			{
+				"id": "rights",
+				"title": "Twoje prawa",
+				"intro": ["Na mocy RODO przysługuje Ci prawo do:"],
+				"items": [
+					"dostępu do swoich danych osobowych i otrzymania ich kopii (art. 15)",
+					"sprostowania nieprawidłowych danych (art. 16)",
+					"usunięcia danych, czyli „prawo do bycia zapomnianym” (art. 17)",
+					"ograniczenia przetwarzania (art. 18)",
+					"przenoszenia danych (art. 20)",
+					"sprzeciwu wobec przetwarzania opartego na naszym prawnie uzasadnionym interesie, w tym marketingu bezpośredniego (art. 21)",
+					"wycofania zgody w dowolnym momencie bez wpływu na zgodność z prawem przetwarzania przed jej wycofaniem (art. 7 ust. 3)",
+					"wniesienia skargi do organu nadzorczego"
+				],
+				"outro": [
+					"Nie podejmujemy decyzji opartych wyłącznie na zautomatyzowanym przetwarzaniu, w tym profilowaniu, które wywoływałyby wobec Ciebie skutki prawne lub w podobny sposób istotnie na Ciebie wpływały.",
+					"Aby skorzystać ze swoich praw, skontaktuj się z nami pod poniższym adresem e-mail. Odpowiemy w ciągu jednego miesiąca. W Czechach skargę możesz złożyć do Urzędu Ochrony Danych Osobowych (Úřad pro ochranu osobních údajů), Pplk. Sochora 27, 170 00 Praha 7, www.uoou.gov.cz."
+				]
+			},
+			{
+				"id": "security",
+				"title": "Środki bezpieczeństwa",
+				"intro": [
+					"Stosujemy odpowiednie środki techniczne i organizacyjne chroniące dane osobowe, w tym:"
+				],
+				"items": [
+					"szyfrowanie transmisji danych (HTTPS)",
+					"bezpieczne uwierzytelnianie i kontrolę dostępu, z dostępem ograniczonym do osób, które go potrzebują",
+					"monitorowanie naszych systemów i regularne aktualizacje",
+					"staranny dobór dostawców i umowne zobowiązania w zakresie ochrony danych"
+				],
+				"outro": [
+					"Żadna metoda przesyłania ani przechowywania danych nie jest całkowicie bezpieczna, ale dokładamy starań, aby chronić Twoje dane. W razie naruszenia ochrony danych osobowych poinformujemy Ciebie i właściwe organy tam, gdzie wymaga tego prawo."
+				]
+			},
+			{
+				"id": "devices",
+				"title": "Inteligentne urządzenia i kamery",
+				"intro": [
+					"Jeśli korzystasz z zainstalowanych przez nas systemów smart home, zabezpieczeń lub kamer:"
+				],
+				"items": [
+					"Za sposób użytkowania urządzeń w Twojej nieruchomości odpowiadasz Ty, w tym za zgodne z prawem korzystanie z kamer i nagrań.",
+					"Nie uzyskujemy dostępu do podglądu na żywo z kamer ani do nagrań, chyba że wyraźnie się na to zgodzisz, na przykład w celu świadczenia wsparcia.",
+					"Kamery powinny być ustawione tak, aby nie rejestrowały bezprawnie przestrzeni publicznej ani sąsiednich posesji, a odwiedzających należy informować o monitoringu, jeśli wymaga tego prawo."
+				]
+			},
+			{
+				"id": "links",
+				"title": "Linki do innych stron",
+				"intro": [
+					"Nasza strona może zawierać linki do zewnętrznych stron, na przykład producentów lub portali społecznościowych. Nie odpowiadamy za ich praktyki dotyczące prywatności, dlatego zapoznaj się z ich politykami prywatności."
+				]
+			},
+			{
+				"id": "changes",
+				"title": "Zmiany niniejszej polityki",
+				"intro": [
+					"Możemy od czasu do czasu aktualizować niniejszą politykę prywatności. Aktualna wersja jest zawsze dostępna na tej stronie, a data ostatniej aktualizacji znajduje się u góry."
+				]
+			},
+			{
+				"id": "contact",
+				"title": "Kontakt",
+				"intro": [
+					"W razie pytań dotyczących niniejszej polityki lub przetwarzania Twoich danych osobowych skontaktuj się z nami:"
+				]
+			}
+		]
 	}
 }

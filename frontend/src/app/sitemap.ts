@@ -104,7 +104,7 @@ const pages = [
 		path: "/privacy-policy",
 		changeFrequency: "yearly",
 		priority: 0.1,
-		lastModified: "2026-12-08",
+		lastModified: "2026-12-10",
 	},
 ] as const;
 

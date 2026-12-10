@@ -1894,5 +1894,227 @@
 		"description": "We use cookies to keep this website running and to understand how visitors use it, so we can improve it. You can accept all cookies or continue with only the essential ones.",
 		"reject": "Reject",
 		"accept": "Accept"
+	},
+
+	"privacyPolicy": {
+		"meta": {
+			"title": "Privacy Policy",
+			"description": "How P&A Vision s.r.o. collects, uses and protects personal data on pavision.cz and in our smart home services, and your rights under GDPR."
+		},
+		"title": "Privacy Policy",
+		"updated": "Last updated: 10 December 2026",
+		"labels": {
+			"name": "Company",
+			"address": "Address",
+			"companyId": "Company ID (IČO)",
+			"email": "Email",
+			"phone": "Phone"
+		},
+		"sections": [
+			{
+				"id": "introduction",
+				"title": "Introduction",
+				"intro": [
+					"P&A Vision s.r.o. (“we”, “us”, “our”) designs, installs and programs smart home and audio-video systems, including automation, lighting, climate, security and camera systems. This Privacy Policy explains what personal data we process when you visit pavision.cz, contact us, request a consultation or use our services, why we process it and what rights you have.",
+					"We process personal data in accordance with Regulation (EU) 2016/679 (GDPR) and Czech Act No. 110/2019 Coll. on personal data processing."
+				]
+			},
+			{
+				"id": "controller",
+				"title": "Data Controller",
+				"intro": [
+					"The controller of your personal data is the company below. For any question about how we handle personal data, contact us using these details."
+				]
+			},
+			{
+				"id": "data",
+				"title": "What Data We Collect",
+				"intro": [
+					"Depending on how you use our website and services, we may process the following personal data:"
+				],
+				"groups": [
+					{
+						"title": "Contact and enquiry data",
+						"items": [
+							"Full name and phone number, which you enter in our contact form (required)",
+							"Email address and the content of your message, which are optional in the form",
+							"Any other details you choose to share with us when we communicate with you, for example about your property or project"
+						]
+					},
+					{
+						"title": "Project and service data",
+						"items": [
+							"Property details relevant to design and installation (layouts, rooms, existing wiring and devices)",
+							"Smart home device configurations and service history",
+							"Diagnostic and system usage data when we provide remote support, only where applicable",
+							"Billing details such as company name, billing address and company or VAT ID"
+						]
+					},
+					{
+						"title": "Technical data",
+						"items": [
+							"IP address, browser type and version, operating system and device information",
+							"Pages visited, referring page, date and time of access",
+							"Data collected by cookies and similar technologies (see the Cookies section)"
+						]
+					},
+					{
+						"title": "Security system data (if applicable)",
+						"items": [
+							"Camera and access system configuration",
+							"Access logs and system diagnostics",
+							"We do not access video recordings unless you explicitly agree, for example to resolve a support issue"
+						]
+					}
+				],
+				"outro": [
+					"We do not intentionally collect special categories of personal data (such as health data), and our services are not directed at children."
+				]
+			},
+			{
+				"id": "purposes",
+				"title": "How We Use Your Data and Legal Basis",
+				"intro": [
+					"We process personal data only for specific purposes and only when we have a legal basis under Article 6 GDPR:"
+				],
+				"items": [
+					"Responding to enquiries, arranging consultations and preparing quotes: steps taken at your request before entering into a contract, or our legitimate interest in answering you (Art. 6(1)(b) and (f)).",
+					"Designing, installing, programming and supporting your system, including warranty and service: performance of a contract (Art. 6(1)(b)).",
+					"Invoicing, accounting and tax obligations: compliance with legal obligations (Art. 6(1)(c)).",
+					"Keeping our website and systems secure, preventing abuse and fraud, and improving our services: our legitimate interests (Art. 6(1)(f)).",
+					"Analytics and marketing cookies and marketing messages that require consent: your consent (Art. 6(1)(a)), which you can withdraw at any time.",
+					"Establishing, exercising or defending legal claims: our legitimate interests (Art. 6(1)(f))."
+				],
+				"outro": [
+					"Fields in our forms that are not marked as optional are needed to process your request. Without them we may not be able to respond."
+				]
+			},
+			{
+				"id": "cookies",
+				"title": "Cookies and Similar Technologies",
+				"intro": [
+					"Our website uses cookies and similar technologies. They fall into these categories:"
+				],
+				"items": [
+					"Strictly necessary: needed for the website to work and to remember your language choice. These do not require consent.",
+					"Analytics: help us understand how the website is used so we can improve it. Used only with your consent.",
+					"Marketing: used to measure and personalize advertising, for example on social networks. Used only with your consent."
+				],
+				"outro": [
+					"You can change or withdraw your consent at any time in the cookie settings on our website, and you can block or delete cookies in your browser settings. Blocking some cookies may affect how the site works."
+				]
+			},
+			{
+				"id": "sharing",
+				"title": "Who We Share Data With",
+				"intro": [
+					"We do not sell personal data. We share it only when necessary and only with:"
+				],
+				"items": [
+					"Installation partners, subcontractors and technicians working on your project",
+					"IT service providers, such as website hosting, database, email and cloud services, who act as our processors",
+					"Accountants, tax and legal advisers",
+					"Manufacturers and distributors of the systems we install, where needed for warranty, registration or technical support",
+					"Public authorities, courts and other parties when required by law"
+				],
+				"outro": [
+					"Our processors are bound by data processing agreements under Article 28 GDPR and may process data only on our instructions."
+				]
+			},
+			{
+				"id": "transfers",
+				"title": "International Data Transfers",
+				"intro": [
+					"Some of our service providers may process data outside the European Economic Area (EEA), for example in the United States. In that case we make sure the transfer is protected by:"
+				],
+				"items": [
+					"An adequacy decision of the European Commission, including the EU–U.S. Data Privacy Framework for certified providers",
+					"Standard Contractual Clauses approved by the European Commission, together with additional safeguards where needed"
+				]
+			},
+			{
+				"id": "retention",
+				"title": "How Long We Keep Data",
+				"intro": [
+					"We keep personal data only as long as necessary for the purpose it was collected for:"
+				],
+				"items": [
+					"Enquiries and quotes that do not lead to a contract: up to 12 months after our last contact.",
+					"Contracts and project documentation: for the duration of the contract and the warranty period, and afterwards for the period needed to protect against legal claims.",
+					"Accounting and tax documents: for the period required by Czech law, generally up to 10 years.",
+					"Technical logs: typically up to 12 months.",
+					"Data processed on the basis of consent: until you withdraw consent.",
+					"Cookies: for the period stated in the cookie settings."
+				]
+			},
+			{
+				"id": "rights",
+				"title": "Your Rights",
+				"intro": ["Under GDPR you have the right to:"],
+				"items": [
+					"Access your personal data and receive a copy (Art. 15)",
+					"Have inaccurate data corrected (Art. 16)",
+					"Request deletion of your data, the “right to be forgotten” (Art. 17)",
+					"Restrict processing (Art. 18)",
+					"Receive your data in a portable format (Art. 20)",
+					"Object to processing based on our legitimate interests, including direct marketing (Art. 21)",
+					"Withdraw your consent at any time, without affecting the lawfulness of processing before withdrawal (Art. 7(3))",
+					"Lodge a complaint with a supervisory authority"
+				],
+				"outro": [
+					"We do not make decisions based solely on automated processing, including profiling, that have legal or similarly significant effects on you.",
+					"To exercise your rights, contact us at the email address below. We will respond within one month. In the Czech Republic, you can lodge a complaint with the Office for Personal Data Protection (Úřad pro ochranu osobních údajů), Pplk. Sochora 27, 170 00 Praha 7, www.uoou.gov.cz."
+				]
+			},
+			{
+				"id": "security",
+				"title": "Security Measures",
+				"intro": [
+					"We use appropriate technical and organizational measures to protect personal data, including:"
+				],
+				"items": [
+					"Encryption of data in transit (HTTPS)",
+					"Secure authentication and access control, with access limited to people who need it",
+					"Monitoring of our systems and regular updates",
+					"Careful selection of providers and contractual data protection obligations"
+				],
+				"outro": [
+					"No method of transmission or storage is completely secure, but we work to protect your data and will notify you and the authorities of a personal data breach where the law requires it."
+				]
+			},
+			{
+				"id": "devices",
+				"title": "Smart Devices and Cameras",
+				"intro": [
+					"If you use smart home, security or camera systems that we install:"
+				],
+				"items": [
+					"You are responsible for how the devices are used on your property, including the lawful use of cameras and recordings.",
+					"We do not access live camera feeds or recordings unless you explicitly agree, for example to provide support.",
+					"Cameras should be set up so that they do not unlawfully record public spaces or neighbouring properties, and visitors should be informed about camera use where the law requires it."
+				]
+			},
+			{
+				"id": "links",
+				"title": "Links to Other Websites",
+				"intro": [
+					"Our website may link to external websites, such as manufacturers or social networks. We are not responsible for their privacy practices, so please read their privacy policies."
+				]
+			},
+			{
+				"id": "changes",
+				"title": "Changes to This Policy",
+				"intro": [
+					"We may update this Privacy Policy from time to time. The current version is always available on this page, with the date of the last update at the top."
+				]
+			},
+			{
+				"id": "contact",
+				"title": "Contact Us",
+				"intro": [
+					"If you have questions about this Privacy Policy or about how we handle your personal data, contact us:"
+				]
+			}
+		]
 	}
 }
