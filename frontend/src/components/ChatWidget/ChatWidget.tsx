@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import "./styles.scss";
+import classNames from "classnames";
 
 type Message = {
 	id: string;
@@ -11,18 +12,15 @@ type Message = {
 	name?: string;
 };
 
-/** Quick-reply buttons – edit as needed */
 const FAQ_BUTTONS = [
-	{ label: "Ceník", text: "Jaká je přibližná cena řešení?" },
-	{
-		label: "Jak to funguje",
-		text: "Jak probíhá spolupráce od návrhu po realizaci?",
-	},
-	{
-		label: "Loxone / Crestron",
-		text: "Jaký systém doporučujete – Loxone nebo Crestron?",
-	},
-	{ label: "Konzultace", text: "Chtěl(a) bych nezávaznou konzultaci." },
+	"Jaká je přibližná cena chytré domácnosti?",
+	"Jak probíhá spolupráce od návrhu po realizaci?",
+	"Jaký systém doporučujete – Loxone, nebo Crestron?",
+	"Dá se chytrá domácnost doinstalovat do stávajícího domu nebo bytu?",
+	"Jak dlouho trvá realizace?",
+	"Funguje systém i při výpadku internetu?",
+	"Poskytujete záruku a servis po instalaci?",
+	"Chtěl(a) bych nezávaznou konzultaci.",
 ];
 
 function getOrCreateSessionId(): string {
@@ -154,17 +152,16 @@ export default function ChatWidget() {
 		sendMessage(input);
 	};
 
-	const handleNameSubmit = (e: React.FormEvent) => {
-		e.preventDefault();
-		if (name.trim()) {
-			localStorage.setItem("pavision_chat_name", name.trim());
-			setNameSet(true);
-		}
-	};
+	// const handleNameSubmit = (e: React.FormEvent) => {
+	// 	e.preventDefault();
+	// 	if (name.trim()) {
+	// 		localStorage.setItem("pavision_chat_name", name.trim());
+	// 		setNameSet(true);
+	// 	}
+	// };
 
 	return (
 		<>
-			{/* Floating button – replaces the old WhatsApp float-contact */}
 			{!isOpen && (
 				<button
 					type="button"
@@ -190,9 +187,9 @@ export default function ChatWidget() {
 					{/* Header */}
 					<div className="tg-chat-header">
 						<div>
-							<h2 className="tg-chat-title">P&A Vision – podpora</h2>
+							<h2 className="tg-chat-title">P&A Vision Support</h2>
 							<p className="tg-chat-status">
-								{connected ? "● Online" : "○ Připojuji…"}
+								{connected ? "Online" : "○ Připojuji…"}
 							</p>
 						</div>
 						<button
@@ -201,26 +198,13 @@ export default function ChatWidget() {
 							onClick={() => setIsOpen(false)}
 							aria-label="Zavřít chat"
 						>
-							<svg
-								xmlns="http://www.w3.org/2000/svg"
-								width="20"
-								height="20"
-								fill="none"
-								viewBox="0 0 24 24"
-								stroke="currentColor"
-							>
-								<path
-									strokeLinecap="round"
-									strokeLinejoin="round"
-									strokeWidth={2}
-									d="M6 18L18 6M6 6l12 12"
-								/>
-							</svg>
+							✕
 						</button>
 					</div>
+					<div className="footer__divider"></div>
 
 					{/* Name gate */}
-					{!nameSet ? (
+					{/* {!nameSet ? (
 						<form className="tg-chat-name-form" onSubmit={handleNameSubmit}>
 							<p className="tg-chat-name-text">
 								Dobrý den! Jak vás máme oslovovat?
@@ -237,105 +221,103 @@ export default function ChatWidget() {
 								Začít chat
 							</button>
 						</form>
-					) : (
-						<>
-							{/* Messages */}
-							<div className="tg-chat-messages">
-								{messages.length === 0 && (
-									<div className="tg-chat-welcome">
-										<p className="tg-chat-welcome-text">
-											Dobrý den{name ? `, ${name}` : ""}! Jak vám můžeme pomoci?
-										</p>
-										<div className="tg-chat-faq">
-											{FAQ_BUTTONS.map((btn) => (
-												<button
-													key={btn.label}
-													type="button"
-													className="tg-chat-faq-btn"
-													onClick={() => sendMessage(btn.text)}
-												>
-													{btn.label}
-												</button>
-											))}
-										</div>
+					) : ( */}
+					<>
+						{/* Messages */}
+						<div className="tg-chat-messages">
+							{messages.length === 0 && (
+								<div className="tg-chat-welcome">
+									<p className="tg-chat-welcome-text">
+										Dobrý den{name ? `, ${name}` : ""}! Jak vám můžeme pomoci?
+									</p>
+									<div className="tg-chat-faq">
+										{FAQ_BUTTONS.map((btn) => (
+											<button
+												key={btn}
+												type="button"
+												className="tg-chat-faq-btn"
+												onClick={() => sendMessage(btn)}
+											>
+												{btn}
+											</button>
+										))}
 									</div>
-								)}
-
-								{messages.map((m) => (
-									<div
-										key={m.id}
-										className={`tg-chat-bubble-row ${
-											m.role === "visitor" ? "is-visitor" : "is-admin"
-										}`}
-									>
-										<div
-											className={`tg-chat-bubble ${
-												m.role === "visitor" ? "is-visitor" : "is-admin"
-											}`}
-										>
-											{m.role === "admin" && (
-												<span className="tg-chat-bubble-label">
-													{m.name || "Podpora"}
-												</span>
-											)}
-											<p className="tg-chat-bubble-text">{m.text}</p>
-											<span className="tg-chat-bubble-time">
-												{new Date(m.timestamp).toLocaleTimeString("cs-CZ", {
-													hour: "2-digit",
-													minute: "2-digit",
-												})}
-											</span>
-										</div>
-									</div>
-								))}
-								<div ref={bottomRef} />
-							</div>
-
-							{/* Quick replies when there are already messages */}
-							{messages.length > 0 && (
-								<div className="tg-chat-faq tg-chat-faq--bar">
-									{FAQ_BUTTONS.map((btn) => (
-										<button
-											key={btn.label}
-											type="button"
-											className="tg-chat-faq-btn"
-											onClick={() => sendMessage(btn.text)}
-										>
-											{btn.label}
-										</button>
-									))}
 								</div>
 							)}
 
-							{/* Input */}
-							<form className="tg-chat-form" onSubmit={handleSubmit}>
+							{messages.map((m) => (
+								<div
+									key={m.id}
+									className={`tg-chat-bubble-row ${
+										m.role === "visitor" ? "is-visitor" : "is-admin"
+									}`}
+								>
+									<div
+										className={`tg-chat-bubble ${
+											m.role === "visitor" ? "is-visitor" : "is-admin"
+										}`}
+									>
+										{m.role === "admin" && (
+											<span className="tg-chat-bubble-label">
+												{m.name || "Podpora"}
+											</span>
+										)}
+										<p className="tg-chat-bubble-text">{m.text}</p>
+										<span className="tg-chat-bubble-time">
+											{new Date(m.timestamp).toLocaleTimeString("cs-CZ", {
+												hour: "2-digit",
+												minute: "2-digit",
+											})}
+										</span>
+									</div>
+								</div>
+							))}
+							<div ref={bottomRef} />
+						</div>
+
+						{/* Quick replies when there are already messages */}
+						{/* {messages.length > 0 && (
+							<div className="tg-chat-faq tg-chat-faq--bar">
+								{FAQ_BUTTONS.map((btn) => (
+									<button
+										key={btn.label}
+										type="button"
+										className="tg-chat-faq-btn"
+										onClick={() => sendMessage(btn.text)}
+									>
+										{btn.label}
+									</button>
+								))}
+							</div>
+						)} */}
+						{/* <div className="footer__divider"></div> */}
+
+						{/* Input */}
+						<form className="tg-chat-form" onSubmit={handleSubmit}>
+							<div
+								className={classNames("chat__input-container", {
+									"input-container--active": input !== "",
+								})}
+							>
+								<label htmlFor="tgMessage">Napište zprávu</label>
 								<input
-									type="text"
-									className="tg-chat-input tg-chat-input--round"
-									value={input}
+									id="tgMessage"
 									onChange={(e) => setInput(e.target.value)}
-									placeholder="Napište zprávu…"
+									value={input}
+									type="text"
 									disabled={sending}
 								/>
-								<button
-									type="submit"
-									className="tg-chat-send-btn"
-									disabled={sending || !input.trim()}
-									aria-label="Odeslat"
-								>
-									<svg
-										xmlns="http://www.w3.org/2000/svg"
-										width="16"
-										height="16"
-										viewBox="0 0 20 20"
-										fill="currentColor"
-									>
-										<path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z" />
-									</svg>
-								</button>
-							</form>
-						</>
-					)}
+							</div>
+							<button
+								className="chat__btn"
+								type="submit"
+								disabled={sending || !input.trim()}
+							>
+								Odeslat
+							</button>
+						</form>
+					</>
+					{/* )} */}
 				</div>
 			)}
 		</>

@@ -93,7 +93,7 @@
 .products__filter {
 	position: sticky;
 	top: 70px;
-	z-index: 100;
+	z-index: 60;
 	background: rgba(0, 0, 0, 0.2);
 	@include glass-effect;
 	border-radius: 10px;
