@@ -113,7 +113,7 @@ const Header = () => {
 			>
 				<div className="header-top">
 					<TransitionLink className="header__logo" href="/">
-						<img src="/logo.svg" width={32} alt="" />
+						<img src="/logo.svg" width={32} alt="P&A Vision" />
 					</TransitionLink>
 					<nav className="header-nav">
 						<TransitionLink

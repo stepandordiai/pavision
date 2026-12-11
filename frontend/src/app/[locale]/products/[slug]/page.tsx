@@ -8,7 +8,7 @@ import { TransitionLink } from "@/components/TransitionLink";
 import RelatedProducts from "@/components/RelatedProducts/RelatedProducts";
 import "./styles.scss";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const PAGE = "products";
 

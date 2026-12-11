@@ -14,19 +14,27 @@
 	justify-content: center;
 	align-items: center;
 	opacity: 0;
+	visibility: hidden;
 	scale: 0;
-	pointer-events: none;
 	transition:
 		opacity 0.3s,
-		scale 0.3s;
+		scale 0.3s,
+		visibility 0.3s;
 
 	&--visible {
 		opacity: 1;
 		scale: 1;
-		pointer-events: auto;
+		visibility: visible;
 	}
 
 	&:hover {
 		background: rgba(0, 0, 0, 0.5);
+	}
+}
+
+// TODO: learn this
+@media (prefers-reduced-motion: reduce) {
+	.scroll-to-top-btn {
+		transition: none;
 	}
 }

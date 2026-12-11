@@ -1,0 +1,320 @@
+// ============================================================
+// Telegram Live Chat – global SCSS
+// Import this file in your global styles (e.g. globals.scss)
+// ============================================================
+
+// --- Variables (override these if you want) ---
+$tg-gold: #c4a574;
+$tg-bg: #0d0d0d;
+$tg-bg-elevated: #1a1a1a;
+$tg-text: #f5f5f5;
+$tg-border: rgba(255, 255, 255, 0.12);
+$tg-muted: rgba(255, 255, 255, 0.55);
+
+// --- Floating button (replaces .float-contact) ---
+.tg-chat-float-btn {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.2);
+  color: #fff;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+  transition: background 0.2s ease;
+
+  &:hover {
+    background: rgba(0, 0, 0, 0.4);
+  }
+
+  svg {
+    display: block;
+  }
+}
+
+// --- Chat window ---
+.tg-chat-window {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  width: min(370px, 94vw);
+  height: min(580px, 85vh);
+  overflow: hidden;
+  border: 1px solid $tg-border;
+  border-radius: 16px;
+  background: linear-gradient(180deg, $tg-bg-elevated 0%, $tg-bg 100%);
+  color: $tg-text;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+// --- Header ---
+.tg-chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.tg-chat-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.tg-chat-status {
+  margin: 2px 0 0;
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.tg-chat-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.15s, background 0.15s;
+
+  &:hover {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.1);
+  }
+}
+
+// --- Name form ---
+.tg-chat-name-form {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px;
+}
+
+.tg-chat-name-text {
+  margin: 0;
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+// --- Shared input ---
+.tg-chat-input {
+  width: 100%;
+  padding: 10px 16px;
+  border: 1px solid $tg-border;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  color: $tg-text;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s;
+
+  &::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+  }
+
+  &:focus {
+    border-color: rgba(255, 255, 255, 0.3);
+  }
+
+  &--round {
+    border-radius: 999px;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+  }
+}
+
+.tg-chat-primary-btn {
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 12px;
+  background: $tg-gold;
+  color: #111;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: filter 0.15s;
+
+  &:hover {
+    filter: brightness(1.08);
+  }
+}
+
+// --- Messages area ---
+.tg-chat-messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.tg-chat-welcome {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tg-chat-welcome-text {
+  margin: 0;
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+// --- FAQ / quick replies ---
+.tg-chat-faq {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  &--bar {
+    flex-wrap: nowrap;
+    padding: 8px 12px;
+    overflow-x: auto;
+    border-top: 1px solid $tg-border;
+  }
+}
+
+.tg-chat-faq-btn {
+  flex-shrink: 0;
+  padding: 6px 12px;
+  border: 1px solid $tg-border;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  color: $tg-text;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.15s;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+}
+
+// --- Bubbles ---
+.tg-chat-bubble-row {
+  display: flex;
+  margin-bottom: 12px;
+
+  &.is-visitor {
+    justify-content: flex-end;
+  }
+
+  &.is-admin {
+    justify-content: flex-start;
+  }
+}
+
+.tg-chat-bubble {
+  max-width: 82%;
+  padding: 8px 14px;
+  border-radius: 16px;
+  font-size: 14px;
+
+  &.is-visitor {
+    border-bottom-right-radius: 4px;
+    background: $tg-gold;
+    color: #111;
+  }
+
+  &.is-admin {
+    border-bottom-left-radius: 4px;
+    background: rgba(255, 255, 255, 0.08);
+    color: $tg-text;
+  }
+}
+
+.tg-chat-bubble-label {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+
+.tg-chat-bubble-text {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.tg-chat-bubble-time {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  opacity: 0.55;
+}
+
+.tg-chat-bubble.is-visitor .tg-chat-bubble-time {
+  color: #333;
+  opacity: 0.7;
+}
+
+// --- Input form ---
+.tg-chat-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid $tg-border;
+}
+
+.tg-chat-send-btn {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: $tg-gold;
+  color: #111;
+  cursor: pointer;
+  transition: filter 0.15s, opacity 0.15s;
+
+  &:hover:not(:disabled) {
+    filter: brightness(1.08);
+  }
+
+  &:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+}
+
+// --- Mobile tweaks ---
+@media (max-width: 480px) {
+  .tg-chat-window {
+    right: 8px;
+    bottom: 8px;
+    width: calc(100vw - 16px);
+    height: min(70vh, 560px);
+  }
+}

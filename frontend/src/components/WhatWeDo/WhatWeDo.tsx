@@ -143,11 +143,15 @@ const WhatWeDo = () => {
 												<span style={{ fontWeight: 600 }}>The xx</span>
 											</span>
 										</div>
-										<button onClick={handlePlaying}>
+										<button
+											type="button"
+											onClick={handlePlaying}
+											aria-label={playing ? t("pause") : t("play")}
+										>
 											{playing ? (
-												<PauseIcon size={30} />
+												<PauseIcon size={30} aria-hidden="true" />
 											) : (
-												<PlayIcon size={30} />
+												<PlayIcon size={30} aria-hidden="true" />
 											)}
 										</button>
 									</div>

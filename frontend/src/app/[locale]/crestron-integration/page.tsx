@@ -65,7 +65,6 @@ export default async function CrestronHome({
 	return (
 		<main>
 			<HeroParallax
-				// FIXME:
 				heading={t("crestronIntegration.heading")}
 				subheading={t("crestronIntegration.subheading")}
 				imgSrc="/services-crestron.jpg"

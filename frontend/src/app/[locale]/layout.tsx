@@ -13,6 +13,7 @@ import FloatContact from "@/components/layout/FloatContact/FloatContact";
 import { setRequestLocale } from "next-intl/server";
 import CookiesBanner from "@/components/CookiesBanner/CookiesBanner";
 import "@/scss/globals.scss";
+import ChatWidget from "@/components/ChatWidget/ChatWidget";
 
 const poppins = Poppins({
 	variable: "--font-poppins",
@@ -143,9 +144,10 @@ export default async function LocaleLayout({
 			</head>
 			<body className={`${poppins.variable} ${michroma.variable}`}>
 				<ScrollToTop />
-				<ScrollToTopBtn />
-				<FloatContact />
+				{/* <FloatContact /> */}
+				<ChatWidget />
 				<NextIntlClientProvider locale={locale}>
+					<ScrollToTopBtn />
 					<CookiesBanner />
 					<TransitionProvider>
 						<Header />
