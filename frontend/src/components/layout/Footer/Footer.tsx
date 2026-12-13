@@ -8,39 +8,10 @@ import { TransitionLink } from "@/components/TransitionLink";
 import CopyBtn from "@/components/CopyBtn/CopyBtn";
 import socials from "@/data/socials.json";
 import Lng from "@/components/common/Lng/Lng";
+import { getWeekday } from "@/utils/helpers";
+import { EMAIL } from "@/lib/constants";
+import workingHours from "@/data/workingHours.json";
 import "./Footer.scss";
-
-const workingHours = [
-	{
-		hours: "8:00 - 17:00",
-	},
-	{
-		hours: "8:00 - 17:00",
-	},
-	{
-		hours: "8:00 - 17:00",
-	},
-	{
-		hours: "8:00 - 17:00",
-	},
-	{
-		hours: "8:00 - 17:00",
-	},
-	{
-		hours: "9:00 - 15:00",
-	},
-	{
-		hours: null,
-	},
-];
-
-const MONDAY_DATE = new Date(2024, 0, 1);
-
-const getWeekday = (index: number, locale: string) => {
-	const date = new Date(MONDAY_DATE);
-	date.setDate(MONDAY_DATE.getDate() + index);
-	return new Intl.DateTimeFormat(locale, { weekday: "long" }).format(date);
-};
 
 const Footer = () => {
 	const t = useTranslations();
@@ -50,64 +21,70 @@ const Footer = () => {
 	return (
 		<footer className="footer">
 			<div className="footer__inner">
-				<nav className="footer__nav">
+				<div className="footer__nav">
 					<div>
-						<p style={{ marginBottom: 10 }}>{t("navigation")}</p>
-						<ul>
-							{navLinks.map((navLink, i) => {
-								return (
-									<li key={i}>
-										<TransitionLink
-											className={`footer-nav__link ${pathname === navLink.path ? "footer-nav__link--active" : ""}`}
-											href={navLink.path}
-										>
-											{t(navLink.label)}
-										</TransitionLink>
-									</li>
-								);
-							})}
-						</ul>
+						<h3 style={{ marginBottom: 10 }}>{t("navigation")}</h3>
+						<nav aria-label={t("navigation")}>
+							<ul>
+								{navLinks.map((navLink, i) => {
+									return (
+										<li key={i}>
+											<TransitionLink
+												className={`footer-nav__link ${pathname === navLink.path ? "footer-nav__link--active" : ""}`}
+												href={navLink.path}
+											>
+												{t(navLink.label)}
+											</TransitionLink>
+										</li>
+									);
+								})}
+							</ul>
+						</nav>
 					</div>
 					<div>
-						<p style={{ marginBottom: 10 }}>{t("nav.partners")}</p>
-						<ul>
-							<li>
-								<TransitionLink
-									className={`footer-nav__link ${pathname === "/crestron-integration" ? "footer-nav__link--active" : ""}`}
-									href="/crestron-integration"
-								>
-									Crestron
-								</TransitionLink>
-							</li>
-							<li>
-								<TransitionLink
-									className={`footer-nav__link ${pathname === "/loxone-smart-home" ? "footer-nav__link--active" : ""}`}
-									href="/loxone-smart-home"
-								>
-									Loxone
-								</TransitionLink>
-							</li>
-						</ul>
+						<h3 style={{ marginBottom: 10 }}>{t("nav.partners")}</h3>
+						<nav aria-label={t("nav.partners")}>
+							<ul>
+								<li>
+									<TransitionLink
+										className={`footer-nav__link ${pathname === "/crestron-integration" ? "footer-nav__link--active" : ""}`}
+										href="/crestron-integration"
+									>
+										{t("nav.crestron")}
+									</TransitionLink>
+								</li>
+								<li>
+									<TransitionLink
+										className={`footer-nav__link ${pathname === "/loxone-smart-home" ? "footer-nav__link--active" : ""}`}
+										href="/loxone-smart-home"
+									>
+										{t("nav.loxone")}
+									</TransitionLink>
+								</li>
+							</ul>
+						</nav>
 					</div>
 					<div>
-						<p style={{ marginBottom: 10 }}>{t("solutions")}</p>
-						<ul>
-							{technologies.map((technology, i) => {
-								return (
-									<li key={i}>
-										<TransitionLink
-											className={`footer-nav__link ${pathname === technology.path ? "footer-nav__link--active" : ""}`}
-											href={technology.path}
-										>
-											{t(technology.title)}
-										</TransitionLink>
-									</li>
-								);
-							})}
-						</ul>
+						<h3 style={{ marginBottom: 10 }}>{t("solutions")}</h3>
+						<nav aria-label={t("solutions")}>
+							<ul>
+								{technologies.map((technology, i) => {
+									return (
+										<li key={i}>
+											<TransitionLink
+												className={`footer-nav__link ${pathname === technology.path ? "footer-nav__link--active" : ""}`}
+												href={technology.path}
+											>
+												{t(technology.title)}
+											</TransitionLink>
+										</li>
+									);
+								})}
+							</ul>
+						</nav>
 					</div>
 					<div>
-						<p style={{ marginBottom: 10 }}>{t("contactUs")}</p>
+						<h3 style={{ marginBottom: 10 }}>{t("contactUs")}</h3>
 						<ul>
 							<li>P&A Vision s.r.o.</li>
 							<li>
@@ -115,6 +92,7 @@ const Footer = () => {
 									className="link"
 									href="https://maps.app.goo.gl/s5ke4cSpSFbSJHpWA"
 									target="_blank"
+									rel="noopener noreferrer"
 								>
 									Soběslavova 1381, Kročehlavy, 272 01 Kladno
 								</a>
@@ -136,14 +114,14 @@ const Footer = () => {
 								</a>
 							</li>
 							<li>
-								<a className="link" href="mailto:info@pavision.cz">
-									info@pavision.cz
+								<a className="link" href={`mailto:${EMAIL}`}>
+									{EMAIL}
 								</a>
 							</li>
 						</ul>
 					</div>
 					<div>
-						<p style={{ marginBottom: 10 }}>{t("footer.followUs")}</p>
+						<h3 style={{ marginBottom: 10 }}>{t("footer.followUs")}</h3>
 						<ul>
 							{socials.map((s, i) => {
 								return (
@@ -162,7 +140,7 @@ const Footer = () => {
 						</ul>
 					</div>
 					<div>
-						<p style={{ marginBottom: 10 }}>{t("workingHours")}</p>
+						<h3 style={{ marginBottom: 10 }}>{t("workingHours")}</h3>
 						<ul>
 							{workingHours.map((day, index) => {
 								return (
@@ -181,7 +159,7 @@ const Footer = () => {
 							})}
 						</ul>
 					</div>
-				</nav>
+				</div>
 				<a
 					href="https://www.loxone.com/cscz/partner/27201-sobeslavova-1381-krocehlavy-272-01-kladno/pa-vision-sro/"
 					target="_blank"
@@ -218,7 +196,7 @@ const Footer = () => {
 				<Lng />
 			</div>
 			<TransitionLink className="footer__logo" href="/">
-				<img src="/footer-logo.svg" alt="P&A Vision s.r.o. logo" />
+				<img src="/footer-logo.svg" alt="P&A Vision logo" />
 			</TransitionLink>
 		</footer>
 	);

@@ -10,33 +10,11 @@ import { Fragment } from "react";
 import ContactForm from "@/components/ContactForm/ContactForm";
 import ClockFillIcon from "@/components/icons/ClockFillIcon";
 import { EMAIL } from "@/lib/constants";
+import workingHours from "@/data/workingHours.json";
+import { getWeekday } from "@/utils/helpers";
 import "./Contacts.scss";
 
 const PAGE = "contacts";
-
-const workingHours = [
-	{
-		hours: "8:00 - 17:00",
-	},
-	{
-		hours: "8:00 - 17:00",
-	},
-	{
-		hours: "8:00 - 17:00",
-	},
-	{
-		hours: "8:00 - 17:00",
-	},
-	{
-		hours: "8:00 - 17:00",
-	},
-	{
-		hours: "9:00 - 15:00",
-	},
-	{
-		hours: null,
-	},
-];
 
 const team = [
 	{
@@ -68,14 +46,6 @@ const team = [
 		],
 	},
 ];
-
-const MONDAY_DATE = new Date(2024, 0, 1);
-
-const getWeekday = (index: number, locale: string) => {
-	const date = new Date(MONDAY_DATE);
-	date.setDate(MONDAY_DATE.getDate() + index);
-	return new Intl.DateTimeFormat(locale, { weekday: "long" }).format(date);
-};
 
 export async function generateMetadata({
 	params,
