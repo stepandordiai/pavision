@@ -191,10 +191,15 @@ const Header = () => {
 							{t("nav.bookAConsultation")}
 						</TransitionLink>
 						<button
+							type="button"
+							aria-label={menuOpen ? t("closeMenu") : t("openMenu")}
+							aria-expanded={menuOpen}
+							aria-controls="main-menu"
 							onClick={toggleMenu}
 							className={`menu-btn ${menuOpen ? "menu-btn--active" : ""}`}
 						>
 							<span
+								aria-hidden="true"
 								className={`menu-btn__center-line ${menuOpen ? "menu-btn__center-line--active" : ""}`}
 							></span>
 						</button>
@@ -310,7 +315,11 @@ const Header = () => {
 						</div>
 					</div>
 				</div>
-				<div className={`menu ${menuOpen ? "menu--active" : ""}`}>
+				<div
+					id="main-menu"
+					className={`menu ${menuOpen ? "menu--active" : ""}`}
+					inert={!menuOpen}
+				>
 					<div className="menu-inner">
 						<div
 							style={{

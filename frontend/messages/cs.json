@@ -26,6 +26,9 @@
 	"backToTop": "Zpět nahoru",
 	"play": "Přehrát",
 	"pause": "Pozastavit",
+	"language": "Jazyk",
+	"openMenu": "Otevřít menu",
+	"closeMenu": "Zavřít menu",
 
 	"hero": {
 		"title": "Chytrá domácnost a AV systémy na klíč",
