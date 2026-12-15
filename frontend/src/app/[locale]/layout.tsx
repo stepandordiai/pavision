@@ -15,6 +15,7 @@ import CookiesBanner from "@/components/CookiesBanner/CookiesBanner";
 import "@/scss/globals.scss";
 import ChatWidget from "@/components/ChatWidget/ChatWidget";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const poppins = Poppins({
 	variable: "--font-poppins",
@@ -157,6 +158,7 @@ export default async function LocaleLayout({
 					</TransitionProvider>
 				</NextIntlClientProvider>
 				<Analytics />
+				<SpeedInsights />
 			</body>
 		</html>
 	);
