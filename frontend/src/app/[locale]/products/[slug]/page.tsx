@@ -7,6 +7,7 @@ import Breadcrumbs from "@/components/common/Breadcrumbs/Breadcrumbs";
 import { TransitionLink } from "@/components/TransitionLink";
 import RelatedProducts from "@/components/RelatedProducts/RelatedProducts";
 import "./styles.scss";
+import Image from "next/image";
 
 export const revalidate = 86400;
 
@@ -94,11 +95,13 @@ export default async function ProductPage({ params }: ProductPageProps) {
 			<section className="section">
 				<div className="product-page-container">
 					<div className="product-page__img-container">
-						<img
+						<Image
 							style={{ margin: "0 auto" }}
 							width={500}
+							height={500}
 							src={product.img}
 							alt={product.name}
+							unoptimized
 						/>
 					</div>
 					<div className="product-page__content">
@@ -111,7 +114,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
 					</div>
 				</div>
 			</section>
-			<RelatedProducts category={product.category} />
+			<RelatedProducts category={product.category} id={product.id} />
 		</main>
 	);
 }

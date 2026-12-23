@@ -1,5 +1,13 @@
 @use "@/scss/mixins" as *;
 
+.related-products {
+	&__category {
+		padding: 10px;
+		border-radius: 10px;
+		background: #000;
+	}
+}
+
 .technology-products-container {
 	padding: 110px 20px 0;
 	display: flex;

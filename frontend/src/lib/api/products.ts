@@ -16,3 +16,12 @@ export async function getProductBySlug(slug: string) {
 
 	return { data, error };
 }
+
+// TODO: learn this
+export const getRelatedProducts = (category: string, id: number) =>
+	supabase
+		.from("products")
+		.select("id, slug, img, name, category, technology, brand")
+		.eq("category", category)
+		.neq("id", id)
+		.limit(8);
