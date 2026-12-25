@@ -9,13 +9,12 @@ import { routing } from "@/i18n/routing";
 import { BASE_URL } from "@/lib/constants";
 import { TransitionProvider } from "@/providers/TransitionProvider";
 import ScrollToTopBtn from "@/components/layout/ScrollToTopBtn/ScrollToTopBtn";
-import FloatContact from "@/components/layout/FloatContact/FloatContact";
 import { setRequestLocale } from "next-intl/server";
 import CookiesBanner from "@/components/CookiesBanner/CookiesBanner";
-import "@/scss/globals.scss";
 import ChatWidget from "@/components/ChatWidget/ChatWidget";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import "@/scss/globals.scss";
 
 const poppins = Poppins({
 	variable: "--font-poppins",
@@ -42,9 +41,6 @@ export const metadata: Metadata = {
 export function generateStaticParams() {
 	return routing.locales.map((locale) => ({ locale }));
 }
-
-// TODO: learn this
-// export const dynamicParams = false;
 
 // TODO: learn this
 export function generateJsonLd(locale: string) {
@@ -146,7 +142,6 @@ export default async function LocaleLayout({
 			</head>
 			<body className={`${poppins.variable} ${michroma.variable}`}>
 				<ScrollToTop />
-				{/* <FloatContact /> */}
 				<ChatWidget />
 				<NextIntlClientProvider locale={locale}>
 					<ScrollToTopBtn />

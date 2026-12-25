@@ -97,11 +97,6 @@ export default async function AboutUs({
 					>
 						{t("aboutUs.whoWeAre.title")}
 					</h2>
-					{/* <div className="about-us__desc">
-						{t.raw("aboutUs.whoWeAre.desc").map((txt: string, i: number) => {
-							return <p key={i}>{txt}</p>;
-						})}
-					</div> */}
 					<ScrollFillText
 						paragraphs={t.raw("aboutUs.whoWeAre.desc") as string[]}
 					/>
@@ -136,9 +131,7 @@ export default async function AboutUs({
 										style={{
 											display: "flex",
 											flexDirection: "column",
-											// justifyContent: "space-between",
 											gap: "10px",
-											// flexWrap: "wrap",
 										}}
 									>
 										<div>

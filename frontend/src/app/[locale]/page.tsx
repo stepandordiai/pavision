@@ -10,8 +10,8 @@ import { routing } from "@/i18n/routing";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import socials from "@/data/socials.json";
 import { BASE_URL } from "@/lib/constants";
-import "./Home.scss";
 import ContactUsBanner from "@/components/ContactUsBanner/ContactUsBanner";
+import "./Home.scss";
 
 export async function generateMetadata({
 	params,
@@ -25,7 +25,7 @@ export async function generateMetadata({
 	);
 
 	return {
-		title: t("title"),
+		title: { absolute: t("title") },
 		description: t("desc"),
 		alternates: {
 			canonical: `/${locale}`,
@@ -40,7 +40,14 @@ export async function generateMetadata({
 			description: t("desc"),
 			url: `/${locale}`,
 			type: "website",
-			images: "/pavision-og.png",
+			images: [
+				{
+					url: "/pavision-og.png",
+					width: 1200,
+					height: 630,
+					alt: "P&A Vision",
+				},
+			],
 		},
 	};
 }

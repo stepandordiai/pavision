@@ -56,8 +56,8 @@
 
 	"home": {
 		"meta": {
-			"title": "Chytrá domácnost | Crestron, Loxone, Lutron | P&A Vision",
-			"desc": "Návrh a instalace chytré domácnosti, osvětlení, audia/videa a sítí po celé ČR i v EU. Integrátor Crestron, Loxone a Lutron. Domluvte si konzultaci."
+			"title": "Chytrá domácnost na klíč po celé ČR | P&A Vision",
+			"desc": "Návrh, instalace a servis chytré domácnosti po celé ČR, od Prahy po Brno a Ostravu. Systémy Loxone, Crestron a Lutron. První konzultace zdarma."
 		},
 
 		"whatWeDo": {
@@ -117,17 +117,14 @@
 		"author": "Autor",
 		"signIn": "Přihlásit se"
 	},
-
 	"brands": {
 		"heading": "Systémy a značky, se kterými pracujeme"
 	},
-
 	"products": {
 		"meta": {
-			"title": "Crestron dotykové panely a programové moduly",
-			"description": "Crestron dotykové panely, řídicí hardware a hotové programové moduly pro chytrou domácnost. Dodáváme a programujeme jako integrátor Crestron."
+			"title": "Produkty Crestron, Loxone, UniFi a Sonos",
+			"description": "Produkty Crestron, Loxone, UniFi a Sonos a hotové moduly pro SIMPL Windows. Dodáme, nainstalujeme a naprogramujeme po celé ČR. Cenu pošleme na dotaz."
 		},
-
 		"relatedProducts": "Mohlo by vás zajímat",
 		"askForPricing": "Poptat cenu",
 		"findOutMore": "Zjistěte více",
@@ -141,11 +138,10 @@
 		"all": "Vše",
 		"noResults": "Žádné produkty neodpovídají zvoleným filtrům."
 	},
-
 	"aboutUs": {
 		"meta": {
-			"title": "O nás | Integrátor chytré domácnosti Crestron",
-			"desc": "Poznejte tým P&A Vision: programátoři chytrých domácností s více než 15 lety praxe z Velké Británie. Crestron, Loxone, Lutron. Kladno, působíme v celé EU."
+			"title": "O nás | Tým pro chytré domácnosti po celé ČR",
+			"desc": "Poznejte tým P&A Vision z Kladna. Přes 15 let praxe z Velké Británie, chytré domácnosti Crestron, Loxone a Lutron navrhujeme a instalujeme po celé ČR."
 		},
 
 		"title": "O nás",
@@ -170,7 +166,7 @@
 	"forDevs": {
 		"meta": {
 			"title": "Chytrá domácnost pro developery a bytové domy",
-			"description": "Chytrá domácnost a automatizace pro developery a bytové domy. Nižší náklady, vyšší hodnota bytů. Loxone, Crestron, Lutron: návrh, realizace, revize."
+			"description": "Chytré byty a bytové domy pro developery po celé ČR: přístup, vytápění, osvětlení i měření energií. Návrh, realizace a revize s jedním partnerem."
 		},
 		"heading": "Chytré technologie pro developerské projekty",
 		"subheading": "vyšší prodejní cena bytů · nižší náklady na realizaci · rychlejší prodej.",
@@ -290,8 +286,8 @@
 
 	"forArchitects": {
 		"meta": {
-			"title": "Chytrá domácnost pro architekty vil a rezidencí",
-			"description": "Architekti vil a rezidencí: spolupracujte s integrátorem Crestron, Loxone a Lutron. Technická podpora od konceptu po předání. Působíme v celé EU."
+			"title": "Chytrá domácnost pro architekty | Spolupráce",
+			"description": "Technický partner pro architekty po celé ČR. Chytrou domácnost Crestron, Loxone a Lutron navrhneme, zkoordinujeme a nainstalujeme od studie po předání."
 		},
 		"heading": "Váš návrh, dokonale propojený. Technický partner pro architekty vil a luxusních rezidencí.",
 		"subheading": "Spolupracujeme s architekty od raného konceptu, aby bylo osvětlení, stínění, audio/video i řízení klimatu součástí návrhu, a ne dodatečným zásahem do něj.",
@@ -440,8 +436,8 @@
 
 	"loxoneSmartHome": {
 		"meta": {
-			"title": "Loxone chytrý dům | Instalace a programování",
-			"description": "Certifikovaný Loxone Silver Partner: návrh, instalace, programování a servis. Osvětlení, vytápění, stínění, zabezpečení a fotovoltaika v jednom systému."
+			"title": "Chytrá domácnost Loxone | Instalace po celé ČR",
+			"description": "Systém Loxone na klíč od certifikovaného Silver Partnera. Návrh, instalace, programování a servis po celé ČR. První konzultace zdarma."
 		},
 		"heading": "Instalace a programování chytré domácnosti Loxone",
 		"subheading": "Navrhujeme, instalujeme a programujeme chytré domácnosti Loxone pro rodinné domy a byty. Osvětlení, vytápění, stínění, zabezpečení, audio i energie v jednom systému, který ovládáte z jedné aplikace.",
@@ -618,7 +614,7 @@
 	"crestronIntegration": {
 		"meta": {
 			"title": "Crestron integrátor v ČR | Chytrá domácnost",
-			"description": "Crestron integrátor pro vily a rezidence: návrh, instalace, programování a servis. Osvětlení, AV, stínění, klimatizace a zabezpečení v jednom systému."
+			"description": "Crestron pro vily, rezidence a firmy: návrh, instalace, programování a servis po celé ČR. Přes 15 let praxe v týmu. První konzultace zdarma."
 		},
 		"heading": "Crestron – Chytrá domácnost a domácí automatizace",
 		"subheading": "Získejte úplnou kontrolu nad svým domovem prostřednictvím jedné inteligentní platformy. Crestron propojuje osvětlení, vytápění, chlazení, zabezpečení, multimédia, stínění i řízení vstupu do jednoho luxusního systému chytré domácnosti.",
@@ -820,13 +816,11 @@
 			}
 		]
 	},
-
 	"lighting": {
 		"meta": {
-			"title": "Chytré osvětlení | Řízení světel, DALI, scény",
-			"description": "Chytré osvětlení pro vily a domy: světelné scény, stmívání, automatika podle přítomnosti a denního světla. Crestron, Lutron, Loxone, DALI."
+			"title": "Chytré osvětlení domu | Návrh a instalace",
+			"description": "Chytré osvětlení domu na klíč: světelné scény, stmívání a řízení DALI v systémech Loxone, Crestron a Lutron. Návrh, instalace a servis po celé ČR."
 		},
-
 		"hero": {
 			"heading": "Chytré osvětlení pro vily a rodinné domy",
 			"subheading": "Navrhujeme a instalujeme řízení osvětlení Crestron, Lutron a Loxone. Světelné scény, plynulé stmívání a automatika podle přítomnosti a denního světla, bez řady vypínačů na každé stěně.",
@@ -840,7 +834,6 @@
 				"Pracujeme se třemi systémy, které patří k nejspolehlivějším na trhu: Crestron, Lutron a Loxone. Každý má jiné silné stránky, a proto vybíráme podle velikosti domu, vašich požadavků a rozpočtu, ne podle jedné značky."
 			]
 		},
-
 		"section1": {
 			"heading": "Světelné scény jedním stiskem",
 			"paragraphs": [
@@ -849,7 +842,6 @@
 			],
 			"imgAlt": "Klávesnice na stěně pro ovládání světelných scén"
 		},
-
 		"section2": {
 			"heading": "Automatika podle přítomnosti a denního světla",
 			"paragraphs": [
@@ -858,7 +850,6 @@
 			],
 			"imgAlt": "Senzor přítomnosti a automatické osvětlení chodby"
 		},
-
 		"section3": {
 			"heading": "Cirkadiánní osvětlení, které sleduje den",
 			"paragraphs": [
@@ -962,8 +953,8 @@
 
 	"homeAccess": {
 		"meta": {
-			"title": "Chytré zámky a přístupové systémy pro dům",
-			"description": "Chytré zámky, bezklíčový vstup, videotelefony a ovládání bran propojené s chytrou domácností. Vzdálený přístup z telefonu. Návrh a instalace."
+			"title": "Chytré přístupové systémy a zámky pro dům",
+			"description": "Chytré přístupové systémy pro domy a firmy: bezklíčový vstup, chytré zámky, videotelefony a ovládání bran. Návrh, instalace a servis po celé ČR."
 		},
 		"title": "Chytré zámky a přístupové systémy pro dům",
 		"subtitle": "Navrhujeme a instalujeme bezklíčový vstup, videotelefony a ovládání bran propojené s chytrou domácností Crestron a Loxone. Víte, kdo přichází, a dveře otevřete odkudkoli.",
@@ -1103,8 +1094,8 @@
 
 	"cinemaAndVideo": {
 		"meta": {
-			"title": "Domácí kino a multiroom video | Crestron",
-			"description": "Návrh a instalace domácího kina, projekce a chytrých televizí s rozvodem videa do více místností. Jedno ovládání pro celý dům, Crestron."
+			"title": "Domácí kino na klíč | Návrh a instalace v ČR",
+			"description": "Domácí kino na klíč: návrh, projekce, ozvučení a rozvod videa do více místností s jedním ovládáním. Instalace po celé ČR. První konzultace zdarma."
 		},
 		"heading": "Video a domácí kino",
 		"title": "Domácí kino a video systémy na míru",
@@ -1245,7 +1236,7 @@
 	"audio": {
 		"meta": {
 			"title": "Multiroom audio a ozvučení domu | Sonos, B&W",
-			"description": "Multiroom ozvučení, Hi-Fi a stropní reproduktory pro vily a domy. Sonos, Denon, Marantz, Bowers & Wilkins. Návrh a instalace. Domluvte konzultaci."
+			"description": "Multiroom audio a ozvučení domu na klíč: Sonos, Bowers & Wilkins, Denon a Marantz. Návrh, instalace a servis po celé ČR. První konzultace zdarma."
 		},
 		"heading": "Audio",
 		"title": "Multiroom audio a ozvučení domu",
@@ -1385,8 +1376,8 @@
 
 	"shades": {
 		"meta": {
-			"title": "Chytré stínění | Elektrické žaluzie a rolety",
-			"description": "Chytré stínění pro vily a domy: motorické žaluzie, rolety, markýzy a plisé v jednom systému s osvětlením a klimatem. Návrh a instalace v celé ČR."
+			"title": "Chytré žaluzie a rolety | Automatické stínění",
+			"description": "Automatické stínění domu: chytré žaluzie, rolety, markýzy a plisé, které reagují na slunce, vítr i teplotu. Loxone a Crestron. Instalace po celé ČR."
 		},
 		"heading": "Stínění",
 		"title": "Chytré stínění a elektrické žaluzie pro vily a domy",
@@ -1526,8 +1517,8 @@
 
 	"climate": {
 		"meta": {
-			"title": "Chytré vytápění a klimatizace | Termostaty",
-			"description": "Chytré řízení vytápění, chlazení a větrání po místnostech. Termostaty, rozvrhy a ovládání z telefonu v jednom systému Crestron nebo Loxone. Celá ČR."
+			"title": "Chytré vytápění a řízení klimatizace domu",
+			"description": "Chytré řízení vytápění, klimatizace a větrání po místnostech, z telefonu i automaticky. Loxone a Crestron. Návrh, instalace a servis po celé ČR."
 		},
 		"heading": "Klima",
 		"title": "Chytré vytápění, chlazení a větrání pro vily a domy",
@@ -1661,8 +1652,8 @@
 
 	"security": {
 		"meta": {
-			"title": "Zabezpečení domu | Alarm, kamery, Jablotron",
-			"description": "Zabezpečení domu a vily: zabezpečovací systémy Jablotron, Paradox a Risco, kamery Ubiquiti a přístupy v jednom systému. Návrh a instalace."
+			"title": "Zabezpečovací systémy pro dům | Alarm a kamery",
+			"description": "Zabezpečovací systémy pro dům na klíč: alarmy Jablotron, Paradox a Risco, kamery Ubiquiti a napojení na chytrou domácnost. Instalace a servis po celé ČR."
 		},
 		"heading": "Zabezpečení",
 		"title": "Zabezpečení domu a vily: alarm, kamery a čidla v jednom systému",
@@ -1849,8 +1840,8 @@
 
 	"contacts": {
 		"meta": {
-			"title": "Kontakt | Integrátor Crestron a Loxone",
-			"description": "Plánujete chytrou domácnost, AV nebo osvětlení? Kontaktujte P&A Vision, integrátora Crestron, Loxone a Lutron v Kladně u Prahy. První konzultace zdarma."
+			"title": "Kontakt | Chytrá domácnost po celé ČR",
+			"description": "Plánujete chytrou domácnost? Zavolejte +420 775 632 426 nebo napište. Sídlíme v Kladně u Prahy, pracujeme po celé ČR. První konzultace zdarma."
 		},
 
 		"heading": "Kontaktujte nás – konzultace chytré domácnosti zdarmas",
@@ -1880,8 +1871,8 @@
 
 	"appointment": {
 		"meta": {
-			"title": "Domluvit schůzku | Nezávazná konzultace",
-			"description": "Domluvte si nezávaznou konzultaci chytré domácnosti a AV. Vyberte si volný termín v kalendáři, první konzultace je zdarma. Crestron, Loxone, Lutron."
+			"title": "Konzultace chytré domácnosti zdarma",
+			"description": "Plánujete chytrou domácnost? Vyberte si volný termín v kalendáři, první konzultace je zdarma a nezávazná. Loxone, Crestron a Lutron po celé ČR."
 		},
 		"selected": "vybráno",
 		"pickADateHint": "Vyberte datum v kalendáři a zobrazte dostupné časy",

@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { getProducts } from "@/lib/api/products";
 import ProductCard from "@/components/ProductCard/ProductCard";
 import classNames from "classnames";
 import ChevronDownIcon from "@/components/icons/ChevronDownIcon";
@@ -22,10 +21,9 @@ const initFilter = {
 	category: "",
 };
 
-export default function ProductsClient() {
+export default function ProductsClient({ products }: { products: Product[] }) {
 	const t = useTranslations();
 
-	const [products, setProducts] = useState<Product[]>([]);
 	const [filterVisible, setFilterVisible] = useState(false);
 	const [filter, setFilter] = useState(initFilter);
 
@@ -35,10 +33,6 @@ export default function ProductsClient() {
 			brand: params.get("brand") ?? "",
 			category: params.get("category") ?? "",
 		});
-	}, []);
-
-	useEffect(() => {
-		getProducts().then(({ data }) => setProducts(data ?? []));
 	}, []);
 
 	const uniqueBrands = [...new Set(products.map((product) => product.brand))];
@@ -245,8 +239,8 @@ export default function ProductsClient() {
 			) : (
 				<div ref={listRef}>
 					<div className="products-grid">
-						{filteredProducts.map((product, i) => {
-							return <ProductCard key={i} product={product} />;
+						{filteredProducts.map((product) => {
+							return <ProductCard key={product.id} product={product} />;
 						})}
 					</div>
 				</div>
