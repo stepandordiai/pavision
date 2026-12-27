@@ -888,6 +888,26 @@
 			],
 			"imgAlt": "Heat pump and heat recovery unit connected to the smart home system"
 		},
+		"integration": {
+			"title": "We can connect your air conditioning or heat pump too",
+			"text": "We bring devices from different manufacturers into one Loxone or Crestron system. Most often we use Modbus, a standard way of communicating that many heat pumps, air conditioners and ventilation units support.",
+			"items": [
+				{
+					"name": "The real status of your devices",
+					"text": "The system doesn't just send commands. It also reads temperatures, the operating mode and any faults, if the device provides them."
+				},
+				{
+					"name": "No reliance on the cloud",
+					"text": "Communication runs over a cable inside your home, so it works even without the internet."
+				},
+				{
+					"name": "Works with solar panels",
+					"text": "The system can use surplus energy from your roof or battery for heating, cooling or hot water."
+				}
+			],
+			"note": "Not sure if your device supports this? Send us the brand and exact model, and we'll check.",
+			"link": "Check my device"
+		},
 		"section3": {
 			"heading": "Schedules, presence and shading",
 			"paragraphs": [

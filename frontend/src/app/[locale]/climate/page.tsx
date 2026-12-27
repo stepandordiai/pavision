@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import ContactUsBanner from "@/components/ContactUsBanner/ContactUsBanner";
 import Faqs from "@/components/Faqs/Faqs";
+import { TransitionLink } from "@/components/TransitionLink";
 import "./styles.scss";
 
 const PAGE = "climate";
@@ -54,7 +55,6 @@ export default async function Climate({
 			<HeroParallax
 				heading={t("climate.title")}
 				subheading={t("climate.subtitle")}
-				// TODO: hotlinked Crestron image, replace with your own photo in /public
 				imgSrc="https://kenticoprod.azureedge.net/kenticoblob/crestron/media/crestron/generalsiteimages/residential_enduser_new/product-thermostat-thumn.jpg"
 				secondaryBtnTxt={t("climate.exploreBtn")}
 				imgAlt={t("climate.imgAlt")}
@@ -94,12 +94,11 @@ export default async function Climate({
 			<section className="technology-section">
 				<h2 className="section__title">{t("climate.section1.heading")}</h2>
 				<div className="technology-section-container">
-					{/* TODO: hotlinked Crestron image, replace with your own photo in /public */}
 					<img
 						style={{
 							borderRadius: 10,
 						}}
-						src="https://kenticoprod.azureedge.net/kenticoblob/crestron/media/crestron/generalsiteimages/residential_enduser_new/product-thermostats-thoughtfully-designed.jpg"
+						src="/climate/02.webp"
 						alt={t("climate.section1.imgAlt")}
 					/>
 					<div>
@@ -119,6 +118,32 @@ export default async function Climate({
 					</div>
 				</div>
 			</section>
+			<section className="technology-section">
+				<h2 className="section__title">{t("climate.integration.title")}</h2>
+				<p>{t("climate.integration.text")}</p>
+				<div className="climate__flex-container">
+					{(
+						t.raw("climate.integration.items") as {
+							name: string;
+							text: string;
+						}[]
+					).map((item) => (
+						<div className="climate__container" key={item.name}>
+							<h3>{item.name}</h3>
+							<p>{item.text}</p>
+						</div>
+					))}
+				</div>
+				<p>{t("climate.integration.note")}</p>
+				<TransitionLink
+					style={{ alignSelf: "flex-start" }}
+					href="/contacts"
+					className="link"
+				>
+					{t("climate.integration.link")}
+				</TransitionLink>
+			</section>
+
 			<section className="technology-section">
 				<h2 className="section__title">{t("climate.section3.heading")}</h2>
 				<div className="technology-section-container">

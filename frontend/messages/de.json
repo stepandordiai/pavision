@@ -888,6 +888,26 @@
 			],
 			"imgAlt": "Wärmepumpe und Lüftungsgerät mit dem Smart-Home-System verbunden"
 		},
+		"integration": {
+			"title": "Wir binden auch Ihre Klimaanlage oder Wärmepumpe ein",
+			"text": "Wir verbinden Geräte verschiedener Hersteller zu einem System mit Loxone oder Crestron. Meist nutzen wir dafür Modbus, einen Kommunikationsstandard, den viele Wärmepumpen, Klimaanlagen und Lüftungsanlagen unterstützen.",
+			"items": [
+				{
+					"name": "Der tatsächliche Gerätestatus",
+					"text": "Das System sendet nicht nur Befehle, sondern liest auch Temperaturen, Betriebsart und mögliche Störungen aus, sofern das Gerät diese Daten bereitstellt."
+				},
+				{
+					"name": "Unabhängig von der Cloud",
+					"text": "Die Kommunikation läuft per Kabel direkt im Haus und funktioniert daher auch ohne Internet."
+				},
+				{
+					"name": "Zusammenspiel mit Photovoltaik",
+					"text": "Überschüsse vom Dach oder aus der Batterie kann das System zum Heizen, Kühlen oder für Warmwasser nutzen."
+				}
+			],
+			"note": "Sie wissen nicht, ob Ihr Gerät das kann? Senden Sie uns Marke und genaue Typenbezeichnung, wir prüfen es.",
+			"link": "Mein Gerät prüfen lassen"
+		},
 		"section3": {
 			"heading": "Zeitpläne, Anwesenheit und Beschattung",
 			"paragraphs": [

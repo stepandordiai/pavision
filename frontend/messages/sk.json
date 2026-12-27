@@ -886,6 +886,26 @@
 			],
 			"imgAlt": "Tepelné čerpadlo a rekuperačná jednotka prepojené so systémom inteligentnej domácnosti"
 		},
+		"integration": {
+			"title": "Pripojíme aj vašu klimatizáciu alebo tepelné čerpadlo",
+			"text": "Zariadenia rôznych výrobcov prepojíme do jedného systému Loxone alebo Crestron. Najčastejšie cez Modbus, čo je štandardná komunikácia, ktorú podporuje mnoho tepelných čerpadiel, klimatizácií a rekuperácií.",
+			"items": [
+				{
+					"name": "Skutočný stav zariadenia",
+					"text": "Systém nielen posiela povely, ale aj číta teploty, režim a prípadné poruchy, ak ich zariadenie poskytuje."
+				},
+				{
+					"name": "Bez závislosti od cloudu",
+					"text": "Komunikácia prebieha po kábli priamo v dome, takže funguje aj bez internetu."
+				},
+				{
+					"name": "Spolupráca s fotovoltikou",
+					"text": "Prebytky zo strechy alebo batérie môže systém využiť na vykurovanie, chladenie alebo ohrev vody."
+				}
+			],
+			"note": "Neviete, či to vaše zariadenie dokáže? Pošlite nám značku a presný typ, overíme to.",
+			"link": "Overiť moje zariadenie"
+		},
 		"section3": {
 			"heading": "Rozvrhy, prítomnosť a spolupráca s tienením",
 			"paragraphs": [

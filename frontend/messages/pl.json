@@ -888,6 +888,26 @@
 			],
 			"imgAlt": "Pompa ciepła i rekuperator połączone z systemem inteligentnego domu"
 		},
+		"integration": {
+			"title": "Podłączymy też Twoją klimatyzację lub pompę ciepła",
+			"text": "Urządzenia różnych producentów łączymy w jeden system Loxone lub Crestron. Najczęściej używamy Modbus, czyli standardu komunikacji obsługiwanego przez wiele pomp ciepła, klimatyzatorów i rekuperatorów.",
+			"items": [
+				{
+					"name": "Rzeczywisty stan urządzenia",
+					"text": "System nie tylko wysyła polecenia, ale też odczytuje temperatury, tryb pracy i ewentualne usterki, jeśli urządzenie je udostępnia."
+				},
+				{
+					"name": "Niezależność od chmury",
+					"text": "Komunikacja odbywa się po kablu bezpośrednio w domu, więc działa także bez internetu."
+				},
+				{
+					"name": "Współpraca z fotowoltaiką",
+					"text": "Nadwyżki energii z dachu lub magazynu system może wykorzystać do ogrzewania, chłodzenia lub podgrzewania wody."
+				}
+			],
+			"note": "Nie wiesz, czy Twoje urządzenie to obsługuje? Wyślij nam markę i dokładny model, a my to sprawdzimy.",
+			"link": "Sprawdź moje urządzenie"
+		},
 		"section3": {
 			"heading": "Harmonogramy, obecność i współpraca z roletami",
 			"paragraphs": [
