@@ -1885,7 +1885,10 @@
 		"submit": "Odoslať",
 		"loading": "Odosiela sa...",
 		"success": "Úspešne odoslané!",
-		"optional": "nepovinné"
+		"optional": "nepovinné",
+		"bookAFreeConsultation": "Konzultácia zdarma",
+		"bookAFreeConsultationDesc": "Vyberte si termín, ktorý vám vyhovuje. Nezáväzne.",
+		"chooseATime": "Vybrať termín"
 	},
 
 	"contactUsBanner": {

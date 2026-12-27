@@ -1886,7 +1886,10 @@
 		"submit": "Absenden",
 		"loading": "Wird gesendet...",
 		"success": "Erfolgreich gesendet!",
-		"optional": "optional"
+		"optional": "optional",
+		"bookAFreeConsultation": "Kostenlose Beratung",
+		"bookAFreeConsultationDesc": "Wählen Sie einen passenden Termin. Unverbindlich.",
+		"chooseATime": "Termin wählen"
 	},
 
 	"contactUsBanner": {

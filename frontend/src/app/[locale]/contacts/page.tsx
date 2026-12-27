@@ -12,6 +12,8 @@ import ClockFillIcon from "@/components/icons/ClockFillIcon";
 import { EMAIL } from "@/lib/constants";
 import workingHours from "@/data/workingHours.json";
 import { getWeekday } from "@/utils/helpers";
+import CalendarIcon from "@/components/icons/CalendarIcon";
+import { TransitionLink } from "@/components/TransitionLink";
 import "./Contacts.scss";
 
 const PAGE = "contacts";
@@ -20,11 +22,11 @@ const team = [
 	{
 		name: "Petr Fojtů",
 		position: "aboutUs.ourTeam.programmer",
-		tel: "+420775632426",
+		tel: "+420 775 632 426",
 		email: "petr.fojtu@pavision.cz",
 		socials: [
 			{
-				label: "Whatsapp",
+				label: "WhatsApp",
 				url: "https://wa.me/420775632426",
 			},
 		],
@@ -32,11 +34,11 @@ const team = [
 	{
 		name: "Oleksandr Honcharenko",
 		position: "aboutUs.ourTeam.programmer",
-		tel: "+420777049617",
+		tel: "+420 777 049 617",
 		email: "alex@pavision.cz",
 		socials: [
 			{
-				label: "Whatsapp",
+				label: "WhatsApp",
 				url: "https://wa.me/420777049617",
 			},
 			{
@@ -98,6 +100,25 @@ export default async function Contacts({
 						<div
 							style={{
 								display: "flex",
+								alignItems: "flex-start",
+								flexDirection: "column",
+								gap: 10,
+							}}
+						>
+							<div className="contacts__icon-title">
+								<CalendarIcon />
+								<h2 style={{ fontSize: "18px", fontWeight: 500 }}>
+									{t("contacts.bookAFreeConsultation")}
+								</h2>
+							</div>
+							<p>{t("contacts.bookAFreeConsultationDesc")}</p>
+							<TransitionLink href="/appointment" className="link">
+								{t("contacts.chooseATime")}
+							</TransitionLink>
+						</div>
+						<div
+							style={{
+								display: "flex",
 								flexDirection: "column",
 								gap: 10,
 							}}
@@ -131,7 +152,10 @@ export default async function Contacts({
 												}}
 											>
 												<TelIcon />
-												<a className="link" href={`tel:${member.tel}`}>
+												<a
+													className="link"
+													href={`tel:${member.tel.replaceAll(" ", "")}`}
+												>
 													{member.tel}
 												</a>
 												<span>

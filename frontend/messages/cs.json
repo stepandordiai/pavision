@@ -1878,7 +1878,10 @@
 		"submit": "Odeslat",
 		"loading": "Odesílám...",
 		"success": "Úspěšně odesláno!",
-		"optional": "nepovinné"
+		"optional": "nepovinné",
+		"bookAFreeConsultation": "Konzultace zdarma",
+		"bookAFreeConsultationDesc": "Vyberte si termín, který vám vyhovuje. Nezávazně.",
+		"chooseATime": "Vybrat termín"
 	},
 
 	"contactUsBanner": {

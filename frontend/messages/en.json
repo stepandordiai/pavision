@@ -1882,7 +1882,10 @@
 		"submit": "Submit",
 		"loading": "Sending...",
 		"success": "Successfully sent!",
-		"optional": "optional"
+		"optional": "optional",
+		"bookAFreeConsultation": "Book a free consultation",
+		"bookAFreeConsultationDesc": "Pick a time that suits you. No obligation.",
+		"chooseATime": "Choose a time"
 	},
 
 	"contactUsBanner": {
