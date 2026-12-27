@@ -4,6 +4,7 @@ import { routing } from "@/i18n/routing";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import ContactUsBanner from "@/components/ContactUsBanner/ContactUsBanner";
 import Faqs from "@/components/Faqs/Faqs";
+import { TransitionLink } from "@/components/TransitionLink";
 import "./styles.scss";
 
 const PAGE = "audio";
@@ -54,7 +55,6 @@ export default async function Audio({
 			<HeroParallax
 				heading={t("title")}
 				subheading={t("subtitle")}
-				// TODO: hotlinked Bowers & Wilkins image — replace with your own photo in /public
 				imgSrc="https://www.bowerswilkins.com/on/demandware.static/-/Sites-master-catalog-soundunited/default/dw0b413071/bowers/Rich-Content/bandw_formationbar_be_desktop.jpg"
 				secondaryBtnTxt={t("exploreBtn")}
 				imgAlt={t("imgAlt")}
@@ -122,14 +122,21 @@ export default async function Audio({
 			<section className="technology-section">
 				<h2 className="section__title">{t("section6.heading")}</h2>
 				<p>{t("section6.intro")}</p>
-				{(t.raw("section6.items") as { name: string; text: string }[]).map(
-					(item) => (
-						<div key={item.name}>
-							<h3>{item.name}</h3>
-							<p>{item.text}</p>
-						</div>
-					),
-				)}
+				<div className="audio__flex-container">
+					{(t.raw("section6.items") as { name: string; text: string }[]).map(
+						(item, i, items) => (
+							<div className="audio__container" key={item.name}>
+								<h3>{item.name}</h3>
+								<p>{item.text}</p>
+								{i === items.length - 1 && (
+									<TransitionLink href="/crestron-integration" className="link">
+										{t("moreAboutCrestron")}
+									</TransitionLink>
+								)}
+							</div>
+						),
+					)}
+				</div>
 			</section>
 			<section className="technology-section">
 				<h2 className="section__title">{t("section7.heading")}</h2>
