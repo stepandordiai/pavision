@@ -1844,6 +1844,14 @@
 			{
 				"q": "Ist Crestron besser als viele einzelne Smart-Home-Apps?",
 				"a": "Der Vorteil von Crestron ist die Zentralisierung. Statt viele Apps zu verwalten, steuern Sie alle Systeme über eine Plattform."
+			},
+			{
+				"q": "Bieten Sie eigene Crestron-Module an?",
+				"a": "Ja. Wir programmieren eigene Module für SIMPL Windows, zum Beispiel für UniFi Access. Fertige Module können Sie einzeln kaufen, und für andere Geräte entwickeln wir ein Modul nach Maß, sofern deren Schnittstelle das zulässt.",
+				"link": {
+					"label": "Crestron-Module ansehen",
+					"href": "/products?brand=Crestron&category=Program+modules"
+				}
 			}
 		]
 	},

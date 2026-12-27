@@ -838,6 +838,14 @@
 			{
 				"q": "Je Crestron lepší než několik samostatných aplikací pro chytrou domácnost?",
 				"a": "Výhodou Crestronu je centralizace. Místo správy mnoha aplikací ovládají uživatelé všechny systémy z jedné platformy."
+			},
+			{
+				"q": "Nabízíte vlastní moduly pro Crestron?",
+				"a": "Ano. Programujeme vlastní moduly pro SIMPL Windows, například pro UniFi Access. Hotové moduly si můžete koupit samostatně a pro jiná zařízení vám modul vytvoříme na míru, pokud to jejich komunikační rozhraní umožňuje.",
+				"link": {
+					"label": "Zobrazit moduly pro Crestron",
+					"href": "/products?brand=Crestron&category=Program+modules"
+				}
 			}
 		]
 	},

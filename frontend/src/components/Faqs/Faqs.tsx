@@ -3,11 +3,13 @@
 import { useState } from "react";
 import ChevronDownIcon from "../icons/ChevronDownIcon";
 import { useTranslations } from "next-intl";
+import { TransitionLink } from "../TransitionLink";
 import "./styles.scss";
 
 interface Faq {
 	q: string;
 	a: string;
+	link?: { label: string; href: string };
 }
 
 type FaqsProps = {
@@ -27,7 +29,6 @@ export default function Faqs({ faqs }: FaqsProps) {
 		);
 	};
 
-	// FAQPage
 	const jsonLd = {
 		"@context": "https://schema.org",
 		"@type": "FAQPage",
@@ -47,7 +48,7 @@ export default function Faqs({ faqs }: FaqsProps) {
 			<section className="faqs-section">
 				<h2 className="faqs-section__title">{t("faqs.heading")}</h2>
 				<div className="faqs-list">
-					{(t.raw(faqs) as Faq[]).map(({ q, a }, i) => {
+					{(t.raw(faqs) as Faq[]).map(({ q, a, link }, i) => {
 						return (
 							<div
 								key={i}
@@ -74,9 +75,21 @@ export default function Faqs({ faqs }: FaqsProps) {
 									id={`faq-a-${i}`}
 									role="region"
 									aria-labelledby={`faq-q-${i}`}
+									inert={!expandedFaq[i]}
 									className={`faqs-a-container ${expandedFaq[i] ? "faqs-a-container--expanded" : ""}`}
 								>
-									<p className="faqs-a">{a}</p>
+									<div className="faqs__a-container">
+										<p>{a}</p>
+										{link && (
+											<TransitionLink
+												style={{ alignSelf: "flex-start" }}
+												href={link.href}
+												className="link"
+											>
+												{link.label}
+											</TransitionLink>
+										)}
+									</div>
 								</div>
 							</div>
 						);
