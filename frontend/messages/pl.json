@@ -1799,6 +1799,31 @@
 			}
 		},
 
+		"existingSystem": {
+			"title": "Serwis i przejęcie istniejącego systemu Crestron",
+			"text": "Instalator przestał odpowiadać, coś nie działa albo potrzebne są zmiany? Zajmujemy się także systemami Crestron zainstalowanymi przez inne firmy.",
+			"items": [
+				{
+					"name": "Kontrola systemu",
+					"text": "Sprawdzamy procesor, panele, sieć i podłączone urządzenia i informujemy, w jakim stanie jest system."
+				},
+				{
+					"name": "Naprawy i zmiany w programie",
+					"text": "Usuwamy błędy, zmieniamy sceny i sterowanie lub dodajemy nowe urządzenia."
+				},
+				{
+					"name": "Modernizacja",
+					"text": "Wymieniamy przestarzały procesor lub panele i zachowujemy to, co działa dobrze."
+				},
+				{
+					"name": "Długoterminowy serwis",
+					"text": "Tworzymy kopię zapasową i dokumentację programu oraz dalej opiekujemy się systemem."
+				}
+			],
+			"note": "Najszybciej jest z programem źródłowym od pierwotnego instalatora. Jeśli go brakuje, i tak warto się odezwać. Część programu lub cały program może wtedy wymagać napisania od nowa, o czym poinformujemy z góry.",
+			"link": "Opisz problem z systemem"
+		},
+
 		"faqs": [
 			{
 				"q": "Czym jest Crestron Home?",

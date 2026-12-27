@@ -793,6 +793,31 @@
 			}
 		},
 
+		"existingSystem": {
+			"title": "Servis a převzetí stávajícího systému Crestron",
+			"text": "Dodavatel přestal reagovat, něco nefunguje nebo potřebujete systém upravit? Postaráme se i o Crestron, který instaloval někdo jiný.",
+			"items": [
+				{
+					"name": "Kontrola systému",
+					"text": "Projdeme procesor, panely, síť a připojená zařízení a řekneme vám, v jakém stavu systém je."
+				},
+				{
+					"name": "Opravy a úpravy programu",
+					"text": "Odstraníme chyby, upravíme scény a ovládání nebo přidáme nová zařízení."
+				},
+				{
+					"name": "Modernizace",
+					"text": "Nahradíme zastaralý procesor nebo panely a zachováme to, co dobře funguje."
+				},
+				{
+					"name": "Dlouhodobý servis",
+					"text": "Program zálohujeme, zdokumentujeme a budeme se o systém dál starat."
+				}
+			],
+			"note": "Nejrychlejší je to se zdrojovým programem od původního dodavatele. Pokud ho nemáte, ozvěte se i tak. Část programu nebo celý program pak může být potřeba napsat znovu, což vám řekneme předem.",
+			"link": "Popsat problém se systémem"
+		},
+
 		"faqs": [
 			{
 				"q": "Co je Crestron Home?",

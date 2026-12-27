@@ -1795,6 +1795,31 @@
 			}
 		},
 
+		"existingSystem": {
+			"title": "Service and takeover of existing Crestron systems",
+			"text": "Has your installer stopped responding, is something not working, or do you need changes? We also look after Crestron systems installed by someone else.",
+			"items": [
+				{
+					"name": "System check",
+					"text": "We go through the processor, panels, network and connected devices and tell you what condition the system is in."
+				},
+				{
+					"name": "Repairs and program changes",
+					"text": "We fix faults, adjust scenes and controls, or add new devices."
+				},
+				{
+					"name": "Upgrades",
+					"text": "We replace an outdated processor or panels and keep what works well."
+				},
+				{
+					"name": "Long-term service",
+					"text": "We back up and document the program and continue to look after your system."
+				}
+			],
+			"note": "It's fastest if you have the source program from the original installer. If you don't, get in touch anyway. Part or all of the program may then need to be rewritten, and we'll tell you in advance.",
+			"link": "Describe your problem"
+		},
+
 		"faqs": [
 			{
 				"q": "What is Crestron Home?",

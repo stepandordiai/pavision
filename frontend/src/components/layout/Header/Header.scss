@@ -68,11 +68,15 @@
 .header-bottom__link {
 	border-radius: 10px;
 	height: 200px;
-	background: rgba(255, 255, 255, 0.2);
+	background: rgba(255, 255, 255, 0.1);
 	display: flex;
 	// TODO: learn this
 	clip-path: inset(0 100% 100% 0);
 	transition: clip-path 0.5s;
+
+	&:hover {
+		background: rgba(255, 255, 255, 0.15);
+	}
 
 	&--visible {
 		clip-path: inset(0);

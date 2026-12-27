@@ -382,6 +382,33 @@ export default async function CrestronHome({
 			</section>
 			<section className="section">
 				<h2 className="section__title">
+					{t("crestronIntegration.existingSystem.title")}
+				</h2>
+				<p>{t("crestronIntegration.existingSystem.text")}</p>
+				<div className="crestron-integration__flex-container">
+					{(
+						t.raw("crestronIntegration.existingSystem.items") as {
+							name: string;
+							text: string;
+						}[]
+					).map((item) => (
+						<div className="crestron-integration__container" key={item.name}>
+							<h3>{item.name}</h3>
+							<p>{item.text}</p>
+						</div>
+					))}
+				</div>
+				<p>{t("crestronIntegration.existingSystem.note")}</p>
+				<TransitionLink
+					style={{ alignSelf: "flex-start" }}
+					href="/contacts"
+					className="link"
+				>
+					{t("crestronIntegration.existingSystem.link")}
+				</TransitionLink>
+			</section>
+			<section className="section">
+				<h2 className="section__title">
 					{t("crestronIntegration.section8.heading")}
 				</h2>
 				<div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
