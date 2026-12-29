@@ -118,7 +118,9 @@
 		"submit": "Bewertung absenden",
 		"submitting": "Wird gesendet…",
 		"author": "Autor",
-		"signIn": "Stattdessen anmelden"
+		"signIn": "Stattdessen anmelden",
+		"ratingOutOf": "Bewertung: {rating} von 5",
+		"rateStars": "{count, plural, one {# Stern} other {# Sterne}}"
 	},
 
 	"brands": {

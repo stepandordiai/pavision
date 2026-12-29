@@ -35,25 +35,38 @@ interface StarsProps {
 }
 
 function Stars({ rating, interactive = false, onChange }: StarsProps) {
+	const t = useTranslations("testimonials");
 	const [hovered, setHovered] = useState(0);
 	const display = interactive && hovered ? hovered : rating;
 
+	if (!interactive) {
+		return (
+			<div
+				className={styles.stars}
+				role="img"
+				aria-label={t("ratingOutOf", { rating })}
+			>
+				{[1, 2, 3, 4, 5].map((i) => (
+					<span key={i} className={styles.star} aria-hidden="true">
+						{i <= rating ? <StarFillIcon size={24} /> : <StarIcon size={24} />}
+					</span>
+				))}
+			</div>
+		);
+	}
+
 	return (
-		<div
-			className={`${styles.stars} ${interactive ? styles.starsInteractive : ""}`}
-		>
+		<div className={classNames(styles.stars, styles.starsInteractive)}>
 			{[1, 2, 3, 4, 5].map((i) => (
 				<button
 					key={i}
 					type="button"
-					className={`${styles.star} ${i <= display ? styles.starFilled : ""}`}
-					onClick={interactive && onChange ? () => onChange(i) : undefined}
-					onMouseEnter={interactive ? () => setHovered(i) : undefined}
-					onMouseLeave={interactive ? () => setHovered(0) : undefined}
-					tabIndex={interactive ? 0 : -1}
-					aria-label={
-						interactive ? `Rate ${i} star${i !== 1 ? "s" : ""}` : undefined
-					}
+					className={styles.star}
+					onClick={() => onChange?.(i)}
+					onMouseEnter={() => setHovered(i)}
+					onMouseLeave={() => setHovered(0)}
+					aria-pressed={i === rating}
+					aria-label={t("rateStars", { count: i })}
 				>
 					{i <= display ? <StarFillIcon size={24} /> : <StarIcon size={24} />}
 				</button>
@@ -179,7 +192,6 @@ export default function Testimonials() {
 						role="dialog"
 						aria-modal="true"
 					></div>
-
 					<form className={styles["modal__form"]} onSubmit={createTestimonial}>
 						<div
 							style={{

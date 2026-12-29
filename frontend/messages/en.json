@@ -118,7 +118,9 @@
 		"submit": "Submit testimonial",
 		"submitting": "Submitting…",
 		"author": "Author",
-		"signIn": "Sign in instead"
+		"signIn": "Sign in instead",
+		"ratingOutOf": "Rated {rating} out of 5",
+		"rateStars": "{count, plural, one {# star} other {# stars}}"
 	},
 
 	"brands": {

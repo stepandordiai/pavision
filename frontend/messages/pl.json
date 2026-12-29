@@ -118,7 +118,9 @@
 		"submit": "Wyślij opinię",
 		"submitting": "Wysyłanie…",
 		"author": "Autor",
-		"signIn": "Zaloguj się zamiast tego"
+		"signIn": "Zaloguj się zamiast tego",
+		"ratingOutOf": "Ocena {rating} z 5",
+		"rateStars": "{count, plural, one {# gwiazdka} few {# gwiazdki} other {# gwiazdek}}"
 	},
 
 	"brands": {

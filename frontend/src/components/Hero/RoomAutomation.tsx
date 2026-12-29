@@ -2,8 +2,8 @@
 
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
-import TemperatureHalfIcon from "../icons/TemperatureHalfIcon";
 import styles from "./RoomAutomation.module.scss";
+import PanelClock from "./PanelClock";
 
 type Scene = "relax" | "bright" | "cinema";
 
@@ -2890,15 +2890,6 @@ export default function RoomAutomation() {
 		startAnim({ shade: closed ? 100 : 0 }, () => setTransitioning(false));
 	}, [closed]);
 
-	const time = new Date();
-
-	const hours = time.getHours();
-	const minutes = time.getMinutes();
-
-	const formattedHours = hours % 12 || 12;
-	const formattedMinutes = minutes.toString().padStart(2, "0");
-	const period = hours < 12 ? "AM" : "PM";
-
 	return (
 		<div className={styles.root}>
 			<canvas ref={canvasRef} className={styles.canvas} />
@@ -2939,15 +2930,7 @@ export default function RoomAutomation() {
 								alignItems: "flex-end",
 							}}
 						>
-							<span
-								style={{
-									display: "flex",
-									justifyContent: "center",
-									alignItems: "center",
-								}}
-							>
-								{formattedHours}:{formattedMinutes} {period}
-							</span>
+							<PanelClock />
 							<span>21.5°C</span>
 						</div>
 					</div>

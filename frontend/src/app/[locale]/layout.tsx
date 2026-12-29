@@ -30,7 +30,6 @@ const michroma = Michroma({
 
 export const metadata: Metadata = {
 	metadataBase: new URL(BASE_URL),
-	// TODO: learn this
 	title: {
 		template: "%s | P&A Vision",
 		default: "P&A Vision",
@@ -149,7 +148,7 @@ export default async function LocaleLayout({
 					<TransitionProvider>
 						<Header />
 						{children}
-						<Footer />
+						<Footer year={new Date().getFullYear()} />
 					</TransitionProvider>
 				</NextIntlClientProvider>
 				<Analytics />

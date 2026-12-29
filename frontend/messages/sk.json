@@ -118,7 +118,9 @@
 		"submit": "Odoslať recenziu",
 		"submitting": "Odosiela sa…",
 		"author": "Autor",
-		"signIn": "Radšej sa prihlásiť"
+		"signIn": "Radšej sa prihlásiť",
+		"ratingOutOf": "Hodnotenie {rating} z 5",
+		"rateStars": "{count, plural, one {# hviezdička} few {# hviezdičky} other {# hviezdičiek}}"
 	},
 
 	"brands": {

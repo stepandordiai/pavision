@@ -13,7 +13,7 @@ import { EMAIL } from "@/lib/constants";
 import workingHours from "@/data/workingHours.json";
 import "./Footer.scss";
 
-const Footer = () => {
+const Footer = ({ year }: { year: number }) => {
 	const t = useTranslations();
 	const locale = useLocale();
 	const pathname = usePathname();
@@ -173,7 +173,7 @@ const Footer = () => {
 				</a>
 				<div className="footer__divider"></div>
 				<div className="footer__bottom">
-					<p>&copy; {new Date().getFullYear()} P&A Vision s.r.o.</p>
+					<p>&copy; {year} P&A Vision s.r.o.</p>
 					<p>{t("footer.allRightsReserved")}</p>
 					<TransitionLink
 						className={`footer-nav__link ${pathname === "/privacy-policy" ? "footer-nav__link--active" : ""}`}

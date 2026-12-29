@@ -115,7 +115,9 @@
 		"submit": "Odeslat referenci",
 		"submitting": "Odesílání…",
 		"author": "Autor",
-		"signIn": "Přihlásit se"
+		"signIn": "Přihlásit se",
+		"ratingOutOf": "Hodnocení {rating} z 5",
+		"rateStars": "{count, plural, one {# hvězdička} few {# hvězdičky} other {# hvězdiček}}"
 	},
 	"brands": {
 		"heading": "Systémy a značky, se kterými pracujeme"
